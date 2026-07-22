@@ -1,0 +1,81 @@
+{
+  "country_id": "SUP-005",
+
+  "country_name": "Kuwait",
+
+  "country_code": "KWT",
+
+  "region": "Middle East",
+
+  "supplier_type": "Crude Oil Exporter",
+
+  "description": "Kuwait is a long-standing strategic crude oil supplier to India. Its high-quality export grades and long-term supply agreements make it an important contributor to India's energy security. Most exports transit through the Persian Gulf and the Strait of Hormuz.",
+
+  "exported_commodities": [
+    "Crude Oil",
+    "LPG",
+    "Petroleum Products"
+  ],
+
+  "india_dependency": {
+    "importance": "High",
+    "estimated_share": "6-8%"
+  },
+
+  "major_ports": [
+    "Mina Al Ahmadi",
+    "Mina Abdullah",
+    "Mina Shuaiba"
+  ],
+
+  "shipping_routes": [
+    "Persian Gulf",
+    "Strait of Hormuz",
+    "Arabian Sea"
+  ],
+
+  "major_refineries_served": [
+    "Paradip",
+    "Jamnagar",
+    "Kochi",
+    "Panipat",
+    "Mumbai"
+  ],
+
+  "major_risks": [
+    "Strait of Hormuz Closure",
+    "Regional Military Conflict",
+    "OPEC Production Cuts",
+    "Maritime Security Risks"
+  ],
+
+  "alternative_suppliers": [
+    "Saudi Arabia",
+    "Iraq",
+    "UAE",
+    "Russia"
+  ],
+
+  "risk_score": 7.6,
+
+  "ai_features": {
+    "oil_supplier": 1,
+    "lng_supplier": 0,
+    "opec_member": 1,
+    "hormuz_dependency": 1,
+    "sanction_risk": 0,
+    "long_term_contracts": 1,
+    "geopolitical_risk": 7
+  },
+
+  "historical_incidents": [
+    "GEO-007-GULF-WAR-1990",
+    "GEO-008-ARAB-OIL-EMBARGO-1973",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "llm_summary": "Kuwait is a dependable crude oil supplier for India with stable long-term trade relations. However, because exports depend on the Strait of Hormuz, geopolitical tensions in the Gulf remain a major supply-chain risk.",
+
+  "embedding_text": "Kuwait crude oil supplier India Mina Al Ahmadi Mina Abdullah Persian Gulf Strait of Hormuz OPEC energy security procurement risk long term crude supply."
+}

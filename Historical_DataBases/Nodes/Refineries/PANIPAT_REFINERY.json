@@ -1,0 +1,145 @@
+{
+  "refinery_id": "REF-009",
+
+  "refinery_name": "Panipat Refinery",
+
+  "company": "Indian Oil Corporation Limited (IOCL)",
+
+  "location": "Panipat",
+
+  "state": "Haryana",
+
+  "country": "India",
+
+  "coordinates": {
+    "latitude": 29.390,
+    "longitude": 76.970
+  },
+
+  "description": "Panipat Refinery is one of India's largest inland refineries operated by Indian Oil Corporation. It receives imported crude oil through cross-country pipeline networks originating from western ports and supplies petroleum products across northern India. The refinery also includes a major petrochemical complex.",
+
+  "commissioned_year": 1998,
+
+  "refinery_type": "Integrated Inland Refinery",
+
+  "capacity": {
+    "barrels_per_day": 300000,
+    "million_metric_tonnes_per_annum": 15.0
+  },
+
+  "connected_ports": [
+    "PORT-001",
+    "PORT-002",
+    "PORT-004"
+  ],
+
+  "connected_suppliers": [
+    "SUP-001",
+    "SUP-002",
+    "SUP-003",
+    "SUP-004",
+    "SUP-005",
+    "SUP-007",
+    "SUP-008"
+  ],
+
+  "connected_shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "products": [
+    "Petrol",
+    "Diesel",
+    "Aviation Turbine Fuel",
+    "LPG",
+    "Naphtha",
+    "Polypropylene",
+    "Petrochemical Feedstock",
+    "Bitumen",
+    "Sulphur"
+  ],
+
+  "storage_capacity": {
+    "crude_storage": "Very High",
+    "product_storage": "High"
+  },
+
+  "pipeline_connections": [
+    "Mundra-Panipat Crude Pipeline",
+    "Salaya-Mathura Pipeline",
+    "Panipat-Jalandhar Pipeline",
+    "Panipat Product Distribution Network"
+  ],
+
+  "dependency_score": {
+    "middle_east_crude": 60,
+    "russian_crude": 25,
+    "domestic_crude": 15
+  },
+
+  "major_risks": [
+    "Pipeline Failure",
+    "Crude Supply Disruption",
+    "Cyber Attack",
+    "Fire and Explosion",
+    "Power Failure",
+    "Rail Logistics Disruption"
+  ],
+
+  "alternative_refineries": [
+    "REF-010",
+    "REF-001",
+    "REF-002"
+  ],
+
+  "importance_to_india": {
+    "level": "Critical",
+    "reason": "Major inland refinery supplying petroleum products to Delhi NCR, Punjab, Haryana, Himachal Pradesh, Jammu & Kashmir and northern India."
+  },
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 7.5,
+
+  "ai_features": {
+    "inland_refinery": 1,
+    "iocl_refinery": 1,
+    "pipeline_dependent": 1,
+    "petrochemical_complex": 1,
+    "north_india": 1,
+    "public_sector": 1,
+    "geopolitical_exposure": 6
+  },
+
+  "operational_status": {
+    "current": "Operational",
+    "maintenance_schedule": null,
+    "last_updated": "2026-07-18"
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "Panipat Refinery",
+      "IOCL Panipat",
+      "Indian Oil Panipat",
+      "Panipat Petrochemical Complex",
+      "Panipat crude pipeline",
+      "Panipat refinery maintenance"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "Panipat Refinery is one of India's largest inland refineries and the primary fuel supplier for northern India. Unlike coastal refineries, it depends heavily on long-distance crude oil pipelines from western ports rather than direct marine imports. Pipeline failures, crude supply disruptions or upstream port issues can significantly affect refinery operations and fuel availability across northern India.",
+
+  "embedding_text": "Panipat Refinery IOCL Haryana India inland refinery crude oil pipeline petrochemical complex petrol diesel LPG aviation fuel northern India Mundra Salaya Mumbai ports energy security supply chain resilience."
+}

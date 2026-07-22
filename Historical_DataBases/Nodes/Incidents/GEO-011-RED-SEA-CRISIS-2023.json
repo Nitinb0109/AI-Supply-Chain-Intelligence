@@ -1,0 +1,240 @@
+{
+  "incident_id": "GEO-011-RED-SEA-CRISIS-2023",
+  "incident_name": "Red Sea Shipping Crisis and Houthi Attacks",
+  "category": "maritime_security",
+  "subcategory": "shipping_disruption",
+
+  "description": "Beginning in late 2023, Yemen's Houthi movement launched repeated drone, missile, and anti-ship attacks against commercial vessels transiting the Red Sea and Bab el-Mandeb Strait. The attacks caused major shipping companies to reroute vessels around the Cape of Good Hope, increasing transit times, freight costs, insurance premiums, and supply chain uncertainty while affecting global energy and container trade.",
+
+  "status": "ongoing",
+  "severity": 9,
+
+  "countries": [
+    "Yemen",
+    "United States",
+    "United Kingdom",
+    "Saudi Arabia",
+    "Iran",
+    "Egypt"
+  ],
+
+  "primary_region": "Red Sea",
+
+  "start_date": "2023-11-19",
+  "end_date": null,
+
+  "timeline": [
+    {
+      "date": "2023-11-19",
+      "event": "Houthi forces seize the commercial vessel Galaxy Leader.",
+      "category": "ship_seizure"
+    },
+    {
+      "date": "2023-12",
+      "event": "Major container shipping companies suspend Red Sea transits.",
+      "category": "shipping_disruption"
+    },
+    {
+      "date": "2023-12",
+      "event": "Operation Prosperity Guardian announced to protect commercial shipping.",
+      "category": "security_operation"
+    },
+    {
+      "date": "2024-01",
+      "event": "United States and United Kingdom conduct strikes against Houthi targets.",
+      "category": "military_response"
+    },
+    {
+      "date": "2024",
+      "event": "Most container vessels continue rerouting around the Cape of Good Hope.",
+      "category": "route_diversion"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "maritime_security_threat": true,
+    "proxy_conflict": true,
+    "shipping_route_disruption": true,
+    "drone_warfare": true,
+    "missile_attacks": true,
+    "strategic_chokepoint": true
+  },
+
+  "military_signals": {
+    "drone_attacks": true,
+    "anti_ship_missiles": true,
+    "naval_operations": true,
+    "air_strikes": true,
+    "ship_seizures": true,
+    "ground_invasion": false,
+    "cyber_attacks": false
+  },
+
+  "diplomatic_signals": {
+    "international_coalition": true,
+    "naval_coordination": true,
+    "un_security_council_action": true,
+    "international_condemnation": true,
+    "ceasefire_attempts": true
+  },
+
+  "economic_signals": {
+    "sanctions_severity": "medium",
+    "asset_freezes": false,
+    "trade_restrictions": "limited",
+    "currency_impact": "Freight inflation and increased logistics costs affected global trade."
+  },
+
+  "sanctions": {
+    "imposing_bodies": [
+      "United States",
+      "United Kingdom"
+    ],
+    "measures": [
+      "Sanctions on Houthi-linked entities",
+      "Financial restrictions",
+      "Export controls"
+    ],
+    "status": "active"
+  },
+
+  "energy_market": {
+    "brent": {
+      "price_before_usd": 76.0,
+      "price_peak_usd": 83.5,
+      "percent_change_to_peak": 9.9
+    },
+
+    "wti": {
+      "price_before_usd": 71.0,
+      "price_peak_usd": 78.2,
+      "percent_change_to_peak": 10.1
+    },
+
+    "natural_gas": {
+      "impact": "LNG shipments through the Red Sea experienced delays and rerouting."
+    },
+
+    "market_sentiment": "bullish"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Red Sea",
+      "Bab el-Mandeb Strait",
+      "Suez Canal"
+    ],
+
+    "affected_ports": [
+      "Aden",
+      "Jeddah",
+      "Port Suez"
+    ],
+
+    "shipping_delays": "Transit times increased by 10–20 days for vessels rerouted via the Cape of Good Hope.",
+
+    "marine_risk_level": "very_high"
+  },
+
+  "ports": {
+    "disrupted": [
+      "Port Suez"
+    ],
+
+    "status": "Port operations continued, but vessel traffic through the Suez Canal declined due to rerouting."
+  },
+
+  "commodities": {
+    "container_cargo": "Asia-Europe trade experienced significant delays.",
+    "crude_oil": "Some tanker routes were rerouted, increasing transportation costs.",
+    "lng": "Selected LNG cargoes were diverted.",
+    "consumer_goods": "Longer delivery times and higher freight costs."
+  },
+    "india_impact": {
+    "oil_imports_shift": "India continued importing crude from the Middle East, but shipping routes became longer and transportation costs increased for some cargoes.",
+    "fuel_inflation": "Moderate upward pressure due to higher freight and insurance costs rather than crude shortages.",
+    "trade_deficit_impact": "Higher logistics expenses increased the import bill and export transportation costs.",
+    "government_response": "India coordinated with shipping companies, monitored maritime security, and encouraged route diversification while the Indian Navy increased patrols in the Arabian Sea."
+  },
+
+  "global_impact": {
+    "global_inflation": "Higher freight charges contributed to inflation in manufactured goods and consumer products.",
+    "stock_markets": "Shipping and logistics companies experienced volatility while energy markets reacted to supply uncertainty.",
+    "food_prices": "Agricultural exports experienced delivery delays and increased transportation costs.",
+    "supply_chain_disruption": "Asia-Europe supply chains experienced longer lead times due to rerouting around Africa.",
+    "shipping_impact": "Transit times increased by approximately 10–20 days, while marine insurance premiums rose significantly.",
+    "energy_security_impact": "Oil, LNG, and refined petroleum shipments faced increased transportation risks despite limited supply losses."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "Regional suppliers",
+      "European manufacturers",
+      "Southeast Asian suppliers"
+    ],
+    "alternative_shipping_routes": [
+      "Cape of Good Hope",
+      "Air freight for high-value cargo"
+    ],
+    "risk_mitigation": "Companies increased inventory levels, diversified logistics providers, purchased additional marine insurance, adopted real-time vessel tracking, and reduced dependence on single maritime corridors."
+  },
+
+  "ai_features": {
+    "maritime_security_threat": 1,
+    "shipping_route_disruption": 1,
+    "drone_attack": 1,
+    "anti_ship_missile": 1,
+    "ship_seizure": 1,
+    "naval_operations": 1,
+    "sanctions": 1,
+    "oil_price_before": 76.0,
+    "oil_price_peak": 83.5,
+    "oil_price_change_percent": 9.9,
+    "rerouting_days": 15,
+    "risk_score": 9.5,
+    "market_volatility": 8,
+    "sentiment_score": -0.74,
+    "india_dependency": 1,
+    "supplier_risk": 9
+  },
+
+  "outcome": {
+    "current_status": "The crisis remains ongoing with periodic attacks, continued naval operations, and persistent rerouting of commercial shipping.",
+    "long_term_effects": [
+      "Reduced traffic through the Suez Canal.",
+      "Higher global shipping and insurance costs.",
+      "Greater investment in maritime security.",
+      "Expansion of supply chain resilience strategies.",
+      "Increased diversification of sourcing and transportation networks."
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-010-SUEZ-CANAL-BLOCKAGE-2021",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-008-ARAB-OIL-EMBARGO-1973"
+  ],
+
+  "references": [
+    {
+      "source": "International Maritime Organization",
+      "title": "Red Sea Maritime Security Updates"
+    },
+    {
+      "source": "International Energy Agency",
+      "title": "Oil Market Report – Red Sea Shipping Disruptions"
+    },
+    {
+      "source": "UNCTAD",
+      "title": "Global Trade Update on Red Sea Shipping"
+    },
+    {
+      "source": "Lloyd's List",
+      "title": "Impact of Red Sea Attacks on Global Shipping"
+    }
+  ],
+
+  "llm_summary": "Beginning in late 2023, repeated drone, missile, and anti-ship attacks against commercial vessels in the Red Sea significantly disrupted one of the world's busiest maritime trade corridors. Many shipping companies rerouted vessels around the Cape of Good Hope, increasing transit times, freight rates, insurance premiums, and supply chain costs. Although global oil supplies were not substantially reduced, transportation risks for crude oil, LNG, and container cargo increased considerably. The crisis demonstrated how persistent maritime security threats can disrupt procurement planning and international trade without causing a traditional energy supply shock.",
+
+  "embedding_text": "The Red Sea shipping crisis demonstrated how sustained attacks on commercial shipping near the Bab el-Mandeb Strait can disrupt global supply chains through rerouting, increased insurance costs, and longer transit times. Companies responded by diversifying logistics routes, increasing inventory buffers, strengthening supplier resilience, and integrating geopolitical maritime risk into procurement decisions. Unlike one-time disruptions, this ongoing crisis highlights the cumulative impact of prolonged maritime insecurity on global trade and energy transportation."
+}

@@ -1,0 +1,128 @@
+{
+  "refinery_id": "REF-003",
+
+  "refinery_name": "Paradip Refinery",
+
+  "company": "Indian Oil Corporation Limited (IOCL)",
+
+  "location": "Paradip",
+
+  "state": "Odisha",
+
+  "country": "India",
+
+  "coordinates": {
+    "latitude": 20.316,
+    "longitude": 86.612
+  },
+
+  "description": "Paradip Refinery is one of India's newest and most technologically advanced refineries. Located on the east coast, it processes imported crude oil and supplies petroleum products across eastern and central India while also supporting exports.",
+
+  "commissioned_year": 2016,
+
+  "refinery_type": "Integrated Coastal Refinery",
+
+  "capacity": {
+    "barrels_per_day": 300000,
+    "million_metric_tonnes_per_annum": 15.0
+  },
+
+  "connected_ports": [
+    "PORT-003"
+  ],
+
+  "connected_suppliers": [
+    "SUP-001",
+    "SUP-002",
+    "SUP-003",
+    "SUP-004",
+    "SUP-005",
+    "SUP-007"
+  ],
+
+  "connected_shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-004",
+    "ROUTE-006"
+  ],
+
+  "products": [
+    "Petrol",
+    "Diesel",
+    "ATF",
+    "LPG",
+    "Naphtha",
+    "Bitumen",
+    "Sulphur",
+    "Petroleum Coke"
+  ],
+
+  "storage_capacity": {
+    "crude_storage": "High",
+    "product_storage": "High"
+  },
+
+  "pipeline_connections": [
+    "Paradip-Haldia Pipeline",
+    "Paradip-Ranchi-Raipur Pipeline",
+    "Paradip Product Distribution Network"
+  ],
+
+  "major_risks": [
+    "Cyclones",
+    "Bay of Bengal Storms",
+    "Crude Supply Disruption",
+    "Port Congestion",
+    "Oil Spill",
+    "Cyber Attack",
+    "Power Failure"
+  ],
+
+  "alternative_refineries": [
+    "REF-008",
+    "REF-011",
+    "REF-007"
+  ],
+
+  "importance_to_india": {
+    "level": "Critical",
+    "reason": "A major refining hub for eastern India with strategic access to imported crude through Paradip Port."
+  },
+
+  "historical_incidents": [
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 7.9,
+
+  "ai_features": {
+    "coastal_refinery": 1,
+    "east_coast": 1,
+    "iocl_refinery": 1,
+    "multi_supplier": 1,
+    "deep_water_port": 1,
+    "cyclone_risk": 1,
+    "geopolitical_exposure": 7
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "Paradip Refinery",
+      "IOCL Paradip",
+      "Indian Oil Paradip",
+      "Paradip Port",
+      "Odisha refinery",
+      "Bay of Bengal shipping"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "Paradip Refinery is one of India's most advanced coastal refineries and the primary fuel production hub for eastern India. It depends on imported crude arriving through Paradip Port and maritime routes connecting the Middle East and Asia. Cyclones, port disruptions, or geopolitical events affecting shipping lanes can significantly impact refinery operations.",
+
+  "embedding_text": "Paradip Refinery IOCL Odisha India coastal refinery Paradip Port crude oil petrol diesel LPG ATF Bay of Bengal Strait of Hormuz Suez Canal energy security supply chain resilience."
+}

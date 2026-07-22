@@ -1,0 +1,127 @@
+{
+  "port_id": "PORT-008",
+
+  "port_name": "Visakhapatnam Port",
+
+  "state": "Andhra Pradesh",
+
+  "country": "India",
+
+  "port_type": "Major Deep Water Port",
+
+  "description": "Visakhapatnam Port is one of India's largest natural deep-water ports on the east coast. It is a major gateway for crude oil, petroleum products, coal, iron ore, fertilizers, and container cargo. The port supports the HPCL Visakh Refinery and is strategically located near India's Strategic Petroleum Reserve (SPR), making it a vital asset for national energy security.",
+
+  "coordinates": {
+    "latitude": 17.686,
+    "longitude": 83.289
+  },
+
+  "operator": "Visakhapatnam Port Authority",
+
+  "major_imports": [
+    "Crude Oil",
+    "LPG",
+    "Coal",
+    "Fertilizers",
+    "Chemicals"
+  ],
+
+  "major_exports": [
+    "Petroleum Products",
+    "Iron Ore",
+    "Steel",
+    "Alumina",
+    "Container Cargo"
+  ],
+
+  "connected_shipping_routes": [
+    "Arabian Sea",
+    "Strait of Hormuz",
+    "Strait of Malacca",
+    "Bab el-Mandeb Strait",
+    "Suez Canal"
+  ],
+
+  "connected_suppliers": [
+    "Saudi Arabia",
+    "Iraq",
+    "Russia",
+    "United Arab Emirates",
+    "Kuwait",
+    "Qatar",
+    "United States"
+  ],
+
+  "connected_refineries": [
+    "Visakh Refinery"
+  ],
+
+  "annual_capacity": {
+    "cargo": "80+ Million Tonnes",
+    "oil_handling": "High"
+  },
+
+  "storage_facilities": [
+    "Crude Oil Storage Tanks",
+    "Petroleum Product Storage",
+    "Liquid Cargo Terminal",
+    "Pipeline Network",
+    "Strategic Petroleum Reserve"
+  ],
+
+  "major_risks": [
+    "Cyclones",
+    "Storm Surge",
+    "Port Congestion",
+    "Oil Spill",
+    "Cyber Attacks",
+    "Shipping Delays"
+  ],
+
+  "alternative_ports": [
+    "Paradip",
+    "Chennai",
+    "Dhamra"
+  ],
+
+  "importance_to_india": {
+    "level": "Critical",
+    "reason": "Major east coast energy gateway supporting the Visakh Refinery and located near one of India's Strategic Petroleum Reserve facilities."
+  },
+
+  "historical_incidents": [
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 7.6,
+
+  "ai_features": {
+    "energy_import_hub": 1,
+    "east_coast_port": 1,
+    "deep_water_port": 1,
+    "crude_import": 1,
+    "strategic_petroleum_reserve": 1,
+    "refinery_connected": 1,
+    "cyclone_risk": 1,
+    "geopolitical_exposure": 7
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "Visakhapatnam Port",
+      "Vizag Port",
+      "Visakh Port",
+      "HPCL Visakh Refinery",
+      "Strategic Petroleum Reserve Visakhapatnam",
+      "Bay of Bengal shipping"
+    ],
+    "priority": "High"
+  },
+
+  "llm_summary": "Visakhapatnam Port is one of India's most strategically important energy ports. It supports crude oil imports for the HPCL Visakh Refinery and is located near a Strategic Petroleum Reserve facility, making it essential for national energy resilience. Disruptions due to cyclones, maritime incidents, or geopolitical events affecting upstream shipping routes can significantly influence fuel availability in eastern India.",
+
+  "embedding_text": "Visakhapatnam Port Vizag Andhra Pradesh India HPCL Visakh Refinery Strategic Petroleum Reserve crude oil imports Bay of Bengal Strait of Hormuz Strait of Malacca Suez Canal energy security supply chain resilience."
+}

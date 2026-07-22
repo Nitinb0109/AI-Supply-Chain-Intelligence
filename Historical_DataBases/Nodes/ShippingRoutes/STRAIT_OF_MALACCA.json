@@ -1,0 +1,97 @@
+{
+  "route_id": "ROUTE-004",
+
+  "route_name": "Strait of Malacca",
+
+  "route_type": "Maritime Chokepoint",
+
+  "region": "Southeast Asia",
+
+  "description": "The Strait of Malacca is one of the world's busiest maritime chokepoints, connecting the Indian Ocean with the South China Sea and the Pacific Ocean. It is a crucial route for energy shipments, container trade, and LNG transportation between the Middle East, Asia-Pacific, and India.",
+
+  "connected_countries": [
+    "Indonesia",
+    "Malaysia",
+    "Singapore"
+  ],
+
+  "connected_ports": [
+    "Port of Singapore",
+    "Port Klang",
+    "Tanjung Pelepas",
+    "Belawan Port"
+  ],
+
+  "connected_suppliers": [
+    "United States",
+    "Qatar",
+    "Australia",
+    "Malaysia",
+    "Indonesia"
+  ],
+
+  "destination_ports_india": [
+    "Chennai",
+    "Visakhapatnam",
+    "Paradip",
+    "Kolkata",
+    "Mundra"
+  ],
+
+  "major_commodities": [
+    "Crude Oil",
+    "LNG",
+    "LPG",
+    "Petroleum Products",
+    "Coal",
+    "Container Cargo"
+  ],
+
+  "importance_to_india": {
+    "level": "High",
+    "reason": "The Strait of Malacca is vital for India's energy trade with Southeast Asia and the Asia-Pacific region. It is also an important route for global trade affecting India's imports and exports."
+  },
+
+  "alternative_routes": [
+    "Lombok Strait",
+    "Sunda Strait"
+  ],
+
+  "major_risks": [
+    "Maritime Congestion",
+    "Piracy",
+    "Accidents",
+    "Geopolitical Tensions",
+    "Naval Conflict",
+    "Extreme Weather"
+  ],
+
+  "historical_incidents": [
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-013-US-CHINA-TRADE-WAR-2018"
+  ],
+
+  "impact_on_india": {
+    "oil_supply": "Medium",
+    "lng_supply": "High",
+    "shipping_cost": "High",
+    "procurement_risk": "Medium",
+    "delivery_time": "High"
+  },
+
+  "risk_score": 7.5,
+
+  "ai_features": {
+    "chokepoint": 1,
+    "oil_route": 1,
+    "lng_route": 1,
+    "asia_pacific_route": 1,
+    "india_dependency": 1,
+    "alternative_available": 1,
+    "geopolitical_risk": 7
+  },
+
+  "llm_summary": "The Strait of Malacca is a critical maritime chokepoint for India's trade with Southeast Asia and the Asia-Pacific region. Disruptions due to piracy, congestion, or geopolitical tensions can delay LNG and crude oil shipments, increase freight costs, and affect regional energy supply chains.",
+
+  "embedding_text": "Strait of Malacca India Southeast Asia Singapore Malaysia Indonesia LNG crude oil maritime chokepoint Asia Pacific shipping energy security procurement risk."
+}

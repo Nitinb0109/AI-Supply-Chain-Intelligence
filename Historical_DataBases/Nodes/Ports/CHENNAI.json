@@ -1,0 +1,125 @@
+{
+  "port_id": "PORT-007",
+
+  "port_name": "Chennai Port",
+
+  "state": "Tamil Nadu",
+
+  "country": "India",
+
+  "port_type": "Major Sea Port",
+
+  "description": "Chennai Port is one of India's oldest major ports and a key maritime gateway on the Bay of Bengal. It handles petroleum products, chemicals, liquid bulk cargo, containers, automobiles, and project cargo. The port plays an important role in supplying fuel and industrial raw materials to southern India.",
+
+  "coordinates": {
+    "latitude": 13.084,
+    "longitude": 80.289
+  },
+
+  "operator": "Chennai Port Authority",
+
+  "major_imports": [
+    "Crude Oil",
+    "Petroleum Products",
+    "LPG",
+    "Chemicals",
+    "Fertilizers"
+  ],
+
+  "major_exports": [
+    "Petroleum Products",
+    "Automobiles",
+    "Engineering Goods",
+    "Containers",
+    "Chemicals"
+  ],
+
+  "connected_shipping_routes": [
+    "Arabian Sea",
+    "Strait of Hormuz",
+    "Strait of Malacca",
+    "Bab el-Mandeb Strait",
+    "Suez Canal"
+  ],
+
+  "connected_suppliers": [
+    "Saudi Arabia",
+    "Iraq",
+    "United Arab Emirates",
+    "Kuwait",
+    "Qatar",
+    "Russia",
+    "United States"
+  ],
+
+  "connected_refineries": [
+    "Chennai Petroleum Refinery"
+  ],
+
+  "annual_capacity": {
+    "cargo": "55+ Million Tonnes",
+    "containers": "1.5+ Million TEUs"
+  },
+
+  "storage_facilities": [
+    "Liquid Cargo Terminal",
+    "Petroleum Storage Tanks",
+    "Chemical Storage",
+    "Container Yard",
+    "Pipeline Network"
+  ],
+
+  "major_risks": [
+    "Cyclones",
+    "Storm Surge",
+    "Port Congestion",
+    "Oil Spill",
+    "Cyber Attacks",
+    "Heavy Rainfall"
+  ],
+
+  "alternative_ports": [
+    "Kamarajar Port",
+    "Visakhapatnam",
+    "Tuticorin"
+  ],
+
+  "importance_to_india": {
+    "level": "Very High",
+    "reason": "Major east coast gateway supporting petroleum logistics, industrial supply chains, and energy distribution across southern India."
+  },
+
+  "historical_incidents": [
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020"
+  ],
+
+  "risk_score": 7.1,
+
+  "ai_features": {
+    "energy_import_hub": 1,
+    "east_coast_port": 1,
+    "container_port": 1,
+    "petroleum_terminal": 1,
+    "refinery_connected": 1,
+    "cyclone_risk": 1,
+    "geopolitical_exposure": 7
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "Chennai Port",
+      "Chennai Port Authority",
+      "Chennai Petroleum",
+      "CPCL",
+      "Bay of Bengal shipping",
+      "petroleum imports Chennai"
+    ],
+    "priority": "High"
+  },
+
+  "llm_summary": "Chennai Port is a major east coast maritime hub supporting petroleum logistics and industrial supply chains. It connects southern India with suppliers in the Middle East and Asia-Pacific through the Strait of Hormuz, Strait of Malacca, and Suez Canal. Disruptions to these routes or severe cyclones can affect fuel availability and logistics across southern India.",
+
+  "embedding_text": "Chennai Port Tamil Nadu India Bay of Bengal petroleum imports CPCL Chennai Petroleum Refinery Strait of Malacca Strait of Hormuz Suez Canal energy logistics supply chain resilience."
+}

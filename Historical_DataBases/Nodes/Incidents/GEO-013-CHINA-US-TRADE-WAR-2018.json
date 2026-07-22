@@ -1,0 +1,258 @@
+{
+  "incident_id": "GEO-013-CHINA-US-TRADE-WAR-2018",
+  "incident_name": "China–United States Trade War",
+  "category": "trade_conflict",
+  "subcategory": "tariff_and_export_controls",
+
+  "description": "Beginning in 2018, the United States and China imposed successive rounds of tariffs, export controls, investment restrictions, and technology sanctions against each other. The dispute disrupted global supply chains, accelerated manufacturing diversification, increased procurement costs, and reshaped international trade, particularly in semiconductors, electronics, rare earths, and strategic technologies.",
+
+  "status": "ongoing",
+  "severity": 9,
+
+  "countries": [
+    "United States",
+    "China",
+    "India",
+    "Vietnam",
+    "Taiwan",
+    "South Korea",
+    "Japan"
+  ],
+
+  "primary_region": "Global",
+
+  "start_date": "2018-03-22",
+  "end_date": null,
+
+  "timeline": [
+    {
+      "date": "2018-03-22",
+      "event": "United States announces tariffs on Chinese imports under Section 301.",
+      "category": "tariff"
+    },
+    {
+      "date": "2018-07-06",
+      "event": "First round of reciprocal tariffs takes effect.",
+      "category": "retaliation"
+    },
+    {
+      "date": "2019-05",
+      "event": "Huawei added to the U.S. Entity List.",
+      "category": "export_control"
+    },
+    {
+      "date": "2020-01-15",
+      "event": "Phase One Trade Agreement signed.",
+      "category": "agreement"
+    },
+    {
+      "date": "2022-10",
+      "event": "United States expands advanced semiconductor export controls.",
+      "category": "technology_restrictions"
+    },
+    {
+      "date": "2023",
+      "event": "Supply chain diversification and 'China+1' strategies accelerate.",
+      "category": "supply_chain"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "trade_war": true,
+    "tariffs": true,
+    "export_controls": true,
+    "technology_restrictions": true,
+    "investment_screening": true,
+    "economic_competition": true
+  },
+
+  "military_signals": {
+    "active_combat": false,
+    "ground_invasion": false,
+    "air_strikes": false,
+    "missile_attacks": false,
+    "drone_attacks": false,
+    "cyber_attacks": true,
+    "naval_activity": false
+  },
+
+  "diplomatic_signals": {
+    "trade_negotiations": true,
+    "bilateral_dialogue": true,
+    "retaliatory_measures": true,
+    "wto_disputes": true,
+    "technology_alliance_coordination": true
+  },
+
+  "economic_signals": {
+    "sanctions_severity": "high",
+    "asset_freezes": false,
+    "trade_restrictions": "extensive",
+    "currency_impact": "Periodic volatility in the Chinese yuan and global financial markets."
+  },
+
+  "sanctions": {
+    "imposing_bodies": [
+      "United States",
+      "China"
+    ],
+    "measures": [
+      "Import tariffs",
+      "Export controls",
+      "Entity List restrictions",
+      "Investment restrictions",
+      "Technology licensing controls"
+    ],
+    "status": "partially_active"
+  },
+
+  "energy_market": {
+    "brent": {
+      "price_before_usd": 70.0,
+      "price_peak_usd": 86.0,
+      "percent_change_to_peak": 22.9
+    },
+
+    "wti": {
+      "price_before_usd": 65.0,
+      "price_peak_usd": 76.0,
+      "percent_change_to_peak": 16.9
+    },
+
+    "natural_gas": {
+      "impact": "LNG trade patterns shifted due to tariffs and changing import strategies."
+    },
+
+    "market_sentiment": "volatile"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Trans-Pacific",
+      "Asia-Europe",
+      "Global Container Shipping"
+    ],
+
+    "affected_ports": [
+      "Shanghai",
+      "Shenzhen",
+      "Los Angeles",
+      "Long Beach"
+    ],
+
+    "shipping_delays": "Moderate disruptions caused by supplier relocation and changing trade flows.",
+
+    "marine_risk_level": "medium"
+  },
+
+  "ports": {
+    "disrupted": [
+      "No physical disruption"
+    ],
+
+    "status": "Trade volumes shifted between ports due to tariff-driven sourcing changes."
+  },
+
+  "commodities": {
+    "semiconductors": "Export controls affected advanced chip supply chains.",
+    "electronics": "Manufacturing shifted toward Southeast Asia.",
+    "rare_earth_elements": "Supply security became a strategic concern.",
+    "consumer_goods": "Tariffs increased import costs.",
+    "industrial_components": "Procurement costs and lead times increased."
+  },
+    "india_impact": {
+    "oil_imports_shift": "Limited direct impact on crude imports, but broader trade realignments affected manufacturing and export opportunities.",
+    "fuel_inflation": "Minimal direct impact; indirect effects came through global commodity price volatility.",
+    "trade_deficit_impact": "India gained export opportunities in selected sectors while facing higher costs for imported electronic components.",
+    "government_response": "India promoted the Production Linked Incentive (PLI) scheme, encouraged electronics manufacturing, strengthened semiconductor initiatives, and positioned itself as an alternative manufacturing destination under the 'China+1' strategy."
+  },
+
+  "global_impact": {
+    "global_inflation": "Tariffs increased production costs and contributed to higher prices for manufactured goods.",
+    "stock_markets": "Technology and manufacturing sectors experienced periodic volatility driven by tariff announcements and export controls.",
+    "food_prices": "Agricultural commodities, particularly soybeans, experienced significant trade flow changes.",
+    "supply_chain_disruption": "Global manufacturers diversified production to Southeast Asia, India, and Mexico to reduce dependence on China.",
+    "shipping_impact": "Trade routes shifted as manufacturing relocated, increasing demand for new logistics corridors.",
+    "energy_security_impact": "Limited direct impact on energy supply, but LNG and energy trade flows adjusted due to changing bilateral trade patterns."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "India",
+      "Vietnam",
+      "Mexico",
+      "Malaysia",
+      "Thailand",
+      "Indonesia"
+    ],
+    "alternative_shipping_routes": [
+      "Southeast Asia export corridors",
+      "India-Europe maritime routes"
+    ],
+    "risk_mitigation": "Organizations adopted China+1 sourcing, multi-country procurement, regional manufacturing hubs, supplier qualification programs, inventory diversification, and continuous monitoring of tariff and export control policies."
+  },
+
+  "ai_features": {
+    "trade_war": 1,
+    "tariffs": 1,
+    "export_controls": 1,
+    "technology_restrictions": 1,
+    "entity_list": 1,
+    "china_plus_one": 1,
+    "friend_shoring": 1,
+    "shipping_disruption": 0,
+    "oil_price_before": 70.0,
+    "oil_price_peak": 86.0,
+    "oil_price_change_percent": 22.9,
+    "risk_score": 8.9,
+    "market_volatility": 8,
+    "sentiment_score": -0.63,
+    "india_dependency": 1,
+    "supplier_risk": 9
+  },
+
+  "outcome": {
+    "current_status": "Trade tensions continue through tariffs, export controls, and technology restrictions despite periodic negotiations.",
+    "long_term_effects": [
+      "Acceleration of China+1 manufacturing strategies.",
+      "Expansion of semiconductor supply chain diversification.",
+      "Growth of friend-shoring and near-shoring initiatives.",
+      "Greater investment in domestic manufacturing capabilities.",
+      "Increasing use of export controls as a geopolitical policy tool.",
+      "Restructuring of global technology supply chains."
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-012-COVID19-SUPPLY-CHAIN-2020",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-001-RUS-UKR-2022"
+  ],
+
+  "references": [
+    {
+      "source": "World Trade Organization",
+      "title": "United States–China Trade Dispute Documentation"
+    },
+    {
+      "source": "U.S. Trade Representative",
+      "title": "Section 301 Investigation and Tariff Actions"
+    },
+    {
+      "source": "OECD",
+      "title": "Global Value Chains and Trade Policy"
+    },
+    {
+      "source": "World Bank",
+      "title": "Global Economic Prospects"
+    },
+    {
+      "source": "International Monetary Fund",
+      "title": "World Economic Outlook"
+    }
+  ],
+
+  "llm_summary": "The China–United States Trade War fundamentally reshaped global supply chains through tariffs, export controls, technology restrictions, and investment screening. Companies reduced dependence on single-country sourcing by adopting China+1 strategies, expanding manufacturing in India, Vietnam, Mexico, and Southeast Asia. Semiconductor export controls and restrictions on advanced technologies introduced long-term procurement risks for electronics and AI industries. The conflict demonstrated that economic policy measures, rather than military conflict, can significantly alter global trade patterns, manufacturing networks, and strategic sourcing decisions.",
+
+  "embedding_text": "The China–United States Trade War illustrates how tariffs, export controls, technology restrictions, and geopolitical competition can reshape global supply chains without physical conflict. Procurement organizations responded through China+1 sourcing, supplier diversification, regional manufacturing expansion, inventory optimization, and continuous monitoring of trade policy changes. The incident is a key example of long-term economic decoupling, semiconductor supply chain restructuring, and strategic procurement risk management driven by geopolitical competition."
+}

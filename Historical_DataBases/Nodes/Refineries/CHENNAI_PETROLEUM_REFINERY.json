@@ -1,0 +1,150 @@
+{
+  "refinery_id": "REF-011",
+
+  "refinery_name": "Chennai Petroleum Refinery",
+
+  "company": "Chennai Petroleum Corporation Limited (CPCL)",
+
+  "location": "Manali, Chennai",
+
+  "state": "Tamil Nadu",
+
+  "country": "India",
+
+  "coordinates": {
+    "latitude": 13.171,
+    "longitude": 80.292
+  },
+
+  "description": "Chennai Petroleum Corporation Limited (CPCL) operates one of India's major coastal refineries. Located at Manali near Chennai Port and Kamarajar Port, the refinery processes imported and domestic crude oil and supplies petroleum products to Tamil Nadu and southern India.",
+
+  "commissioned_year": 1969,
+
+  "refinery_type": "Integrated Coastal Refinery",
+
+  "capacity": {
+    "barrels_per_day": 210000,
+    "million_metric_tonnes_per_annum": 10.5
+  },
+
+  "connected_ports": [
+    "PORT-007"
+  ],
+
+  "connected_suppliers": [
+    "SUP-001",
+    "SUP-002",
+    "SUP-003",
+    "SUP-004",
+    "SUP-005",
+    "SUP-007",
+    "SUP-008"
+  ],
+
+  "connected_shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-004",
+    "ROUTE-006"
+  ],
+
+  "products": [
+    "Petrol",
+    "Diesel",
+    "Aviation Turbine Fuel",
+    "LPG",
+    "Naphtha",
+    "Bitumen",
+    "Fuel Oil",
+    "Sulphur",
+    "Petrochemical Feedstock"
+  ],
+
+  "storage_capacity": {
+    "crude_storage": "High",
+    "product_storage": "High"
+  },
+
+  "pipeline_connections": [
+    "Chennai-Manali Product Pipeline",
+    "Tamil Nadu Product Distribution Network",
+    "Southern India Pipeline Network"
+  ],
+
+  "crude_transport_mode": {
+    "marine": 85,
+    "pipeline": 10,
+    "road": 5
+  },
+
+  "dependency_score": {
+    "middle_east_crude": 68,
+    "russian_crude": 17,
+    "domestic_crude": 15
+  },
+
+  "major_risks": [
+    "Cyclones",
+    "Bay of Bengal Storms",
+    "Port Disruption",
+    "Marine Oil Spill",
+    "Cyber Attack",
+    "Fire and Explosion",
+    "Power Failure"
+  ],
+
+  "alternative_refineries": [
+    "REF-008",
+    "REF-007",
+    "REF-004"
+  ],
+
+  "importance_to_india": {
+    "level": "Very High",
+    "reason": "A key refinery supplying transportation fuels, LPG and industrial fuels to Tamil Nadu and southern India."
+  },
+
+  "historical_incidents": [
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 7.8,
+
+  "ai_features": {
+    "coastal_refinery": 1,
+    "cpcl_refinery": 1,
+    "south_india": 1,
+    "public_sector": 1,
+    "multi_supplier": 1,
+    "marine_terminal": 1,
+    "cyclone_risk": 1,
+    "geopolitical_exposure": 7
+  },
+
+  "operational_status": {
+    "current": "Operational",
+    "maintenance_schedule": null,
+    "last_updated": "2026-07-18"
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "CPCL",
+      "Chennai Petroleum",
+      "CPCL Manali",
+      "Chennai Refinery",
+      "Chennai Port crude imports",
+      "Kamarajar Port",
+      "Tamil Nadu refinery"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "Chennai Petroleum Refinery (CPCL) is a major coastal refinery serving southern India. It receives crude oil through Chennai's port infrastructure and processes both imported and domestic crude. Its strategic location on the east coast makes it vulnerable to cyclones and maritime disruptions but also enables efficient fuel distribution across Tamil Nadu and neighboring states.",
+
+  "embedding_text": "CPCL Chennai Petroleum Refinery Manali Tamil Nadu India coastal refinery Chennai Port crude oil petrol diesel LPG aviation turbine fuel Bay of Bengal Strait of Hormuz energy security supply chain resilience."
+}

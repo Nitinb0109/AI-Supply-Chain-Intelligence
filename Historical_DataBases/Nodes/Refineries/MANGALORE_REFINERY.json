@@ -1,0 +1,144 @@
+{
+  "refinery_id": "REF-007",
+
+  "refinery_name": "Mangalore Refinery and Petrochemicals Limited (MRPL)",
+
+  "company": "Oil and Natural Gas Corporation (ONGC)",
+
+  "location": "Mangalore",
+
+  "state": "Karnataka",
+
+  "country": "India",
+
+  "coordinates": {
+    "latitude": 12.914,
+    "longitude": 74.856
+  },
+
+  "description": "Mangalore Refinery and Petrochemicals Limited (MRPL) is a subsidiary of ONGC and one of India's largest coastal refineries. Located near New Mangalore Port, it processes imported crude oil from multiple countries and supplies petroleum products across southern and western India while supporting exports.",
+
+  "commissioned_year": 1996,
+
+  "refinery_type": "Integrated Coastal Refinery",
+
+  "capacity": {
+    "barrels_per_day": 300000,
+    "million_metric_tonnes_per_annum": 15.0
+  },
+
+  "connected_ports": [
+    "PORT-006"
+  ],
+
+  "connected_suppliers": [
+    "SUP-001",
+    "SUP-002",
+    "SUP-003",
+    "SUP-004",
+    "SUP-005",
+    "SUP-007"
+  ],
+
+  "connected_shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "products": [
+    "Petrol",
+    "Diesel",
+    "Aviation Turbine Fuel",
+    "LPG",
+    "Naphtha",
+    "Bitumen",
+    "Fuel Oil",
+    "Sulphur",
+    "Petrochemical Feedstock"
+  ],
+
+  "storage_capacity": {
+    "crude_storage": "High",
+    "product_storage": "High"
+  },
+
+  "pipeline_connections": [
+    "MRPL Product Pipeline Network",
+    "Mangalore-Bengaluru Pipeline",
+    "Southern India Distribution Network"
+  ],
+
+  "dependency_score": {
+    "middle_east_crude": 68,
+    "russian_crude": 22,
+    "domestic_crude": 10
+  },
+
+  "major_risks": [
+    "Strait of Hormuz Disruption",
+    "Red Sea Crisis",
+    "Port Disruption",
+    "Marine Oil Spill",
+    "Cyber Attack",
+    "Fire and Explosion",
+    "Monsoon Weather"
+  ],
+
+  "alternative_refineries": [
+    "REF-004",
+    "REF-001",
+    "REF-002"
+  ],
+
+  "importance_to_india": {
+    "level": "Very High",
+    "reason": "Strategic coastal refinery supplying petroleum products to Karnataka, Kerala and southern India while supporting India's export capacity."
+  },
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 8.0,
+
+  "ai_features": {
+    "coastal_refinery": 1,
+    "ongc_refinery": 1,
+    "southern_india": 1,
+    "public_sector": 1,
+    "multi_supplier": 1,
+    "export_capability": 1,
+    "petrochemical_complex": 1,
+    "geopolitical_exposure": 8
+  },
+
+  "operational_status": {
+    "current": "Operational",
+    "maintenance_schedule": null,
+    "last_updated": "2026-07-18"
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "MRPL",
+      "Mangalore Refinery",
+      "MRPL refinery",
+      "New Mangalore Port",
+      "ONGC MRPL",
+      "Mangalore crude imports"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "Mangalore Refinery and Petrochemicals Limited (MRPL) is one of India's major coastal refineries and a strategic energy asset for southern India. It receives imported crude oil through New Mangalore Port and depends heavily on maritime trade routes from the Middle East. Disruptions in shipping lanes, port operations or geopolitical conflicts can significantly affect refinery throughput and fuel supplies.",
+
+  "embedding_text": "MRPL Mangalore Refinery ONGC Karnataka India New Mangalore Port coastal refinery crude oil petrol diesel LPG ATF petrochemical products Strait of Hormuz Red Sea energy security supply chain resilience."
+}

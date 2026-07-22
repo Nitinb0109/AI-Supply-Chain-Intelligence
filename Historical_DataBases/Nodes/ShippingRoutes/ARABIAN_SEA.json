@@ -1,0 +1,117 @@
+{
+  "route_id": "ROUTE-006",
+
+  "route_name": "Arabian Sea",
+
+  "route_type": "Major Maritime Corridor",
+
+  "region": "Northern Indian Ocean",
+
+  "description": "The Arabian Sea is a vital maritime corridor in the northern Indian Ocean connecting India with the Persian Gulf, Gulf of Oman, Red Sea, East Africa, and global shipping lanes. It serves as the primary sea route for India's crude oil, LNG, and petroleum imports from the Middle East.",
+
+  "connected_countries": [
+    "India",
+    "Oman",
+    "Pakistan",
+    "Iran",
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Yemen"
+  ],
+
+  "connected_ports": [
+    "Mundra",
+    "Mumbai",
+    "Kochi",
+    "Mangalore",
+    "Fujairah",
+    "Jebel Ali",
+    "Mina Al Ahmadi",
+    "Basrah Oil Terminal"
+  ],
+
+  "connected_suppliers": [
+    "Saudi Arabia",
+    "Iraq",
+    "United Arab Emirates",
+    "Kuwait",
+    "Qatar",
+    "United States",
+    "Russia"
+  ],
+
+  "connected_routes": [
+    "Strait of Hormuz",
+    "Bab el-Mandeb Strait",
+    "Suez Canal",
+    "Cape of Good Hope",
+    "Strait of Malacca"
+  ],
+
+  "destination_ports_india": [
+    "Mundra",
+    "Sikka",
+    "Mumbai",
+    "Kochi",
+    "Mangalore",
+    "Paradip"
+  ],
+
+  "major_commodities": [
+    "Crude Oil",
+    "LNG",
+    "LPG",
+    "Petroleum Products",
+    "Coal",
+    "Container Cargo"
+  ],
+
+  "importance_to_india": {
+    "level": "Critical",
+    "reason": "The Arabian Sea is the primary maritime corridor for India's energy imports from the Middle East and serves as the central link between global energy suppliers and Indian ports."
+  },
+
+  "alternative_routes": [
+    "Cape of Good Hope"
+  ],
+
+  "major_risks": [
+    "Naval Conflict",
+    "Piracy",
+    "Cyclones",
+    "Port Congestion",
+    "Maritime Accidents",
+    "Geopolitical Tensions"
+  ],
+
+  "historical_incidents": [
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "impact_on_india": {
+    "oil_supply": "Critical",
+    "lng_supply": "Critical",
+    "shipping_cost": "High",
+    "procurement_risk": "Very High",
+    "delivery_time": "High"
+  },
+
+  "risk_score": 8.3,
+
+  "ai_features": {
+    "major_shipping_corridor": 1,
+    "oil_route": 1,
+    "lng_route": 1,
+    "india_primary_route": 1,
+    "connects_multiple_chokepoints": 1,
+    "alternative_available": 1,
+    "geopolitical_risk": 8
+  },
+
+  "llm_summary": "The Arabian Sea is India's most important maritime energy corridor. Nearly all crude oil and LNG imported from the Middle East pass through this region before reaching Indian ports. Although it is not a chokepoint, disruptions caused by conflicts, piracy, severe weather, or regional instability can significantly affect India's energy security and supply chain resilience.",
+
+  "embedding_text": "Arabian Sea India maritime corridor crude oil LNG Middle East Indian Ocean Hormuz Red Sea Suez Canal energy imports shipping logistics procurement energy security."
+}

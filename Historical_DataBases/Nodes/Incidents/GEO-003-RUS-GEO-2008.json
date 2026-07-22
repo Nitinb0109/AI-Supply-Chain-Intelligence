@@ -1,0 +1,220 @@
+{
+  "incident_id": "GEO-003-RUS-GEO-2008",
+  "incident_name": "Russia-Georgia War",
+  "category": "military_conflict",
+  "subcategory": "interstate_war",
+
+  "description": "The Russia-Georgia War was a five-day military conflict fought in August 2008 between Georgia, Russia, and the Russian-backed regions of South Ossetia and Abkhazia. The conflict resulted in Russian recognition of South Ossetia and Abkhazia as independent states and increased geopolitical tensions between Russia and Western countries.",
+
+  "status": "resolved_with_ongoing_dispute",
+  "severity": 7,
+
+  "countries": [
+    "Russia",
+    "Georgia"
+  ],
+
+  "primary_region": "South Caucasus",
+
+  "start_date": "2008-08-07",
+  "end_date": "2008-08-12",
+
+  "timeline": [
+    {
+      "date": "2008-08-07",
+      "event": "Georgia launches military operation in South Ossetia.",
+      "category": "military"
+    },
+    {
+      "date": "2008-08-08",
+      "event": "Russia begins large-scale military intervention.",
+      "category": "military"
+    },
+    {
+      "date": "2008-08-09",
+      "event": "Russian forces advance into Georgian territory.",
+      "category": "ground_offensive"
+    },
+    {
+      "date": "2008-08-10",
+      "event": "Russian naval blockade established in the Black Sea.",
+      "category": "naval"
+    },
+    {
+      "date": "2008-08-12",
+      "event": "EU-mediated ceasefire agreement signed.",
+      "category": "ceasefire"
+    },
+    {
+      "date": "2008-08-26",
+      "event": "Russia recognizes South Ossetia and Abkhazia as independent states.",
+      "category": "diplomatic"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "troop_buildup": true,
+    "border_tension": true,
+    "territorial_dispute": true,
+    "proxy_conflict": true,
+    "annexation_attempt": false,
+    "nuclear_rhetoric": false
+  },
+
+  "military_signals": {
+    "active_combat": true,
+    "ground_invasion": true,
+    "air_strikes": true,
+    "missile_attacks": true,
+    "drone_attacks": false,
+    "naval_activity": true,
+    "cyber_attacks": true
+  },
+
+  "diplomatic_signals": {
+    "un_security_council_action": true,
+    "sanctions_imposed": false,
+    "ceasefire_attempts": true,
+    "peace_talks": true,
+    "international_condemnation": true
+  },
+
+  "economic_signals": {
+    "sanctions_severity": "low",
+    "asset_freezes": false,
+    "trade_restrictions": "minimal",
+    "currency_impact": "Georgian lari depreciated during the conflict."
+  },
+
+  "sanctions": {
+    "imposing_bodies": [],
+    "measures": [],
+    "status": "none"
+  },
+
+  "energy_market": {
+    "brent": {
+      "price_before_usd": 118.0,
+      "price_peak_usd": 124.0,
+      "percent_change_to_peak": 5.1
+    },
+
+    "wti": {
+      "price_before_usd": 119.0,
+      "price_peak_usd": 125.0,
+      "percent_change_to_peak": 5.0
+    },
+
+    "natural_gas": {
+      "impact": "Minor concerns over Caucasus energy transit routes."
+    },
+
+    "market_sentiment": "moderately_bullish"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Black Sea Shipping Routes"
+    ],
+
+    "affected_ports": [
+      "Poti"
+    ],
+
+    "shipping_delays": "Temporary disruptions",
+
+    "marine_risk_level": "medium"
+  },
+
+  "ports": {
+    "disrupted": [
+      "Poti"
+    ],
+
+    "status": "Operations restored after ceasefire."
+  },
+
+  "commodities": {
+    "crude_oil": "Limited impact on Caspian export routes.",
+    "natural_gas": "Transit concerns through Georgia.",
+    "metals": "Minor export delays."
+  },  "india_impact": {
+    "oil_imports_shift": "No significant change in crude oil imports.",
+    "fuel_inflation": "Negligible",
+    "trade_deficit_impact": "Minimal",
+    "government_response": "India closely monitored the situation while maintaining balanced diplomatic relations with Russia and Georgia."
+  },
+
+  "global_impact": {
+    "global_inflation": "Very limited",
+    "stock_markets": "Short-term decline in European markets",
+    "food_prices": "No major impact",
+    "supply_chain_disruption": "Localized disruption in the Caucasus region",
+    "shipping_impact": "Temporary disruption in Black Sea logistics",
+    "energy_security_impact": "Raised concerns over security of the Baku-Tbilisi-Ceyhan (BTC) oil pipeline corridor."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "Middle East",
+      "North Sea"
+    ],
+    "alternative_shipping_routes": [
+      "Mediterranean Route"
+    ],
+    "risk_mitigation": "Energy companies increased monitoring of transit routes through the Caucasus."
+  },
+
+  "ai_features": {
+    "war": 1,
+    "territorial_dispute": 1,
+    "troop_buildup": 1,
+    "missile_attack": 1,
+    "cyber_attack": 1,
+    "shipping_disruption": 1,
+    "sanctions": 0,
+    "oil_price_before": 118.0,
+    "oil_price_peak": 124.0,
+    "oil_price_change_percent": 5.1,
+    "risk_score": 7.4,
+    "market_volatility": 5,
+    "sentiment_score": -0.3,
+    "india_dependency": 0,
+    "supplier_risk": 5
+  },
+
+  "outcome": {
+    "current_status": "Conflict ended with ceasefire; South Ossetia and Abkhazia remain disputed territories.",
+    "long_term_effects": [
+      "Russia strengthened military presence in South Ossetia and Abkhazia.",
+      "NATO-Russia relations deteriorated.",
+      "Highlighted geopolitical risks to Caucasus energy corridors.",
+      "Served as an early warning of future Russia-Ukraine conflicts."
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-002-CRIMEA-2014",
+    "GEO-004-DONBAS-2014"
+  ],
+
+  "references": [
+    {
+      "source": "BBC",
+      "title": "Russia-Georgia War Timeline"
+    },
+    {
+      "source": "Council on Foreign Relations",
+      "title": "Russia's Intervention in Georgia"
+    },
+    {
+      "source": "EIA",
+      "title": "Energy Transit Routes in the Caucasus"
+    }
+  ],
+
+  "llm_summary": "The Russia-Georgia War of August 2008 was a brief but significant military conflict centered on South Ossetia and Abkhazia. Following escalating tensions, Georgia launched military operations in South Ossetia, prompting a rapid Russian military response involving ground, air, naval, and cyber operations. A ceasefire mediated by the European Union ended active fighting within five days, but Russia later recognized South Ossetia and Abkhazia as independent states. Although global energy markets experienced only modest price increases, the conflict exposed vulnerabilities in the strategically important Caucasus energy corridor, particularly the Baku-Tbilisi-Ceyhan oil pipeline. The war increased geopolitical tensions between Russia and Western countries and became an important precursor to later conflicts involving Crimea and Ukraine.",
+
+  "embedding_text": "The Russia-Georgia War began on 7 August 2008 when Georgia launched military operations in South Ossetia, followed by rapid Russian intervention. The conflict lasted five days before a European Union-mediated ceasefire. Russia later recognized South Ossetia and Abkhazia as independent states. Energy markets experienced limited price increases, but concerns emerged over the security of the Caucasus energy corridor and Black Sea shipping routes. The conflict demonstrated Russia's willingness to use military force in neighboring states and foreshadowed later events including the annexation of Crimea in 2014 and the full-scale invasion of Ukraine in 2022."
+}

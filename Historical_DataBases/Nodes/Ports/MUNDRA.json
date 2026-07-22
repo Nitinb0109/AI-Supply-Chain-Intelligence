@@ -1,0 +1,110 @@
+{
+  "port_id": "PORT-001",
+
+  "port_name": "Mundra Port",
+
+  "state": "Gujarat",
+
+  "country": "India",
+
+  "port_type": "Deep Sea Commercial Port",
+
+  "description": "Mundra Port is India's largest commercial port and one of the country's most important energy import gateways. It handles crude oil, LNG, coal, petroleum products, and container cargo. Its strategic location on the Arabian Sea enables efficient imports from the Middle East, Africa, Europe, and North America.",
+
+  "coordinates": {
+    "latitude": 22.839,
+    "longitude": 69.721
+  },
+
+  "operator": "Adani Ports and SEZ Ltd.",
+
+  "major_imports": [
+    "Crude Oil",
+    "LNG",
+    "Coal",
+    "Petroleum Products",
+    "Chemicals"
+  ],
+
+  "major_exports": [
+    "Petroleum Products",
+    "Chemicals",
+    "Containers"
+  ],
+
+  "connected_shipping_routes": [
+    "Arabian Sea",
+    "Strait of Hormuz",
+    "Bab el-Mandeb Strait",
+    "Suez Canal",
+    "Cape of Good Hope"
+  ],
+
+  "connected_suppliers": [
+    "Saudi Arabia",
+    "Iraq",
+    "United Arab Emirates",
+    "Kuwait",
+    "Qatar",
+    "Russia",
+    "United States"
+  ],
+
+  "connected_refineries": [
+    "Jamnagar Refinery",
+    "Vadinar Refinery"
+  ],
+
+  "annual_capacity": {
+    "cargo": "200+ Million Tonnes",
+    "containers": "7+ Million TEUs"
+  },
+
+  "storage_facilities": [
+    "Crude Oil Storage",
+    "LNG Storage",
+    "Tank Farms",
+    "Container Yard"
+  ],
+
+  "major_risks": [
+    "Cyclones",
+    "Port Congestion",
+    "Cyber Attacks",
+    "Oil Spill",
+    "Shipping Delays"
+  ],
+
+  "alternative_ports": [
+    "Sikka",
+    "Mumbai",
+    "Kandla"
+  ],
+
+  "importance_to_india": {
+    "level": "Critical",
+    "reason": "India's largest commercial port and a major gateway for crude oil and LNG imports."
+  },
+
+  "historical_incidents": [
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 7.4,
+
+  "ai_features": {
+    "energy_import_hub": 1,
+    "deep_sea_port": 1,
+    "container_port": 1,
+    "crude_import": 1,
+    "lng_import": 1,
+    "western_india": 1,
+    "geopolitical_exposure": 7
+  },
+
+  "llm_summary": "Mundra Port is India's largest commercial port and a critical gateway for energy imports. Disruptions affecting the Arabian Sea, Strait of Hormuz, or Red Sea can directly impact cargo arriving at Mundra. The port plays an important role in maintaining India's energy supply chain resilience.",
+
+  "embedding_text": "Mundra Port Gujarat India Arabian Sea crude oil LNG imports Adani energy port Strait of Hormuz Suez Canal Red Sea Jamnagar Vadinar logistics energy security."
+}

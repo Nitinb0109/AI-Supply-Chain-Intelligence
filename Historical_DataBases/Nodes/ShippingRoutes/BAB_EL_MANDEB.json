@@ -1,0 +1,98 @@
+{
+  "route_id": "ROUTE-002",
+
+  "route_name": "Bab el-Mandeb Strait",
+
+  "route_type": "Maritime Chokepoint",
+
+  "region": "Red Sea / Gulf of Aden",
+
+  "description": "The Bab el-Mandeb Strait is a strategic maritime chokepoint connecting the Red Sea to the Gulf of Aden and the Arabian Sea. It serves as a critical gateway for energy shipments traveling between Europe, the Middle East, Asia, and India via the Suez Canal.",
+
+  "connected_countries": [
+    "Yemen",
+    "Djibouti",
+    "Eritrea"
+  ],
+
+  "connected_ports": [
+    "Port of Djibouti",
+    "Port of Aden",
+    "Port of Hodeidah"
+  ],
+
+  "connected_suppliers": [
+    "Saudi Arabia",
+    "Iraq",
+    "United Arab Emirates",
+    "Kuwait",
+    "Qatar",
+    "United States"
+  ],
+
+  "destination_ports_india": [
+    "Mundra",
+    "Sikka",
+    "Mumbai",
+    "Paradip",
+    "Kochi",
+    "Chennai"
+  ],
+
+  "major_commodities": [
+    "Crude Oil",
+    "LNG",
+    "LPG",
+    "Petroleum Products",
+    "Container Cargo"
+  ],
+
+  "importance_to_india": {
+    "level": "Very High",
+    "reason": "Imports from Europe, the Mediterranean, the United States, and some Middle Eastern shipments depend on this route through the Red Sea and Suez Canal."
+  },
+
+  "alternative_routes": [
+    "Cape of Good Hope"
+  ],
+
+  "major_risks": [
+    "Armed Conflict",
+    "Missile Attacks",
+    "Drone Attacks",
+    "Piracy",
+    "Naval Blockade",
+    "Terrorist Activity",
+    "Shipping Delays"
+  ],
+
+  "historical_incidents": [
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "impact_on_india": {
+    "oil_supply": "High",
+    "lng_supply": "Medium",
+    "shipping_cost": "Very High",
+    "procurement_risk": "High"
+  },
+
+  "risk_score": 9.2,
+
+  "ai_features": {
+    "chokepoint": 1,
+    "oil_route": 1,
+    "lng_route": 1,
+    "red_sea_route": 1,
+    "suez_dependency": 1,
+    "india_dependency": 1,
+    "alternative_available": 1,
+    "geopolitical_risk": 9
+  },
+
+  "llm_summary": "The Bab el-Mandeb Strait is a vital maritime chokepoint connecting the Red Sea with the Arabian Sea. Disruptions due to conflicts, piracy, or attacks can force ships to reroute around the Cape of Good Hope, increasing transit time, freight costs, insurance premiums, and procurement risks for India.",
+
+  "embedding_text": "Bab el-Mandeb Strait Red Sea Gulf of Aden India shipping route Suez Canal Cape of Good Hope piracy Houthi attacks maritime chokepoint crude oil LNG energy security procurement risk."
+}

@@ -1,0 +1,153 @@
+{
+  "commodity_id": "COM-002",
+
+  "commodity_name": "Brent Crude",
+
+  "commodity_type": "Crude Oil Benchmark",
+
+  "description": "Brent Crude is the world's leading benchmark for pricing internationally traded crude oil. It is produced from oil fields in the North Sea and serves as the pricing reference for a large share of India's imported crude oil.",
+
+  "category": "Benchmark Crude Oil",
+
+  "api_gravity": 38.3,
+
+  "sulfur_content_percent": 0.37,
+
+  "crude_quality": "Light Sweet",
+
+  "producing_region": "North Sea",
+
+  "producing_countries": [
+    "United Kingdom",
+    "Norway"
+  ],
+
+  "major_global_suppliers": [
+    "SUP-007"
+  ],
+
+  "major_importing_ports": [
+    "PORT-001",
+    "PORT-002",
+    "PORT-003",
+    "PORT-004",
+    "PORT-005",
+    "PORT-006",
+    "PORT-007",
+    "PORT-008"
+  ],
+
+  "processed_at_refineries": [
+    "REF-001",
+    "REF-002",
+    "REF-003",
+    "REF-004",
+    "REF-005",
+    "REF-006",
+    "REF-007",
+    "REF-008",
+    "REF-009",
+    "REF-010",
+    "REF-011"
+  ],
+
+  "shipping_routes": [
+    "ROUTE-003",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "derived_products": [
+    "COM-006",
+    "COM-007",
+    "COM-008",
+    "COM-009",
+    "COM-010"
+  ],
+
+  "substitutes": [
+    {
+      "commodity_id": "COM-003",
+      "substitution_score": 0.95,
+      "notes": "WTI has similar light sweet characteristics."
+    },
+    {
+      "commodity_id": "COM-004",
+      "substitution_score": 0.70,
+      "notes": "Urals crude can be blended depending on refinery configuration."
+    }
+  ],
+
+  "major_consuming_sectors": [
+    "Transportation",
+    "Petrochemical Industry",
+    "Manufacturing",
+    "Power Generation"
+  ],
+
+  "strategic_importance": {
+    "level": "Very High",
+    "reason": "Primary benchmark used for pricing India's imported crude oil and global oil contracts."
+  },
+
+  "price_benchmark": {
+    "benchmark_name": "ICE Brent",
+    "trading_exchange": "ICE Futures Europe",
+    "currency": "USD per Barrel"
+  },
+
+  "major_risks": [
+    "North Sea Production Decline",
+    "Global Geopolitical Conflicts",
+    "Shipping Disruptions",
+    "Oil Market Volatility",
+    "OPEC+ Production Decisions",
+    "Financial Market Speculation"
+  ],
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-002-GULF-WAR-1990",
+    "GEO-003-ARAB-OIL-EMBARGO-1973",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 8.8,
+
+  "ai_features": {
+    "benchmark_crude": 1,
+    "light_sweet": 1,
+    "global_reference": 1,
+    "high_liquidity": 1,
+    "pricing_reference": 1,
+    "geopolitical_exposure": 9
+  },
+
+  "market_indicators": {
+    "tracked_indices": [
+      "ICE Brent Futures",
+      "Brent Spot Price"
+    ],
+    "currency": "USD per Barrel",
+    "trading_hours": "Global"
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "Brent Crude",
+      "ICE Brent",
+      "Brent Oil Price",
+      "North Sea Oil",
+      "Global Oil Prices",
+      "Oil Futures"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "Brent Crude is the world's most widely used oil pricing benchmark and serves as the reference price for much of India's imported crude oil. Changes in Brent prices directly influence India's crude import bill, refinery economics, fuel prices and overall energy security.",
+
+  "embedding_text": "Brent crude benchmark North Sea ICE Brent oil price India crude imports light sweet crude refinery pricing energy security global oil market."
+}

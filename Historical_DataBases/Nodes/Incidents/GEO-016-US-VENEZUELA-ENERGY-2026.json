@@ -1,0 +1,259 @@
+{
+  "incident_id": "GEO-016-US-VENEZUELA-ENERGY-2026",
+  "incident_name": "U.S.–Venezuela Energy and Sanctions Developments (2026)",
+
+  "category": "energy_geopolitics",
+  "subcategory": "sanctions_and_oil_markets",
+
+  "incident_type": "live",
+
+  "description": "During 2026, U.S. policy toward Venezuela's oil sector evolved through new sanctions licenses, regulatory changes, and support for renewed investment in Venezuela's energy industry. These developments affected global crude supply expectations, investment decisions, and procurement strategies for heavy crude oil.",
+
+  "status": "ongoing",
+
+  "severity": 8,
+
+  "confidence": 0.94,
+
+  "last_updated": "2026-07-18",
+
+  "countries": [
+    "United States",
+    "Venezuela",
+    "India",
+    "China",
+    "Spain",
+    "Italy"
+  ],
+
+  "primary_region": "Latin America",
+
+  "start_date": "2026-01-01",
+  "end_date": null,
+
+  "timeline": [
+    {
+      "date": "2026-01",
+      "event": "U.S. announces an energy arrangement involving Venezuelan crude and selective sanctions changes.",
+      "category": "energy_policy"
+    },
+    {
+      "date": "2026-02",
+      "event": "New U.S. licenses allow major international energy companies to resume or expand certain oil and gas operations in Venezuela.",
+      "category": "sanctions_relief"
+    },
+    {
+      "date": "2026-04",
+      "event": "Additional financial restrictions are eased for selected Venezuelan banking and energy-related transactions.",
+      "category": "financial_policy"
+    },
+    {
+      "date": "2026-06",
+      "event": "OFAC issues updated Venezuela-related general licenses affecting energy and commercial activities.",
+      "category": "regulation"
+    },
+    {
+      "date": "2026-07",
+      "event": "International oil companies continue evaluating new investments and production opportunities in Venezuela.",
+      "category": "investment"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "sanctions": true,
+    "sanctions_relief": true,
+    "energy_diplomacy": true,
+    "oil_sector_reforms": true,
+    "foreign_investment": true,
+    "resource_security": true
+  },
+
+  "military_signals": {
+    "active_combat": false,
+    "naval_operations": false,
+    "air_strikes": false,
+    "cyber_operations": false,
+    "political_instability": true
+  },
+
+  "diplomatic_signals": {
+    "bilateral_negotiations": true,
+    "energy_cooperation": true,
+    "sanctions_review": true,
+    "international_investment": true
+  },
+
+  "economic_signals": {
+    "oil_supply_expectations": "improving",
+    "investment_activity": "increasing",
+    "market_sentiment": "moderately_positive",
+    "policy_uncertainty": "high"
+  },
+
+  "sanctions": {
+    "imposing_body": "United States (OFAC)",
+    "status": "partially_relaxed",
+    "measures": [
+      "General licenses",
+      "Targeted sanctions",
+      "Energy-sector authorizations",
+      "Financial restrictions"
+    ]
+  },
+
+  "energy_market": {
+    "commodity": "Heavy crude oil",
+    "production_outlook": "expected_to_increase",
+    "global_supply_effect": "moderate",
+    "opec_relevance": true,
+    "market_sentiment": "bullish_for_supply"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Caribbean Sea",
+      "Gulf of Mexico",
+      "Atlantic crude export routes"
+    ],
+
+    "affected_ports": [
+      "José Terminal",
+      "Puerto La Cruz"
+    ],
+
+    "marine_risk_level": "low"
+  },
+
+  "ports": {
+    "status": "Export terminals remain operational while investment and export capacity gradually expand."
+  },
+
+  "commodities": {
+    "heavy_crude": "Primary commodity affected.",
+    "refined_products": "Potential increase in exports with higher production.",
+    "petroleum_products": "Trade flows depend on future sanctions policy."
+  },
+    "india_impact": {
+    "oil_imports_shift": "India may benefit from additional heavy crude availability if exports expand and commercial conditions become favorable.",
+    "fuel_inflation": "Greater global crude supply could help moderate fuel price pressures.",
+    "trade_deficit_impact": "Stable oil prices may reduce energy import costs.",
+    "government_response": "Continue supplier diversification, monitor sanctions compliance, and evaluate commercial opportunities with Venezuelan crude exporters."
+  },
+
+  "global_impact": {
+    "global_inflation": "Additional crude supply could ease inflationary pressure in energy-importing economies.",
+    "stock_markets": "Energy companies with Venezuelan exposure may benefit from improved investment opportunities.",
+    "shipping_impact": "Crude tanker traffic from the Caribbean is expected to increase if exports expand.",
+    "energy_security_impact": "Greater supply diversification reduces dependence on a limited number of major oil exporters.",
+    "supply_chain_disruption": "Minimal direct disruption; the primary effect is increased supply flexibility."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "Venezuela",
+      "Brazil",
+      "Guyana",
+      "United States",
+      "Canada"
+    ],
+    "alternative_shipping_routes": [
+      "Caribbean Sea",
+      "Atlantic Ocean",
+      "Panama Canal"
+    ],
+    "risk_mitigation": "Continuously monitor sanctions policy, diversify crude procurement, use multi-origin sourcing, and include sanctions-compliance checks before signing long-term contracts."
+  },
+
+  "live_status": {
+    "active": true,
+    "last_verified": "2026-07-18",
+    "monitoring_frequency": "weekly",
+    "escalation_level": "medium"
+  },
+
+  "forecast_features": {
+    "sanctions_policy_change_probability": 0.60,
+    "production_growth_probability": 0.75,
+    "foreign_investment_probability": 0.78,
+    "oil_export_growth_probability": 0.72,
+    "market_stability_probability": 0.58
+  },
+
+  "predicted_next_events": [
+    {
+      "event": "Additional OFAC license updates",
+      "probability": 0.66
+    },
+    {
+      "event": "Expansion of international energy investments",
+      "probability": 0.71
+    },
+    {
+      "event": "Increase in Venezuelan crude exports",
+      "probability": 0.73
+    },
+    {
+      "event": "Further diplomatic negotiations on sanctions",
+      "probability": 0.61
+    }
+  ],
+
+  "ai_features": {
+    "sanctions": 1,
+    "sanctions_relief": 1,
+    "energy_diplomacy": 1,
+    "oil_production_growth": 1,
+    "foreign_investment": 1,
+    "heavy_crude": 1,
+    "shipping_growth": 1,
+    "risk_score": 7.6,
+    "market_volatility": 5,
+    "supplier_risk": 6,
+    "sentiment_score": 0.42
+  },
+
+  "outcome": {
+    "current_status": "Energy-sector activity is gradually recovering under evolving sanctions policies and renewed international investment.",
+    "expected_long_term_effects": [
+      "Higher Venezuelan oil production.",
+      "More diversified global crude supply.",
+      "Reduced pressure on heavy crude markets.",
+      "Greater geopolitical importance of sanctions policy.",
+      "Expansion of energy investments in Latin America."
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-008-ARAB-OIL-EMBARGO-1973",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-014-RUSSIA-EU-GAS-CRISIS-2021",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "references": [
+    {
+      "source": "U.S. Department of the Treasury (OFAC)",
+      "title": "Venezuela Sanctions and General Licenses"
+    },
+    {
+      "source": "U.S. Energy Information Administration",
+      "title": "International Energy Outlook"
+    },
+    {
+      "source": "International Energy Agency",
+      "title": "Oil Market Report"
+    },
+    {
+      "source": "OPEC",
+      "title": "Monthly Oil Market Report"
+    },
+    {
+      "source": "Reuters",
+      "title": "Coverage of Venezuela Energy Developments"
+    }
+  ],
+
+  "llm_summary": "The U.S.–Venezuela Energy and Sanctions Developments highlight how sanctions policy, licensing decisions, and foreign investment can reshape global oil supply without military conflict. Changes in export permissions and production capacity influence heavy crude availability, procurement strategies, and global energy prices. Organizations should monitor sanctions updates, diversify suppliers, and maintain compliance-focused procurement processes.",
+
+  "embedding_text": "US Venezuela energy 2026, OFAC sanctions, sanctions relief, heavy crude oil, Venezuelan oil exports, energy diplomacy, foreign investment, Latin America energy security, procurement strategy, oil market forecasting, supplier diversification, geopolitical risk, global crude supply."
+}

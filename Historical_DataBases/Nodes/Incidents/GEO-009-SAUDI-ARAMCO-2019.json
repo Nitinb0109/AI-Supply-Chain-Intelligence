@@ -1,0 +1,236 @@
+{
+  "incident_id": "GEO-009-SAUDI-ARAMCO-2019",
+  "incident_name": "Saudi Aramco Abqaiq–Khurais Drone and Missile Attacks",
+  "category": "energy_infrastructure_attack",
+  "subcategory": "drone_missile_attack",
+
+  "description": "On 14 September 2019, coordinated drone and cruise missile attacks targeted Saudi Aramco's Abqaiq processing facility and Khurais oil field. The attacks temporarily removed approximately 5.7 million barrels per day of crude oil production—about 5% of global supply—triggering the largest single-day oil price increase in decades and highlighting the vulnerability of critical energy infrastructure.",
+
+  "status": "resolved",
+  "severity": 9,
+
+  "countries": [
+    "Saudi Arabia",
+    "Iran",
+    "United States",
+    "Yemen"
+  ],
+
+  "primary_region": "Middle East",
+
+  "start_date": "2019-09-14",
+  "end_date": "2019-10-01",
+
+  "timeline": [
+    {
+      "date": "2019-09-14",
+      "event": "Drone and cruise missile attacks strike Abqaiq and Khurais facilities.",
+      "category": "attack"
+    },
+    {
+      "date": "2019-09-14",
+      "event": "Saudi Arabia shuts down approximately 5.7 million barrels/day of oil production.",
+      "category": "energy_disruption"
+    },
+    {
+      "date": "2019-09-16",
+      "event": "Global crude oil prices record the largest one-day increase in decades.",
+      "category": "market_reaction"
+    },
+    {
+      "date": "2019-09-18",
+      "event": "United States and Saudi Arabia attribute the attacks to Iran; Iran denies involvement.",
+      "category": "diplomatic"
+    },
+    {
+      "date": "2019-09-28",
+      "event": "Saudi Aramco restores most production capacity ahead of schedule.",
+      "category": "recovery"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "energy_infrastructure_attack": true,
+    "drone_warfare": true,
+    "regional_tension": true,
+    "proxy_conflict": true,
+    "oil_supply_disruption": true,
+    "state_attribution_dispute": true
+  },
+
+  "military_signals": {
+    "drone_attacks": true,
+    "cruise_missiles": true,
+    "air_defense_failure": true,
+    "ground_invasion": false,
+    "air_strikes": false,
+    "naval_activity": false,
+    "cyber_attacks": false
+  },
+
+  "diplomatic_signals": {
+    "international_condemnation": true,
+    "us_saudi_coordination": true,
+    "iran_denial": true,
+    "un_investigation": true,
+    "sanctions_discussion": true
+  },
+
+  "economic_signals": {
+    "sanctions_severity": "medium",
+    "asset_freezes": false,
+    "trade_restrictions": "limited",
+    "currency_impact": "Temporary appreciation of safe-haven currencies and increased oil market uncertainty."
+  },
+
+  "sanctions": {
+    "imposing_bodies": [
+      "United States"
+    ],
+    "measures": [
+      "Additional sanctions on Iranian entities",
+      "Financial restrictions"
+    ],
+    "status": "active_after_attack"
+  },
+
+  "energy_market": {
+    "brent": {
+      "price_before_usd": 60.2,
+      "price_peak_usd": 69.0,
+      "percent_change_to_peak": 14.6
+    },
+
+    "wti": {
+      "price_before_usd": 54.9,
+      "price_peak_usd": 63.3,
+      "percent_change_to_peak": 15.3
+    },
+
+    "production_loss": {
+      "barrels_per_day": 5700000,
+      "global_supply_share_percent": 5.0
+    },
+
+    "market_sentiment": "strongly_bullish"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Persian Gulf",
+      "Strait of Hormuz"
+    ],
+
+    "affected_ports": [
+      "Ras Tanura",
+      "Juaymah"
+    ],
+
+    "shipping_delays": "Limited operational delays but elevated regional security concerns.",
+
+    "marine_risk_level": "high"
+  },
+
+  "ports": {
+    "disrupted": [
+      "Ras Tanura Export Terminal"
+    ],
+
+    "status": "Exports continued using inventories while production recovered."
+  },
+
+  "commodities": {
+    "crude_oil": "Largest temporary disruption to Saudi crude production.",
+    "condensate": "Processing temporarily affected.",
+    "refined_products": "Exports maintained through inventory management."
+  },
+    "india_impact": {
+    "oil_imports_shift": "India monitored Saudi export schedules closely while maintaining procurement from multiple Middle Eastern suppliers.",
+    "fuel_inflation": "Temporary upward pressure on domestic fuel prices due to the spike in international crude prices.",
+    "trade_deficit_impact": "Short-term increase in the crude oil import bill.",
+    "government_response": "The government assessed strategic petroleum reserves, coordinated with oil marketing companies, and continued supplier diversification."
+  },
+
+  "global_impact": {
+    "global_inflation": "Limited because Saudi Arabia restored production rapidly.",
+    "stock_markets": "Energy stocks gained while broader markets experienced brief volatility.",
+    "food_prices": "Minimal direct impact.",
+    "supply_chain_disruption": "Short-lived disruption in global crude supply chains.",
+    "shipping_impact": "Higher insurance costs and increased security monitoring for Gulf shipping.",
+    "energy_security_impact": "Highlighted the vulnerability of critical oil infrastructure to asymmetric attacks."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "United Arab Emirates",
+      "Iraq",
+      "Russia",
+      "United States"
+    ],
+    "alternative_shipping_routes": [
+      "Red Sea export routes",
+      "Fujairah Oil Terminal"
+    ],
+    "risk_mitigation": "Importers increased inventory buffers, diversified suppliers, strengthened infrastructure risk assessments, and incorporated geopolitical monitoring into procurement planning."
+  },
+
+  "ai_features": {
+    "energy_infrastructure_attack": 1,
+    "drone_attack": 1,
+    "cruise_missile_attack": 1,
+    "oil_supply_disruption": 1,
+    "proxy_conflict": 1,
+    "shipping_disruption": 1,
+    "sanctions": 1,
+    "production_loss_bpd": 5700000,
+    "global_supply_loss_percent": 5.0,
+    "oil_price_before": 60.2,
+    "oil_price_peak": 69.0,
+    "oil_price_change_percent": 14.6,
+    "risk_score": 9.4,
+    "market_volatility": 9,
+    "sentiment_score": -0.72,
+    "india_dependency": 1,
+    "supplier_risk": 9
+  },
+
+  "outcome": {
+    "current_status": "Saudi Aramco restored nearly all lost production within weeks, preventing a prolonged global energy crisis.",
+    "long_term_effects": [
+      "Greater investment in protecting critical energy infrastructure.",
+      "Expanded use of drones and missile defense systems around oil facilities.",
+      "Improved business continuity planning for oil producers.",
+      "Greater emphasis on strategic petroleum reserves and diversified procurement.",
+      "Renewed focus on geopolitical risk assessment for energy markets."
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-008-ARAB-OIL-EMBARGO-1973",
+    "GEO-007-GULF-WAR-1990",
+    "GEO-001-RUS-UKR-2022"
+  ],
+
+  "references": [
+    {
+      "source": "International Energy Agency",
+      "title": "Oil Market Report – September 2019"
+    },
+    {
+      "source": "U.S. Energy Information Administration",
+      "title": "Saudi Arabia Country Analysis Brief"
+    },
+    {
+      "source": "Saudi Aramco",
+      "title": "Operational Update Following September 2019 Attacks"
+    },
+    {
+      "source": "International Institute for Strategic Studies",
+      "title": "Analysis of the Abqaiq and Khurais Attacks"
+    }
+  ],
+
+  "llm_summary": "On 14 September 2019, coordinated drone and cruise missile attacks targeted Saudi Aramco's Abqaiq processing facility and Khurais oil field, temporarily removing approximately 5.7 million barrels per day of production—around 5% of global oil supply. Brent crude recorded its largest single-day price increase in decades. Rapid restoration of production prevented a prolonged supply crisis, but the incident demonstrated that targeted attacks on critical energy infrastructure can create immediate market volatility, procurement uncertainty, and increased maritime security risks even without a conventional interstate war.",
+
+  "embedding_text": "The 2019 Saudi Aramco Abqaiq-Khurais attacks demonstrated how precision drone and cruise missile strikes against critical energy infrastructure can instantly disrupt global oil markets. Approximately 5.7 million barrels per day of production were temporarily lost, causing a sharp rise in crude prices and highlighting vulnerabilities in energy supply chains. Procurement strategies emphasized supplier diversification, strategic inventories, infrastructure resilience, and real-time geopolitical monitoring to mitigate future supply shocks."
+}

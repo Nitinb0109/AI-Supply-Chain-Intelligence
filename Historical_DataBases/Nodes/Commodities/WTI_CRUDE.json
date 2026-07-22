@@ -1,0 +1,158 @@
+{
+  "commodity_id": "COM-003",
+
+  "commodity_name": "West Texas Intermediate (WTI)",
+
+  "commodity_type": "Crude Oil Benchmark",
+
+  "description": "West Texas Intermediate (WTI) is a premium light sweet crude oil produced primarily in the United States. It is one of the world's three major crude oil benchmarks and is traded on the NYMEX. Indian refiners import WTI and similar US crude grades when market conditions and freight economics make them competitive.",
+
+  "category": "Benchmark Crude Oil",
+
+  "api_gravity": 39.6,
+
+  "sulfur_content_percent": 0.24,
+
+  "crude_quality": "Light Sweet",
+
+  "producing_region": "Permian Basin and Other US Fields",
+
+  "producing_countries": [
+    "United States"
+  ],
+
+  "major_global_suppliers": [
+    "SUP-007"
+  ],
+
+  "major_importing_ports": [
+    "PORT-001",
+    "PORT-002",
+    "PORT-004",
+    "PORT-005",
+    "PORT-006",
+    "PORT-008"
+  ],
+
+  "processed_at_refineries": [
+    "REF-001",
+    "REF-002",
+    "REF-004",
+    "REF-005",
+    "REF-006",
+    "REF-007",
+    "REF-008"
+  ],
+
+  "compatible_refineries": {
+    "ideal": [
+      "REF-001",
+      "REF-002",
+      "REF-007"
+    ],
+    "acceptable": [
+      "REF-004",
+      "REF-005",
+      "REF-006",
+      "REF-008"
+    ]
+  },
+
+  "shipping_routes": [
+    "ROUTE-005",
+    "ROUTE-003",
+    "ROUTE-006"
+  ],
+
+  "derived_products": [
+    "COM-006",
+    "COM-007",
+    "COM-008",
+    "COM-009",
+    "COM-010"
+  ],
+
+  "substitutes": [
+    {
+      "commodity_id": "COM-002",
+      "substitution_score": 0.96,
+      "notes": "Brent has similar light sweet characteristics."
+    },
+    {
+      "commodity_id": "COM-004",
+      "substitution_score": 0.68,
+      "notes": "Urals crude can be blended in suitable refinery configurations."
+    }
+  ],
+
+  "major_consuming_sectors": [
+    "Transportation",
+    "Petrochemical Industry",
+    "Manufacturing",
+    "Power Generation"
+  ],
+
+  "strategic_importance": {
+    "level": "High",
+    "reason": "Provides diversification away from Middle Eastern crude supplies and acts as an alternative source during geopolitical disruptions."
+  },
+
+  "price_benchmark": {
+    "benchmark_name": "WTI",
+    "trading_exchange": "New York Mercantile Exchange (NYMEX)",
+    "currency": "USD per Barrel"
+  },
+
+  "major_risks": [
+    "US Production Decline",
+    "Hurricane Disruptions",
+    "Pipeline Bottlenecks",
+    "Export Terminal Congestion",
+    "Oil Price Volatility",
+    "Trade Policy Changes"
+  ],
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 7.6,
+
+  "ai_features": {
+    "benchmark_crude": 1,
+    "light_sweet": 1,
+    "us_origin": 1,
+    "alternative_supply": 1,
+    "pricing_reference": 1,
+    "geopolitical_exposure": 6
+  },
+
+  "market_indicators": {
+    "tracked_indices": [
+      "NYMEX WTI Futures",
+      "WTI Spot Price"
+    ],
+    "currency": "USD per Barrel",
+    "trading_hours": "Global"
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "WTI Crude",
+      "West Texas Intermediate",
+      "NYMEX Oil",
+      "US Crude Exports",
+      "Permian Basin",
+      "WTI Futures"
+    ],
+    "priority": "High"
+  },
+
+  "llm_summary": "West Texas Intermediate (WTI) is a globally traded light sweet crude benchmark produced in the United States. Although India imports smaller volumes of WTI than Middle Eastern crude, it provides valuable supply diversification and can become economically attractive during periods of favorable pricing or geopolitical disruptions.",
+
+  "embedding_text": "WTI West Texas Intermediate US crude Permian Basin NYMEX benchmark crude India imports light sweet refinery diversification energy security global oil market."
+}

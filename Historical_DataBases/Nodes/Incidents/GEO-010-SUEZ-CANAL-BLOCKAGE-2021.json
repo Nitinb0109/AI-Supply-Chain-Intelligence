@@ -1,0 +1,237 @@
+{
+  "incident_id": "GEO-010-SUEZ-CANAL-BLOCKAGE-2021",
+  "incident_name": "Ever Given Suez Canal Blockage",
+  "category": "supply_chain_disruption",
+  "subcategory": "maritime_chokepoint",
+
+  "description": "On 23 March 2021, the ultra-large container vessel Ever Given ran aground in the Suez Canal during high winds, completely blocking one of the world's busiest maritime trade routes for six days. The incident disrupted global supply chains, delayed hundreds of ships, increased freight costs, and highlighted the vulnerability of critical maritime chokepoints.",
+
+  "status": "resolved",
+  "severity": 8,
+
+  "countries": [
+    "Egypt",
+    "Japan",
+    "Taiwan",
+    "Netherlands",
+    "Germany",
+    "China"
+  ],
+
+  "primary_region": "Suez Canal",
+
+  "start_date": "2021-03-23",
+  "end_date": "2021-03-29",
+
+  "timeline": [
+    {
+      "date": "2021-03-23",
+      "event": "Ever Given runs aground in the Suez Canal.",
+      "category": "accident"
+    },
+    {
+      "date": "2021-03-24",
+      "event": "Global shipping traffic halted in both directions.",
+      "category": "shipping_disruption"
+    },
+    {
+      "date": "2021-03-26",
+      "event": "More than 300 vessels accumulate at both ends of the canal.",
+      "category": "congestion"
+    },
+    {
+      "date": "2021-03-29",
+      "event": "Ever Given successfully refloated and canal reopened.",
+      "category": "recovery"
+    },
+    {
+      "date": "2021-04",
+      "event": "Global shipping schedules remain disrupted for several weeks.",
+      "category": "supply_chain"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "maritime_chokepoint": true,
+    "critical_trade_route": true,
+    "shipping_disruption": true,
+    "port_congestion": true,
+    "global_trade_impact": true,
+    "military_conflict": false
+  },
+
+  "military_signals": {
+    "active_combat": false,
+    "ground_invasion": false,
+    "air_strikes": false,
+    "missile_attacks": false,
+    "drone_attacks": false,
+    "naval_activity": false,
+    "cyber_attacks": false
+  },
+
+  "diplomatic_signals": {
+    "international_coordination": true,
+    "trade_consultations": true,
+    "shipping_authority_response": true,
+    "sanctions_imposed": false,
+    "ceasefire_attempts": false
+  },
+
+  "economic_signals": {
+    "sanctions_severity": "none",
+    "asset_freezes": false,
+    "trade_restrictions": "none",
+    "currency_impact": "Limited direct currency impact but increased logistics costs globally."
+  },
+
+  "sanctions": {
+    "imposing_bodies": [],
+    "measures": [],
+    "status": "none"
+  },
+
+  "energy_market": {
+    "brent": {
+      "price_before_usd": 64.4,
+      "price_peak_usd": 65.8,
+      "percent_change_to_peak": 2.2
+    },
+
+    "wti": {
+      "price_before_usd": 61.0,
+      "price_peak_usd": 62.3,
+      "percent_change_to_peak": 2.1
+    },
+
+    "natural_gas": {
+      "impact": "Temporary delays in LNG shipments through the canal."
+    },
+
+    "market_sentiment": "moderately_bullish"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Suez Canal",
+      "Mediterranean Sea",
+      "Red Sea"
+    ],
+
+    "affected_ports": [
+      "Port Said",
+      "Suez Port"
+    ],
+
+    "ships_delayed": 422,
+
+    "estimated_trade_blocked_usd_per_day": 9600000000,
+
+    "shipping_delays": "Global delays of several days to weeks.",
+
+    "marine_risk_level": "high"
+  },
+
+  "ports": {
+    "disrupted": [
+      "Port Said",
+      "Suez Port"
+    ],
+
+    "status": "Congestion continued for weeks after canal reopening."
+  },
+
+  "commodities": {
+    "container_cargo": "Large shipment delays across Asia-Europe trade.",
+    "crude_oil": "Temporary delays in tanker movements.",
+    "lng": "Some LNG shipments delayed.",
+    "consumer_goods": "Significant delivery delays worldwide."
+  },
+    "india_impact": {
+    "oil_imports_shift": "Minimal direct disruption to crude imports, although some tanker shipments experienced delays through the Suez Canal.",
+    "fuel_inflation": "Negligible short-term impact on domestic fuel prices.",
+    "trade_deficit_impact": "Temporary increase in logistics and freight costs for imports and exports.",
+    "government_response": "Indian exporters and importers rerouted selected cargo via the Cape of Good Hope, monitored shipment schedules, and increased inventory buffers for critical goods."
+  },
+
+  "global_impact": {
+    "global_inflation": "Higher freight costs contributed to inflationary pressures already emerging during the post-pandemic recovery.",
+    "stock_markets": "Shipping, logistics, and commodity markets experienced temporary volatility.",
+    "food_prices": "Limited direct impact, but delayed agricultural shipments increased transportation costs.",
+    "supply_chain_disruption": "Significant delays across Asia-Europe supply chains affecting automotive, electronics, retail, and manufacturing sectors.",
+    "shipping_impact": "Over 400 vessels were delayed, causing weeks of congestion and schedule disruptions.",
+    "energy_security_impact": "Highlighted the importance of maritime chokepoints for global oil and LNG transportation."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "Regional suppliers",
+      "Nearshore manufacturers"
+    ],
+    "alternative_shipping_routes": [
+      "Cape of Good Hope",
+      "Air freight for critical cargo"
+    ],
+    "risk_mitigation": "Companies diversified logistics providers, increased safety stock, improved shipment visibility, and adopted multi-route transportation strategies."
+  },
+
+  "ai_features": {
+    "maritime_chokepoint": 1,
+    "shipping_disruption": 1,
+    "port_congestion": 1,
+    "container_delay": 1,
+    "trade_route_blockage": 1,
+    "war": 0,
+    "sanctions": 0,
+    "oil_price_before": 64.4,
+    "oil_price_peak": 65.8,
+    "oil_price_change_percent": 2.2,
+    "ships_delayed": 422,
+    "estimated_trade_blocked_usd_per_day": 9600000000,
+    "risk_score": 8.5,
+    "market_volatility": 6,
+    "sentiment_score": -0.45,
+    "india_dependency": 1,
+    "supplier_risk": 7
+  },
+
+  "outcome": {
+    "current_status": "The Suez Canal reopened after six days, but global shipping schedules required several weeks to normalize.",
+    "long_term_effects": [
+      "Greater focus on supply chain resilience.",
+      "Increased investment in shipment visibility and digital logistics.",
+      "Higher use of inventory buffers for critical components.",
+      "Renewed evaluation of maritime chokepoints.",
+      "Growth in multi-sourcing and nearshoring strategies."
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-001-RUS-UKR-2022"
+  ],
+
+  "references": [
+    {
+      "source": "Suez Canal Authority",
+      "title": "Ever Given Incident Reports"
+    },
+    {
+      "source": "Lloyd's List",
+      "title": "Impact of the Ever Given Blockage on Global Shipping"
+    },
+    {
+      "source": "UNCTAD",
+      "title": "Review of Maritime Transport"
+    },
+    {
+      "source": "International Chamber of Shipping",
+      "title": "Lessons from the Suez Canal Blockage"
+    }
+  ],
+
+  "llm_summary": "The Ever Given grounding in the Suez Canal demonstrated how a single maritime accident at a critical chokepoint could disrupt global trade without military conflict or sanctions. The six-day blockage delayed more than 400 vessels, increased freight costs, disrupted container supply chains, and affected the movement of oil, LNG, and manufactured goods. Although energy prices experienced only modest increases, the event prompted governments and companies to strengthen logistics resilience through supplier diversification, improved inventory management, and alternative shipping route planning.",
+
+  "embedding_text": "The Ever Given Suez Canal blockage (March 2021) temporarily halted one of the world's most important maritime trade routes, delaying over 400 vessels and disrupting global supply chains. The incident demonstrated how logistics bottlenecks can increase freight costs, delay procurement, and affect the transportation of crude oil, LNG, consumer goods, and industrial components. Organizations responded by adopting multi-route logistics, increasing inventory buffers, improving supply chain visibility, and reducing dependence on single transportation corridors."
+}

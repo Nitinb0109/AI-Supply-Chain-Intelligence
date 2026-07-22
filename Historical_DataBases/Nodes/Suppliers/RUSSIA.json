@@ -1,0 +1,86 @@
+{
+  "country_id": "SUP-003",
+
+  "country_name": "Russia",
+
+  "country_code": "RUS",
+
+  "region": "Europe / Eurasia",
+
+  "supplier_type": "Crude Oil Exporter",
+
+  "description": "Russia is one of India's largest crude oil suppliers. Since 2022, discounted Russian crude has significantly increased India's imports, making Russia a key contributor to India's energy security despite geopolitical sanctions.",
+
+  "exported_commodities": [
+    "Crude Oil",
+    "Diesel",
+    "Fuel Oil",
+    "LNG"
+  ],
+
+  "india_dependency": {
+    "importance": "Critical",
+    "estimated_share": "35-40%"
+  },
+
+  "major_ports": [
+    "Primorsk",
+    "Novorossiysk",
+    "Kozmino",
+    "Ust-Luga"
+  ],
+
+  "shipping_routes": [
+    "Baltic Sea",
+    "Black Sea",
+    "Suez Canal",
+    "Arabian Sea"
+  ],
+
+  "major_refineries_served": [
+    "Jamnagar",
+    "Vadinar",
+    "Paradip",
+    "Panipat",
+    "Mangalore"
+  ],
+
+  "major_risks": [
+    "Western Sanctions",
+    "Price Cap Regulations",
+    "Shipping Insurance Restrictions",
+    "Payment Restrictions",
+    "Black Sea Security"
+  ],
+
+  "alternative_suppliers": [
+    "Saudi Arabia",
+    "Iraq",
+    "UAE",
+    "Kuwait"
+  ],
+
+  "risk_score": 7.8,
+
+  "ai_features": {
+    "oil_supplier": 1,
+    "lng_supplier": 1,
+    "opec_member": 0,
+    "discounted_crude": 1,
+    "sanction_risk": 1,
+    "shipping_restrictions": 1,
+    "geopolitical_risk": 8
+  },
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-002-CRIMEA-2014",
+    "GEO-003-RUS-GEO-2008",
+    "GEO-004-DONBAS-2014",
+    "GEO-014-RUSSIA-EU-GAS-CRISIS-2021"
+  ],
+
+  "llm_summary": "Russia has become one of India's largest crude oil suppliers due to discounted exports following Western sanctions. Although sanctions, payment restrictions, and shipping challenges create operational risks, Russian crude remains strategically important for India's refineries and procurement planning.",
+
+  "embedding_text": "Russia crude oil supplier India discounted crude sanctions Ukraine Baltic Sea Black Sea Suez Canal energy security procurement risk shipping restrictions."
+}

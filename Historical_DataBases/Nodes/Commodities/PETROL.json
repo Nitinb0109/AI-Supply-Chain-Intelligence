@@ -1,0 +1,165 @@
+{
+  "commodity_id": "COM-007",
+
+  "commodity_name": "Petrol (Motor Spirit)",
+
+  "commodity_type": "Refined Petroleum Product",
+
+  "description": "Petrol, also known as Motor Spirit (MS), is a light petroleum product obtained from crude oil refining. It is primarily used as fuel for passenger vehicles, motorcycles, and small commercial vehicles. Petrol is one of India's most consumed transportation fuels and plays a critical role in economic activity.",
+
+  "category": "Transportation Fuel",
+
+  "parent_commodity": "COM-001",
+
+  "production_process": [
+    "Atmospheric Distillation",
+    "Catalytic Cracking",
+    "Catalytic Reforming",
+    "Blending"
+  ],
+
+  "produced_at_refineries": [
+    "REF-001",
+    "REF-002",
+    "REF-003",
+    "REF-004",
+    "REF-005",
+    "REF-006",
+    "REF-007",
+    "REF-008",
+    "REF-009",
+    "REF-010",
+    "REF-011"
+  ],
+
+  "major_importing_ports": [
+    "PORT-001",
+    "PORT-002",
+    "PORT-004",
+    "PORT-005",
+    "PORT-006",
+    "PORT-007",
+    "PORT-008"
+  ],
+
+  "major_global_suppliers": [
+    "SUP-001",
+    "SUP-002",
+    "SUP-003",
+    "SUP-004",
+    "SUP-005",
+    "SUP-007"
+  ],
+
+  "shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-004",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "major_consuming_sectors": [
+    "Passenger Cars",
+    "Motorcycles",
+    "Commercial Vehicles",
+    "Ride Sharing",
+    "Government Transport",
+    "Emergency Services"
+  ],
+
+  "distribution_network": [
+    "Indian Oil",
+    "Bharat Petroleum",
+    "Hindustan Petroleum",
+    "Private Fuel Stations"
+  ],
+
+  "quality_specifications": {
+    "minimum_octane_rating": 91,
+    "bharat_stage": "BS-VI",
+    "ethanol_blending": "E20 Compatible"
+  },
+
+  "demand_profile": {
+    "domestic_consumption_percent": 95,
+    "industrial_consumption_percent": 2,
+    "commercial_consumption_percent": 3,
+    "seasonality": "Relatively Stable Throughout the Year"
+  },
+
+  "substitutes": [
+    {
+      "commodity_id": "COM-008",
+      "substitution_score": 0.15,
+      "notes": "Diesel is suitable only for diesel-powered vehicles."
+    },
+    {
+      "commodity_id": "Electric Mobility",
+      "substitution_score": 0.55,
+      "notes": "Electric vehicles are gradually reducing petrol demand."
+    }
+  ],
+
+  "strategic_importance": {
+    "level": "Critical",
+    "reason": "Essential transportation fuel supporting personal mobility, logistics, and economic growth."
+  },
+
+  "market_indicators": {
+    "tracked_indices": [
+      "Brent Crude",
+      "Indian Retail Petrol Price",
+      "Crack Spread"
+    ],
+    "currency": "INR per Litre"
+  },
+
+  "major_risks": [
+    "Crude Oil Supply Disruption",
+    "Refinery Shutdown",
+    "Pipeline Failure",
+    "Fuel Depot Disruption",
+    "Transportation Strike",
+    "Government Tax Changes",
+    "Geopolitical Conflict"
+  ],
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 8.1,
+
+  "ai_features": {
+    "transport_fuel": 1,
+    "high_public_dependency": 1,
+    "bs6_fuel": 1,
+    "ethanol_blending": 1,
+    "economic_indicator": 1,
+    "geopolitical_exposure": 8
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "Petrol Price",
+      "Motor Spirit",
+      "Gasoline",
+      "Fuel Price India",
+      "Oil Marketing Companies",
+      "Crude Oil Price",
+      "Fuel Demand"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "Petrol (Motor Spirit) is India's primary transportation fuel for passenger vehicles and motorcycles. It is produced from crude oil in refineries and distributed through an extensive retail fuel network. Its supply and pricing are strongly influenced by crude oil markets, refinery operations, taxation policies, and geopolitical developments.",
+
+  "embedding_text": "Petrol Motor Spirit gasoline India transportation fuel BS-VI E20 refinery crude oil fuel stations Brent crude mobility energy security supply chain resilience."
+}

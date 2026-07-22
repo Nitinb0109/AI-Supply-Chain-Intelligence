@@ -1,0 +1,415 @@
+[
+    {
+        "index": 0,
+        "id": "COM-009",
+        "type": "Commodities",
+        "name": "Aviation Turbine Fuel (ATF)",
+        "path": "Nodes\\Commodities\\AVIATION_TURBINE_FUEL.json"
+    },
+    {
+        "index": 1,
+        "id": "COM-002",
+        "type": "Commodities",
+        "name": "Brent Crude",
+        "path": "Nodes\\Commodities\\BRENT_CRUDE.json"
+    },
+    {
+        "index": 2,
+        "id": "COM-001",
+        "type": "Commodities",
+        "name": "Crude Oil",
+        "path": "Nodes\\Commodities\\CRUDE_OIL.json"
+    },
+    {
+        "index": 3,
+        "id": "COM-008",
+        "type": "Commodities",
+        "name": "Diesel (High-Speed Diesel)",
+        "path": "Nodes\\Commodities\\DIESEL.json"
+    },
+    {
+        "index": 4,
+        "id": "COM-005",
+        "type": "Commodities",
+        "name": "Liquefied Natural Gas (LNG)",
+        "path": "Nodes\\Commodities\\LNG.json"
+    },
+    {
+        "index": 5,
+        "id": "COM-006",
+        "type": "Commodities",
+        "name": "Liquefied Petroleum Gas (LPG)",
+        "path": "Nodes\\Commodities\\LPG.json"
+    },
+    {
+        "index": 6,
+        "id": "COM-010",
+        "type": "Commodities",
+        "name": "Naphtha",
+        "path": "Nodes\\Commodities\\NAPHTHA.json"
+    },
+    {
+        "index": 7,
+        "id": "COM-007",
+        "type": "Commodities",
+        "name": "Petrol (Motor Spirit)",
+        "path": "Nodes\\Commodities\\PETROL.json"
+    },
+    {
+        "index": 8,
+        "id": "COM-004",
+        "type": "Commodities",
+        "name": "Russian Urals Crude",
+        "path": "Nodes\\Commodities\\RUSSIAN_URAL_CRUDE.json"
+    },
+    {
+        "index": 9,
+        "id": "COM-003",
+        "type": "Commodities",
+        "name": "West Texas Intermediate (WTI)",
+        "path": "Nodes\\Commodities\\WTI_CRUDE.json"
+    },
+    {
+        "index": 10,
+        "id": "GEO-001-RUS-UKR-2022",
+        "type": "Incidents",
+        "name": "Russia-Ukraine War",
+        "path": "Nodes\\Incidents\\GEO-001-RUSSIA-UKRAINE-WAR-2022.json"
+    },
+    {
+        "index": 11,
+        "id": "GEO-002-CRIMEA-2014",
+        "type": "Incidents",
+        "name": "Crimea Annexation",
+        "path": "Nodes\\Incidents\\GEO-002-Crimea-2014.json"
+    },
+    {
+        "index": 12,
+        "id": "GEO-003-RUS-GEO-2008",
+        "type": "Incidents",
+        "name": "Russia-Georgia War",
+        "path": "Nodes\\Incidents\\GEO-003-RUS-GEO-2008.json"
+    },
+    {
+        "index": 13,
+        "id": "GEO-004-DONBAS-2014",
+        "type": "Incidents",
+        "name": "Donbas Conflict",
+        "path": "Nodes\\Incidents\\GEO-004-DONBAS-2014.json"
+    },
+    {
+        "index": 14,
+        "id": "GEO-005-SYRIA-2011",
+        "type": "Incidents",
+        "name": "Syrian Civil War",
+        "path": "Nodes\\Incidents\\GEO-005-SYRIA-2011.json"
+    },
+    {
+        "index": 15,
+        "id": "GEO-006-IRAQ-WAR-2003",
+        "type": "Incidents",
+        "name": "Iraq War",
+        "path": "Nodes\\Incidents\\GEO-006-IRAQ-WAR-2003.json"
+    },
+    {
+        "index": 16,
+        "id": "GEO-007-GULF-WAR-1990",
+        "type": "Incidents",
+        "name": "Gulf War",
+        "path": "Nodes\\Incidents\\GEO-007-GULF-WAR-1990.json"
+    },
+    {
+        "index": 17,
+        "id": "GEO-008-ARAB-OIL-EMBARGO-1973",
+        "type": "Incidents",
+        "name": "Arab Oil Embargo",
+        "path": "Nodes\\Incidents\\GEO-008-ARAB-OIL-EMBARGO-1973.json"
+    },
+    {
+        "index": 18,
+        "id": "GEO-009-SAUDI-ARAMCO-2019",
+        "type": "Incidents",
+        "name": "Saudi Aramco Abqaiq\u2013Khurais Drone and Missile Attacks",
+        "path": "Nodes\\Incidents\\GEO-009-SAUDI-ARAMCO-2019.json"
+    },
+    {
+        "index": 19,
+        "id": "GEO-010-SUEZ-CANAL-BLOCKAGE-2021",
+        "type": "Incidents",
+        "name": "Ever Given Suez Canal Blockage",
+        "path": "Nodes\\Incidents\\GEO-010-SUEZ-CANAL-BLOCKAGE-2021.json"
+    },
+    {
+        "index": 20,
+        "id": "GEO-011-RED-SEA-CRISIS-2023",
+        "type": "Incidents",
+        "name": "Red Sea Shipping Crisis and Houthi Attacks",
+        "path": "Nodes\\Incidents\\GEO-011-RED-SEA-CRISIS-2023.json"
+    },
+    {
+        "index": 21,
+        "id": "GEO-012-COVID19-SUPPLY-CHAIN-2020",
+        "type": "Incidents",
+        "name": "COVID-19 Global Supply Chain Crisis",
+        "path": "Nodes\\Incidents\\GEO-012-COVID19-SUPPLY-CHAIN-2020.json"
+    },
+    {
+        "index": 22,
+        "id": "GEO-013-CHINA-US-TRADE-WAR-2018",
+        "type": "Incidents",
+        "name": "China\u2013United States Trade War",
+        "path": "Nodes\\Incidents\\GEO-013-CHINA-US-TRADE-WAR-2018.json"
+    },
+    {
+        "index": 23,
+        "id": "GEO-014-RUSSIA-EU-GAS-CRISIS-2021",
+        "type": "Incidents",
+        "name": "Russia\u2013Europe Natural Gas Crisis",
+        "path": "Nodes\\Incidents\\GEO-014-RUSSIA-EU-GAS-CRISIS-2021.json"
+    },
+    {
+        "index": 24,
+        "id": "GEO-015-ISRAEL-IRAN-WAR-2026",
+        "type": "Incidents",
+        "name": "Israel\u2013Iran War (2026)",
+        "path": "Nodes\\Incidents\\GEO-015-ISRAEL-IRAN-WAR-2026.json"
+    },
+    {
+        "index": 25,
+        "id": "GEO-016-US-VENEZUELA-ENERGY-2026",
+        "type": "Incidents",
+        "name": "U.S.\u2013Venezuela Energy and Sanctions Developments (2026)",
+        "path": "Nodes\\Incidents\\GEO-016-US-VENEZUELA-ENERGY-2026.json"
+    },
+    {
+        "index": 26,
+        "id": "PORT-007",
+        "type": "Ports",
+        "name": "Chennai Port",
+        "path": "Nodes\\Ports\\CHENNAI.json"
+    },
+    {
+        "index": 27,
+        "id": "PORT-005",
+        "type": "Ports",
+        "name": "Kochi Port",
+        "path": "Nodes\\Ports\\KOCHI.json"
+    },
+    {
+        "index": 28,
+        "id": "PORT-006",
+        "type": "Ports",
+        "name": "New Mangalore Port",
+        "path": "Nodes\\Ports\\MANGALORE.json"
+    },
+    {
+        "index": 29,
+        "id": "PORT-004",
+        "type": "Ports",
+        "name": "Mumbai Port",
+        "path": "Nodes\\Ports\\MUMBAI.json"
+    },
+    {
+        "index": 30,
+        "id": "PORT-001",
+        "type": "Ports",
+        "name": "Mundra Port",
+        "path": "Nodes\\Ports\\MUNDRA.json"
+    },
+    {
+        "index": 31,
+        "id": "PORT-003",
+        "type": "Ports",
+        "name": "Paradip Port",
+        "path": "Nodes\\Ports\\PARADIP.json"
+    },
+    {
+        "index": 32,
+        "id": "PORT-002",
+        "type": "Ports",
+        "name": "Sikka Port",
+        "path": "Nodes\\Ports\\SIKKA.json"
+    },
+    {
+        "index": 33,
+        "id": "PORT-008",
+        "type": "Ports",
+        "name": "Visakhapatnam Port",
+        "path": "Nodes\\Ports\\VISAKHAPATNAM.json"
+    },
+    {
+        "index": 34,
+        "id": "REF-011",
+        "type": "Refineries",
+        "name": "Chennai Petroleum Refinery",
+        "path": "Nodes\\Refineries\\CHENNAI_PETROLEUM_REFINERY.json"
+    },
+    {
+        "index": 35,
+        "id": "REF-001",
+        "type": "Refineries",
+        "name": "Jamnagar Refinery",
+        "path": "Nodes\\Refineries\\JAMNAGAR.json"
+    },
+    {
+        "index": 36,
+        "id": "REF-004",
+        "type": "Refineries",
+        "name": "Kochi Refinery",
+        "path": "Nodes\\Refineries\\KOCHI_REFINERY.json"
+    },
+    {
+        "index": 37,
+        "id": "REF-007",
+        "type": "Refineries",
+        "name": "Mangalore Refinery and Petrochemicals Limited (MRPL)",
+        "path": "Nodes\\Refineries\\MANGALORE_REFINERY.json"
+    },
+    {
+        "index": 38,
+        "id": "REF-010",
+        "type": "Refineries",
+        "name": "Mathura Refinery",
+        "path": "Nodes\\Refineries\\MATHURA_REFINERY.json"
+    },
+    {
+        "index": 39,
+        "id": "REF-006",
+        "type": "Refineries",
+        "name": "BPCL Mumbai Refinery",
+        "path": "Nodes\\Refineries\\MUMBAI_REFINERY_BPCL.json"
+    },
+    {
+        "index": 40,
+        "id": "REF-005",
+        "type": "Refineries",
+        "name": "HPCL Mumbai Refinery",
+        "path": "Nodes\\Refineries\\MUMBAI_REFINERY_HPCL.json"
+    },
+    {
+        "index": 41,
+        "id": "REF-009",
+        "type": "Refineries",
+        "name": "Panipat Refinery",
+        "path": "Nodes\\Refineries\\PANIPAT_REFINERY.json"
+    },
+    {
+        "index": 42,
+        "id": "REF-003",
+        "type": "Refineries",
+        "name": "Paradip Refinery",
+        "path": "Nodes\\Refineries\\PARADIP_REFINERY.json"
+    },
+    {
+        "index": 43,
+        "id": "REF-002",
+        "type": "Refineries",
+        "name": "Vadinar Refinery",
+        "path": "Nodes\\Refineries\\VADINAR.json"
+    },
+    {
+        "index": 44,
+        "id": "REF-008",
+        "type": "Refineries",
+        "name": "Visakh Refinery",
+        "path": "Nodes\\Refineries\\VISAKH_REFINERY.json"
+    },
+    {
+        "index": 45,
+        "id": "ROUTE-006",
+        "type": "ShippingRoutes",
+        "name": "Arabian Sea",
+        "path": "Nodes\\ShippingRoutes\\ARABIAN_SEA.json"
+    },
+    {
+        "index": 46,
+        "id": "ROUTE-002",
+        "type": "ShippingRoutes",
+        "name": "Bab el-Mandeb Strait",
+        "path": "Nodes\\ShippingRoutes\\BAB_EL_MANDEB.json"
+    },
+    {
+        "index": 47,
+        "id": "ROUTE-005",
+        "type": "ShippingRoutes",
+        "name": "Cape of Good Hope",
+        "path": "Nodes\\ShippingRoutes\\CAPE_OF_GOOD_HOPE.json"
+    },
+    {
+        "index": 48,
+        "id": "ROUTE-001",
+        "type": "ShippingRoutes",
+        "name": "Strait of Hormuz",
+        "path": "Nodes\\ShippingRoutes\\STRAIT_OF_HORMUZ.json"
+    },
+    {
+        "index": 49,
+        "id": "ROUTE-004",
+        "type": "ShippingRoutes",
+        "name": "Strait of Malacca",
+        "path": "Nodes\\ShippingRoutes\\STRAIT_OF_MALACCA.json"
+    },
+    {
+        "index": 50,
+        "id": "ROUTE-003",
+        "type": "ShippingRoutes",
+        "name": "Suez Canal",
+        "path": "Nodes\\ShippingRoutes\\SUEZ_CANAL.json"
+    },
+    {
+        "index": 51,
+        "id": "SUP-008",
+        "type": "Suppliers",
+        "name": "India",
+        "path": "Nodes\\Suppliers\\INDIA.json"
+    },
+    {
+        "index": 52,
+        "id": "SUP-002",
+        "type": "Suppliers",
+        "name": "Iraq",
+        "path": "Nodes\\Suppliers\\IRAQ.json"
+    },
+    {
+        "index": 53,
+        "id": "SUP-005",
+        "type": "Suppliers",
+        "name": "Kuwait",
+        "path": "Nodes\\Suppliers\\KUWAIT.json"
+    },
+    {
+        "index": 54,
+        "id": "SUP-006",
+        "type": "Suppliers",
+        "name": "Qatar",
+        "path": "Nodes\\Suppliers\\QATAR.json"
+    },
+    {
+        "index": 55,
+        "id": "SUP-003",
+        "type": "Suppliers",
+        "name": "Russia",
+        "path": "Nodes\\Suppliers\\RUSSIA.json"
+    },
+    {
+        "index": 56,
+        "id": "SUP-001",
+        "type": "Suppliers",
+        "name": "Saudi Arabia",
+        "path": "Nodes\\Suppliers\\SAUDI_ARABIA.json"
+    },
+    {
+        "index": 57,
+        "id": "SUP-004",
+        "type": "Suppliers",
+        "name": "United Arab Emirates",
+        "path": "Nodes\\Suppliers\\UAE.json"
+    },
+    {
+        "index": 58,
+        "id": "SUP-007",
+        "type": "Suppliers",
+        "name": "United States",
+        "path": "Nodes\\Suppliers\\USA.json"
+    }
+]

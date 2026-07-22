@@ -1,0 +1,242 @@
+{
+  "incident_id": "GEO-007-GULF-WAR-1990",
+  "incident_name": "Gulf War",
+  "category": "military_conflict",
+  "subcategory": "interstate_war",
+
+  "description": "The Gulf War began after Iraq invaded Kuwait on 2 August 1990. A US-led coalition launched Operation Desert Storm in January 1991 to liberate Kuwait. The conflict caused one of the largest oil supply disruptions of the late twentieth century and significantly impacted global energy markets, maritime security, and international trade.",
+
+  "status": "resolved",
+  "severity": 10,
+
+  "countries": [
+    "Iraq",
+    "Kuwait",
+    "United States",
+    "Saudi Arabia",
+    "United Kingdom",
+    "France"
+  ],
+
+  "primary_region": "Persian Gulf",
+
+  "start_date": "1990-08-02",
+  "end_date": "1991-02-28",
+
+  "timeline": [
+    {
+      "date": "1990-08-02",
+      "event": "Iraq invades Kuwait.",
+      "category": "military"
+    },
+    {
+      "date": "1990-08-06",
+      "event": "United Nations imposes economic sanctions on Iraq.",
+      "category": "sanctions"
+    },
+    {
+      "date": "1990-08",
+      "event": "Operation Desert Shield begins.",
+      "category": "military_buildup"
+    },
+    {
+      "date": "1991-01-17",
+      "event": "Operation Desert Storm air campaign begins.",
+      "category": "air_strikes"
+    },
+    {
+      "date": "1991-02-24",
+      "event": "Coalition launches ground offensive.",
+      "category": "ground_invasion"
+    },
+    {
+      "date": "1991-02-28",
+      "event": "Ceasefire declared after liberation of Kuwait.",
+      "category": "ceasefire"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "foreign_invasion": true,
+    "territorial_dispute": true,
+    "regional_instability": true,
+    "un_intervention": true,
+    "oil_export_disruption": true,
+    "border_tension": true
+  },
+
+  "military_signals": {
+    "active_combat": true,
+    "ground_invasion": true,
+    "air_strikes": true,
+    "missile_attacks": true,
+    "naval_activity": true,
+    "oil_infrastructure_attack": true,
+    "cyber_attacks": false
+  },
+
+  "diplomatic_signals": {
+    "un_security_council_action": true,
+    "sanctions_imposed": true,
+    "international_coalition": true,
+    "ceasefire_attempts": true,
+    "international_condemnation": true
+  },
+
+  "economic_signals": {
+    "sanctions_severity": "extensive",
+    "asset_freezes": true,
+    "trade_restrictions": "comprehensive",
+    "currency_impact": "Regional financial uncertainty increased significantly."
+  },
+
+  "sanctions": {
+    "imposing_bodies": [
+      "United Nations",
+      "United States",
+      "European Community"
+    ],
+    "measures": [
+      "Comprehensive trade embargo",
+      "Asset freezes",
+      "Oil export restrictions",
+      "Financial sanctions"
+    ],
+    "status": "lifted_after_conflict"
+  },
+
+  "energy_market": {
+    "brent": {
+      "price_before_usd": 18.5,
+      "price_peak_usd": 40.0,
+      "percent_change_to_peak": 116.2
+    },
+
+    "wti": {
+      "price_before_usd": 17.5,
+      "price_peak_usd": 39.8,
+      "percent_change_to_peak": 127.4
+    },
+
+    "natural_gas": {
+      "impact": "Limited direct impact; oil market experienced the largest shock."
+    },
+
+    "market_sentiment": "extremely_bullish"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Persian Gulf",
+      "Strait of Hormuz"
+    ],
+
+    "affected_ports": [
+      "Kuwait Port",
+      "Basra"
+    ],
+
+    "shipping_delays": "Severe disruptions due to military operations and naval mines.",
+
+    "marine_risk_level": "very_high"
+  },
+
+  "ports": {
+    "disrupted": [
+      "Kuwait Port",
+      "Basra"
+    ],
+
+    "status": "Restored after liberation of Kuwait."
+  },
+
+  "commodities": {
+    "crude_oil": "Massive disruption to Iraqi and Kuwaiti oil exports.",
+    "refined_products": "Regional shortages occurred.",
+    "petrochemicals": "Supply chain disruptions across Gulf countries."
+  },
+    "india_impact": {
+    "oil_imports_shift": "India faced higher crude import costs due to sharp increases in global oil prices.",
+    "fuel_inflation": "Significant increase in domestic fuel costs.",
+    "trade_deficit_impact": "Oil import bill increased substantially.",
+    "government_response": "India diversified crude procurement, managed foreign exchange reserves carefully, and conducted one of the largest civilian evacuation operations from Kuwait and Iraq."
+  },
+
+  "global_impact": {
+    "global_inflation": "High inflationary pressure driven by energy prices.",
+    "stock_markets": "Sharp volatility during the invasion and coalition military campaign.",
+    "food_prices": "Moderate increase due to transportation costs.",
+    "supply_chain_disruption": "Major disruptions across Middle Eastern trade and logistics.",
+    "shipping_impact": "Persian Gulf shipping faced naval mines, military patrols, and high insurance premiums.",
+    "energy_security_impact": "Triggered widespread concerns regarding dependence on Middle Eastern oil."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "Saudi Arabia",
+      "United Arab Emirates",
+      "Venezuela",
+      "Nigeria"
+    ],
+    "alternative_shipping_routes": [
+      "Red Sea",
+      "Suez Canal"
+    ],
+    "risk_mitigation": "Countries increased strategic petroleum reserves, diversified crude suppliers, and strengthened maritime security."
+  },
+
+  "ai_features": {
+    "war": 1,
+    "foreign_invasion": 1,
+    "oil_export_disruption": 1,
+    "ground_invasion": 1,
+    "air_strikes": 1,
+    "shipping_disruption": 1,
+    "sanctions": 1,
+    "oil_infrastructure_attack": 1,
+    "oil_price_before": 18.5,
+    "oil_price_peak": 40.0,
+    "oil_price_change_percent": 116.2,
+    "risk_score": 9.9,
+    "market_volatility": 10,
+    "sentiment_score": -0.9,
+    "india_dependency": 1,
+    "supplier_risk": 10
+  },
+
+  "outcome": {
+    "current_status": "Coalition forces liberated Kuwait and the war officially ended in February 1991.",
+    "long_term_effects": [
+      "Strengthened long-term US military presence in the Persian Gulf.",
+      "Extensive damage to Iraqi and Kuwaiti oil infrastructure.",
+      "Acceleration of global strategic petroleum reserve policies.",
+      "Demonstrated vulnerability of global oil markets to geopolitical conflicts.",
+      "Influenced future Middle East military and energy security strategies."
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-006-IRAQ-WAR-2003",
+    "GEO-008-ARAB-OIL-EMBARGO-1973",
+    "GEO-009-SAUDI-ARAMCO-2019"
+  ],
+
+  "references": [
+    {
+      "source": "International Energy Agency",
+      "title": "History of Oil Market Disruptions"
+    },
+    {
+      "source": "U.S. Energy Information Administration",
+      "title": "World Oil Market History"
+    },
+    {
+      "source": "United Nations",
+      "title": "UN Security Council Resolution 661"
+    }
+  ],
+
+  "llm_summary": "The Gulf War began when Iraq invaded Kuwait in August 1990, leading to comprehensive United Nations sanctions and the formation of a US-led international coalition. Military operations successfully liberated Kuwait in early 1991, but the conflict caused one of the largest oil supply disruptions in modern history. Brent crude prices more than doubled, shipping through the Persian Gulf faced severe security threats, and oil infrastructure in both Iraq and Kuwait suffered extensive damage. Governments worldwide responded by diversifying energy suppliers, strengthening strategic petroleum reserves, and improving procurement planning for geopolitical crises.",
+
+  "embedding_text": "The Gulf War (1990-1991) started with Iraq's invasion of Kuwait, resulting in UN sanctions and a multinational military coalition. The conflict disrupted nearly 4-5 million barrels per day of oil supply, causing Brent crude prices to rise by more than 100% and significantly increasing shipping risks in the Persian Gulf. Procurement strategies shifted toward supplier diversification, strategic petroleum reserves, and maritime security. The war remains one of the most significant examples of how geopolitical conflicts can rapidly impact global energy markets and supply chains."
+}

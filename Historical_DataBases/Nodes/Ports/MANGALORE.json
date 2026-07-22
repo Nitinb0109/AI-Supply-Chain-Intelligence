@@ -1,0 +1,126 @@
+{
+  "port_id": "PORT-006",
+
+  "port_name": "New Mangalore Port",
+
+  "state": "Karnataka",
+
+  "country": "India",
+
+  "port_type": "Major Deep Water Port",
+
+  "description": "New Mangalore Port is the only major port in Karnataka and one of India's key energy ports on the west coast. It serves as the primary import gateway for crude oil destined for the Mangalore Refinery and Petrochemicals Limited (MRPL). The port also handles petroleum products, LPG, fertilizers, coal, and container cargo.",
+
+  "coordinates": {
+    "latitude": 12.914,
+    "longitude": 74.815
+  },
+
+  "operator": "New Mangalore Port Authority",
+
+  "major_imports": [
+    "Crude Oil",
+    "LPG",
+    "Coal",
+    "Fertilizers",
+    "Chemicals"
+  ],
+
+  "major_exports": [
+    "Petroleum Products",
+    "Chemicals",
+    "Iron Ore Pellets",
+    "Coffee",
+    "Container Cargo"
+  ],
+
+  "connected_shipping_routes": [
+    "Arabian Sea",
+    "Strait of Hormuz",
+    "Bab el-Mandeb Strait",
+    "Suez Canal",
+    "Cape of Good Hope"
+  ],
+
+  "connected_suppliers": [
+    "Saudi Arabia",
+    "Iraq",
+    "Russia",
+    "United Arab Emirates",
+    "Kuwait",
+    "Qatar",
+    "United States"
+  ],
+
+  "connected_refineries": [
+    "Mangalore Refinery"
+  ],
+
+  "annual_capacity": {
+    "cargo": "45+ Million Tonnes",
+    "oil_handling": "High"
+  },
+
+  "storage_facilities": [
+    "Crude Oil Storage Tanks",
+    "Petroleum Product Storage",
+    "Liquid Cargo Terminal",
+    "Pipeline Network",
+    "LPG Storage"
+  ],
+
+  "major_risks": [
+    "Monsoon Weather",
+    "Cyclones",
+    "Oil Spill",
+    "Port Congestion",
+    "Cyber Attacks",
+    "Shipping Delays"
+  ],
+
+  "alternative_ports": [
+    "Kochi",
+    "Mumbai",
+    "Mundra"
+  ],
+
+  "importance_to_india": {
+    "level": "Very High",
+    "reason": "Primary crude oil import gateway for MRPL and a major petroleum export hub serving southern and western India."
+  },
+
+  "historical_incidents": [
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 7.4,
+
+  "ai_features": {
+    "energy_import_hub": 1,
+    "crude_import": 1,
+    "petroleum_export": 1,
+    "west_coast_port": 1,
+    "deep_water_port": 1,
+    "refinery_connected": 1,
+    "geopolitical_exposure": 7
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "New Mangalore Port",
+      "NMPT",
+      "Mangalore Port",
+      "MRPL",
+      "Arabian Sea shipping",
+      "crude oil imports Karnataka"
+    ],
+    "priority": "High"
+  },
+
+  "llm_summary": "New Mangalore Port is a strategic energy gateway for India's west coast and the primary crude oil import port for MRPL. The port is highly dependent on secure shipping through the Arabian Sea and the Strait of Hormuz. Disruptions along these routes can impact refinery operations and petroleum product supplies across southern India.",
+
+  "embedding_text": "New Mangalore Port Karnataka India MRPL crude oil imports Arabian Sea Strait of Hormuz west coast energy port petroleum logistics supply chain resilience."
+}

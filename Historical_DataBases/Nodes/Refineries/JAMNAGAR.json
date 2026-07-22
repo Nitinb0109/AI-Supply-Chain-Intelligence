@@ -1,0 +1,128 @@
+{
+  "refinery_id": "REF-001",
+
+  "refinery_name": "Jamnagar Refinery",
+
+  "company": "Reliance Industries Limited",
+
+  "location": "Jamnagar",
+
+  "state": "Gujarat",
+
+  "country": "India",
+
+  "coordinates": {
+    "latitude": 22.470,
+    "longitude": 70.070
+  },
+
+  "description": "The Jamnagar Refinery Complex is the world's largest refining hub. It consists of two integrated refineries and processes a wide range of crude oil grades imported from multiple countries. The refinery supplies petroleum products to both domestic and international markets.",
+
+  "commissioned_year": 1999,
+
+  "refinery_type": "Export-Oriented Integrated Refinery",
+
+  "capacity": {
+    "barrels_per_day": 1240000,
+    "million_metric_tonnes_per_annum": 68.2
+  },
+
+  "connected_ports": [
+    "PORT-002"
+  ],
+
+  "connected_suppliers": [
+    "SUP-001",
+    "SUP-002",
+    "SUP-003",
+    "SUP-004",
+    "SUP-005",
+    "SUP-007"
+  ],
+
+  "connected_shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "products": [
+    "Petrol",
+    "Diesel",
+    "ATF",
+    "LPG",
+    "Naphtha",
+    "Petroleum Coke",
+    "Fuel Oil",
+    "Sulphur",
+    "Petrochemical Feedstock"
+  ],
+
+  "storage_capacity": {
+    "crude_storage": "Very High",
+    "product_storage": "Very High"
+  },
+
+  "pipeline_connections": [
+    "Sikka Marine Terminal",
+    "Internal Product Pipelines"
+  ],
+
+  "major_risks": [
+    "Strait of Hormuz Disruption",
+    "Red Sea Crisis",
+    "Crude Supply Disruption",
+    "Cyber Attack",
+    "Power Failure",
+    "Fire and Explosion",
+    "Cyclones"
+  ],
+
+  "alternative_refineries": [
+    "REF-002",
+    "REF-003",
+    "REF-006"
+  ],
+
+  "importance_to_india": {
+    "level": "Critical",
+    "reason": "Largest refinery complex in the world and a major contributor to India's fuel production and petroleum exports."
+  },
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 8.5,
+
+  "ai_features": {
+    "largest_refinery": 1,
+    "export_oriented": 1,
+    "multi_supplier": 1,
+    "high_complexity": 1,
+    "strategic_asset": 1,
+    "western_india": 1,
+    "geopolitical_exposure": 8
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "Jamnagar Refinery",
+      "Reliance Jamnagar",
+      "Reliance Refinery",
+      "Sikka Terminal",
+      "Reliance crude imports"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "Jamnagar Refinery is the world's largest refinery complex and a cornerstone of India's energy infrastructure. It processes crude oil from multiple global suppliers and exports refined products worldwide. Any disruption to its crude supply chain, marine terminal, or connected shipping routes can significantly affect India's refining capacity and fuel exports.",
+
+  "embedding_text": "Jamnagar Refinery Reliance Gujarat world's largest refinery crude oil Sikka Port exports petrol diesel ATF LPG Strait of Hormuz Red Sea India's energy security supply chain resilience."
+}

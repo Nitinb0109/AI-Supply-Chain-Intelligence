@@ -1,0 +1,189 @@
+{
+  "commodity_id": "COM-009",
+
+  "commodity_name": "Aviation Turbine Fuel (ATF)",
+
+  "commodity_type": "Refined Petroleum Product",
+
+  "description": "Aviation Turbine Fuel (ATF), also known as Jet A-1 in international aviation, is a kerosene-based fuel produced during crude oil refining. It powers commercial aircraft, military aviation, cargo transport, helicopters, and emergency aviation services, making it a strategically important transportation fuel.",
+
+  "category": "Aviation Fuel",
+
+  "parent_commodity": "COM-001",
+
+  "production_process": [
+    "Atmospheric Distillation",
+    "Hydrotreating",
+    "Quality Certification",
+    "Additive Blending"
+  ],
+
+  "produced_at_refineries": [
+    "REF-001",
+    "REF-002",
+    "REF-003",
+    "REF-004",
+    "REF-005",
+    "REF-006",
+    "REF-007",
+    "REF-008",
+    "REF-009",
+    "REF-010",
+    "REF-011"
+  ],
+
+  "major_importing_ports": [
+    "PORT-001",
+    "PORT-002",
+    "PORT-004",
+    "PORT-005",
+    "PORT-006",
+    "PORT-007",
+    "PORT-008"
+  ],
+
+  "major_global_suppliers": [
+    "SUP-001",
+    "SUP-002",
+    "SUP-003",
+    "SUP-004",
+    "SUP-005",
+    "SUP-007"
+  ],
+
+  "shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-004",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "major_consuming_sectors": [
+    "Commercial Aviation",
+    "Cargo Airlines",
+    "Military Aviation",
+    "Helicopter Operations",
+    "Emergency Medical Services",
+    "Private Aviation"
+  ],
+
+  "distribution_network": [
+    "Airport Fuel Farms",
+    "Pipeline",
+    "Road Tankers",
+    "Indian Oil",
+    "Bharat Petroleum",
+    "Hindustan Petroleum"
+  ],
+
+  "quality_specifications": {
+    "fuel_standard": "Jet A-1",
+    "freezing_point_celsius": -47,
+    "flash_point_celsius": 38,
+    "sulfur_content": "As per ASTM D1655 / DEF STAN 91-091"
+  },
+
+  "demand_profile": {
+    "commercial_aviation_percent": 70,
+    "cargo_aviation_percent": 15,
+    "military_percent": 10,
+    "private_and_other_percent": 5,
+    "seasonality": "Higher demand during holiday seasons and peak travel periods."
+  },
+
+  "strategic_reserve": {
+    "maintained": true,
+    "estimated_days": 10,
+    "managed_by": [
+      "Oil Marketing Companies",
+      "Airport Operators"
+    ]
+  },
+
+  "critical_dependencies": {
+    "upstream_commodity": "COM-001",
+    "refineries": [
+      "REF-001",
+      "REF-002",
+      "REF-003",
+      "REF-004"
+    ],
+    "distribution": [
+      "Pipeline",
+      "Airport Fuel Storage",
+      "Road Tankers"
+    ]
+  },
+
+  "substitutes": [
+    {
+      "commodity_id": "Sustainable Aviation Fuel (SAF)",
+      "substitution_score": 0.40,
+      "notes": "SAF can be blended with conventional ATF depending on certification limits."
+    }
+  ],
+
+  "strategic_importance": {
+    "level": "Critical",
+    "reason": "Essential for civil aviation, national security, emergency response, and international connectivity."
+  },
+
+  "market_indicators": {
+    "tracked_indices": [
+      "Jet Fuel Price",
+      "Brent Crude",
+      "Jet Fuel Crack Spread",
+      "International Air Transport Demand"
+    ],
+    "currency": "USD per Barrel"
+  },
+
+  "major_risks": [
+    "Crude Oil Supply Disruption",
+    "Refinery Shutdown",
+    "Airport Fuel Supply Disruption",
+    "Pipeline Failure",
+    "Geopolitical Conflict",
+    "Air Traffic Demand Shock",
+    "Natural Disaster"
+  ],
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 8.5,
+
+  "ai_features": {
+    "aviation_fuel": 1,
+    "airport_dependency": 1,
+    "critical_infrastructure": 1,
+    "military_importance": 1,
+    "international_transport": 1,
+    "geopolitical_exposure": 8
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "ATF Price",
+      "Jet Fuel",
+      "Jet A-1",
+      "Airport Fuel Supply",
+      "Airline Fuel Cost",
+      "Civil Aviation",
+      "Flight Operations"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "Aviation Turbine Fuel (ATF) is a high-quality kerosene-based fuel used in commercial, cargo, and military aircraft. It is strategically important because disruptions to crude oil supplies, refinery operations, airport fuel infrastructure, or geopolitical events can significantly impact aviation, logistics, tourism, and national security.",
+
+  "embedding_text": "ATF Aviation Turbine Fuel Jet A-1 aviation fuel India airports airlines cargo military refinery crude oil energy security airport fuel supply chain resilience."
+}

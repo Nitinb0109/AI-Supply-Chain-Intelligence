@@ -1,0 +1,119 @@
+[
+  {
+    "edge_id": "EDGE-CD-001",
+    "source": "COM-001",
+    "target": "COM-006",
+    "relationship": "PRODUCES",
+    "dependency_type": "Refining",
+    "dependency_strength": "Critical",
+    "substitutable": false,
+    "alternative_commodities": [],
+    "description": "LPG is produced during crude oil refining."
+  },
+
+  {
+    "edge_id": "EDGE-CD-002",
+    "source": "COM-001",
+    "target": "COM-007",
+    "relationship": "PRODUCES",
+    "dependency_type": "Refining",
+    "dependency_strength": "Critical",
+    "substitutable": false,
+    "alternative_commodities": [],
+    "description": "Petrol is refined from crude oil."
+  },
+
+  {
+    "edge_id": "EDGE-CD-003",
+    "source": "COM-001",
+    "target": "COM-008",
+    "relationship": "PRODUCES",
+    "dependency_type": "Refining",
+    "dependency_strength": "Critical",
+    "substitutable": false,
+    "alternative_commodities": [],
+    "description": "Diesel is refined from crude oil."
+  },
+
+  {
+    "edge_id": "EDGE-CD-004",
+    "source": "COM-001",
+    "target": "COM-009",
+    "relationship": "PRODUCES",
+    "dependency_type": "Refining",
+    "dependency_strength": "Critical",
+    "substitutable": false,
+    "alternative_commodities": [],
+    "description": "ATF is produced during crude oil refining."
+  },
+
+  {
+    "edge_id": "EDGE-CD-005",
+    "source": "COM-001",
+    "target": "COM-010",
+    "relationship": "PRODUCES",
+    "dependency_type": "Refining",
+    "dependency_strength": "Critical",
+    "substitutable": false,
+    "alternative_commodities": [],
+    "description": "Naphtha is produced from crude oil."
+  },
+
+  {
+    "edge_id": "EDGE-CD-006",
+    "source": "COM-002",
+    "target": "COM-001",
+    "relationship": "BENCHMARK_FOR",
+    "dependency_type": "Pricing",
+    "dependency_strength": "High",
+    "substitutable": true,
+    "alternative_commodities": [
+      "COM-003",
+      "COM-004"
+    ],
+    "description": "Brent is a global pricing benchmark for crude oil."
+  },
+
+  {
+    "edge_id": "EDGE-CD-007",
+    "source": "COM-003",
+    "target": "COM-001",
+    "relationship": "BENCHMARK_FOR",
+    "dependency_type": "Pricing",
+    "dependency_strength": "Medium",
+    "substitutable": true,
+    "alternative_commodities": [
+      "COM-002"
+    ],
+    "description": "WTI is an alternative benchmark crude."
+  },
+
+  {
+    "edge_id": "EDGE-CD-008",
+    "source": "COM-004",
+    "target": "COM-001",
+    "relationship": "ALTERNATIVE_SOURCE",
+    "dependency_type": "Supply",
+    "dependency_strength": "High",
+    "substitutable": true,
+    "alternative_commodities": [
+      "COM-002",
+      "COM-003"
+    ],
+    "description": "Russian Urals crude can substitute imported crude for compatible refineries."
+  },
+
+  {
+    "edge_id": "EDGE-CD-009",
+    "source": "COM-005",
+    "target": "COM-006",
+    "relationship": "PARTIAL_SUBSTITUTE",
+    "dependency_type": "Energy",
+    "dependency_strength": "Medium",
+    "substitutable": true,
+    "alternative_commodities": [
+      "COM-006"
+    ],
+    "description": "LNG can replace LPG in some industrial and commercial applications."
+  }
+]

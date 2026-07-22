@@ -1,0 +1,129 @@
+{
+  "refinery_id": "REF-002",
+
+  "refinery_name": "Vadinar Refinery",
+
+  "company": "Nayara Energy Limited",
+
+  "location": "Vadinar",
+
+  "state": "Gujarat",
+
+  "country": "India",
+
+  "coordinates": {
+    "latitude": 22.431,
+    "longitude": 69.719
+  },
+
+  "description": "Vadinar Refinery is one of India's largest and most technologically advanced refineries. Located near the Gulf of Kutch, it processes a wide range of crude oil grades and supplies petroleum products to domestic and international markets.",
+
+  "commissioned_year": 2008,
+
+  "refinery_type": "Integrated Complex Refinery",
+
+  "capacity": {
+    "barrels_per_day": 405000,
+    "million_metric_tonnes_per_annum": 20.0
+  },
+
+  "connected_ports": [
+    "PORT-001",
+    "PORT-002"
+  ],
+
+  "connected_suppliers": [
+    "SUP-001",
+    "SUP-002",
+    "SUP-003",
+    "SUP-004",
+    "SUP-005",
+    "SUP-007"
+  ],
+
+  "connected_shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "products": [
+    "Petrol",
+    "Diesel",
+    "Aviation Turbine Fuel",
+    "LPG",
+    "Naphtha",
+    "Fuel Oil",
+    "Bitumen",
+    "Petrochemical Feedstock",
+    "Sulphur"
+  ],
+
+  "storage_capacity": {
+    "crude_storage": "High",
+    "product_storage": "High"
+  },
+
+  "pipeline_connections": [
+    "Vadinar Marine Terminal",
+    "Cross-country Product Pipelines"
+  ],
+
+  "major_risks": [
+    "Strait of Hormuz Disruption",
+    "Red Sea Crisis",
+    "Crude Supply Disruption",
+    "Marine Terminal Failure",
+    "Cyber Attack",
+    "Fire and Explosion",
+    "Cyclones"
+  ],
+
+  "alternative_refineries": [
+    "REF-001",
+    "REF-003",
+    "REF-004"
+  ],
+
+  "importance_to_india": {
+    "level": "Very High",
+    "reason": "One of India's largest refineries with significant domestic fuel production and export capability."
+  },
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 8.2,
+
+  "ai_features": {
+    "large_refinery": 1,
+    "complex_refinery": 1,
+    "multi_supplier": 1,
+    "export_oriented": 1,
+    "western_india": 1,
+    "private_refinery": 1,
+    "geopolitical_exposure": 8
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "Vadinar Refinery",
+      "Nayara Energy",
+      "Vadinar Port",
+      "Nayara crude imports",
+      "Gujarat refinery"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "Vadinar Refinery is one of India's largest private refineries and an important contributor to domestic fuel supply and exports. Its operations depend on crude imports through Gujarat's west coast ports and secure maritime routes from the Middle East. Disruptions in shipping lanes or crude supply can significantly affect refinery throughput and fuel availability.",
+
+  "embedding_text": "Vadinar Refinery Nayara Energy Gujarat India crude oil refinery petroleum products diesel petrol ATF LPG Arabian Sea Strait of Hormuz Sikka Port Mundra Port energy security supply chain resilience."
+}

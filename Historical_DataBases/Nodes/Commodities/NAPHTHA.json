@@ -1,0 +1,193 @@
+{
+  "commodity_id": "COM-010",
+
+  "commodity_name": "Naphtha",
+
+  "commodity_type": "Refined Petroleum Product",
+
+  "description": "Naphtha is a light hydrocarbon fraction produced during crude oil refining. It is widely used as a petrochemical feedstock for producing ethylene, propylene, aromatics, plastics, synthetic fibers, fertilizers, and various industrial chemicals. It is also used for gasoline blending and industrial fuel applications.",
+
+  "category": "Petrochemical Feedstock",
+
+  "parent_commodity": "COM-001",
+
+  "production_process": [
+    "Atmospheric Distillation",
+    "Catalytic Reforming",
+    "Hydrotreating",
+    "Fractionation"
+  ],
+
+  "produced_at_refineries": [
+    "REF-001",
+    "REF-002",
+    "REF-003",
+    "REF-004",
+    "REF-005",
+    "REF-006",
+    "REF-007",
+    "REF-008",
+    "REF-009",
+    "REF-010",
+    "REF-011"
+  ],
+
+  "major_importing_ports": [
+    "PORT-001",
+    "PORT-002",
+    "PORT-003",
+    "PORT-004",
+    "PORT-005",
+    "PORT-006",
+    "PORT-007",
+    "PORT-008"
+  ],
+
+  "major_global_suppliers": [
+    "SUP-001",
+    "SUP-002",
+    "SUP-003",
+    "SUP-004",
+    "SUP-005",
+    "SUP-007"
+  ],
+
+  "shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-004",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "major_consuming_sectors": [
+    "Petrochemical Industry",
+    "Plastic Manufacturing",
+    "Chemical Industry",
+    "Fertilizer Industry",
+    "Synthetic Fiber Production",
+    "Paint and Solvent Manufacturing"
+  ],
+
+  "distribution_network": [
+    "Pipeline",
+    "Rail Tank Wagons",
+    "Road Tankers",
+    "Marine Tankers"
+  ],
+
+  "quality_specifications": {
+    "type": "Light and Heavy Naphtha",
+    "boiling_range_celsius": "30-200",
+    "primary_use": "Petrochemical Feedstock"
+  },
+
+  "demand_profile": {
+    "petrochemical_percent": 75,
+    "fuel_blending_percent": 15,
+    "industrial_percent": 10,
+    "seasonality": "Generally stable; linked to industrial and petrochemical demand."
+  },
+
+  "strategic_reserve": {
+    "maintained": true,
+    "estimated_days": 12,
+    "managed_by": [
+      "Refineries",
+      "Petrochemical Companies"
+    ]
+  },
+
+  "critical_dependencies": {
+    "upstream_commodity": "COM-001",
+    "refineries": [
+      "REF-001",
+      "REF-002",
+      "REF-003",
+      "REF-004",
+      "REF-007"
+    ],
+    "distribution": [
+      "Pipeline",
+      "Rail",
+      "Road Tankers",
+      "Marine Tankers"
+    ]
+  },
+
+  "substitutes": [
+    {
+      "commodity_id": "Natural Gas Liquids (NGL)",
+      "substitution_score": 0.45,
+      "notes": "Some petrochemical crackers can switch between naphtha and NGL depending on economics."
+    },
+    {
+      "commodity_id": "Ethane",
+      "substitution_score": 0.40,
+      "notes": "Ethane is an alternative feedstock for steam crackers."
+    }
+  ],
+
+  "strategic_importance": {
+    "level": "High",
+    "reason": "Essential feedstock for India's petrochemical, plastics, and chemical manufacturing industries."
+  },
+
+  "market_indicators": {
+    "tracked_indices": [
+      "Asian Naphtha Price",
+      "Brent Crude",
+      "Naphtha Crack Spread",
+      "Ethylene Margin"
+    ],
+    "currency": "USD per Metric Tonne"
+  },
+
+  "major_risks": [
+    "Crude Oil Supply Disruption",
+    "Refinery Shutdown",
+    "Petrochemical Plant Outage",
+    "Shipping Delays",
+    "Feedstock Price Volatility",
+    "Industrial Demand Slowdown",
+    "Geopolitical Conflict"
+  ],
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 7.9,
+
+  "ai_features": {
+    "petrochemical_feedstock": 1,
+    "industrial_dependency": 1,
+    "plastic_production": 1,
+    "chemical_industry": 1,
+    "fuel_blending": 1,
+    "geopolitical_exposure": 7
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "Naphtha",
+      "Asian Naphtha",
+      "Petrochemical Feedstock",
+      "Steam Cracker",
+      "Ethylene",
+      "Chemical Industry",
+      "Naphtha Price"
+    ],
+    "priority": "High"
+  },
+
+  "llm_summary": "Naphtha is a strategic petrochemical feedstock produced during crude oil refining. It is widely used in the manufacture of plastics, chemicals, fertilizers, and synthetic fibers. Supply disruptions can significantly affect India's downstream manufacturing sector and petrochemical value chain.",
+
+  "embedding_text": "Naphtha petrochemical feedstock India refinery plastics chemicals ethylene propylene fertilizers steam cracker Brent crude energy security industrial supply chain resilience."
+}

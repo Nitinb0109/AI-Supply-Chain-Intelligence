@@ -1,0 +1,237 @@
+{
+  "incident_id": "GEO-001-RUS-UKR-2022",
+  "incident_name": "Russia-Ukraine War",
+  "category": "military_conflict",
+  "subcategory": "interstate_war",
+  "description": "Full-scale Russian invasion of Ukraine launched on 24 February 2022, following a build-up of Russian forces along Ukraine's borders since late 2021. The conflict has caused major disruption to global energy, grain, and fertilizer markets due to Russia's and Ukraine's roles as major commodity exporters, alongside sweeping Western sanctions on Russia.",
+  "status": "ongoing",
+  "severity": 9,
+  "confidence": 9,
+
+  "countries": ["Russia", "Ukraine"],
+  "continents": ["Europe"],
+  "primary_region": "Eastern Europe",
+
+  "latitude": 49.0,
+  "longitude": 32.0,
+
+  "start_date": "2022-02-24",
+  "end_date": null,
+
+  "timeline": [
+    {"date": "2021-11", "event": "Russian troop build-up along Ukraine border begins drawing international attention", "category": "military_buildup"},
+    {"date": "2022-02-21", "event": "Russia recognizes independence of Donetsk and Luhansk separatist regions", "category": "diplomatic"},
+    {"date": "2022-02-24", "event": "Russia launches full-scale invasion of Ukraine", "category": "military"},
+    {"date": "2022-02-26", "event": "Western nations announce SWIFT banking restrictions on select Russian banks", "category": "sanctions"},
+    {"date": "2022-02-28", "event": "Brent crude closes above $100/barrel for first time since 2014", "category": "oil_price_spike"},
+    {"date": "2022-03-08", "event": "Brent crude reaches intraday high near $128/barrel; US announces ban on Russian oil imports", "category": "oil_price_spike"},
+    {"date": "2022-04", "event": "EU and allies expand sanctions packages targeting Russian energy, finance, and individuals", "category": "sanctions"},
+    {"date": "2022-06", "event": "EU adopts sixth sanctions package including phased seaborne oil import ban", "category": "sanctions"},
+    {"date": "2022-07", "event": "Black Sea Grain Initiative signed to allow Ukrainian grain exports", "category": "diplomatic"},
+    {"date": "2022-09", "event": "Nord Stream 1 and 2 pipelines suffer subsea explosions/damage in the Baltic Sea", "category": "infrastructure_attack"},
+    {"date": "2022-12", "event": "G7 price cap of $60/barrel on Russian seaborne crude oil takes effect", "category": "sanctions"},
+    {"date": "2023-07", "event": "Russia withdraws from the Black Sea Grain Initiative", "category": "diplomatic"},
+    {"date": "2024-2026", "event": "Conflict continues with periodic front-line shifts, drone/missile strikes on energy infrastructure on both sides, and intermittent diplomatic talks", "category": "military"}
+  ],
+
+  "geopolitical_signals": {
+    "troop_buildup": true,
+    "military_exercises": true,
+    "border_tension": true,
+    "annexation_attempt": true,
+    "proxy_conflict": false,
+    "nuclear_rhetoric": true
+  },
+
+  "military_signals": {
+    "war_declared": false,
+    "active_combat": true,
+    "missile_attacks": true,
+    "drone_attacks": true,
+    "naval_activity": true,
+    "pipeline_damage": true,
+    "energy_infrastructure_strikes": true,
+    "cyber_attacks": true
+  },
+
+  "diplomatic_signals": {
+    "un_security_council_action": true,
+    "sanctions_imposed": true,
+    "ceasefire_attempts": true,
+    "peace_talks": true,
+    "diplomatic_expulsions": true,
+    "international_condemnation": true
+  },
+
+  "economic_signals": {
+    "sanctions_severity": "extensive",
+    "swift_restrictions": true,
+    "asset_freezes": true,
+    "trade_embargo": "partial",
+    "currency_impact": "ruble volatility, partial recovery via capital controls",
+    "gdp_impact_estimate": null
+  },
+
+  "sanctions": {
+    "imposing_bodies": ["United States", "European Union", "United Kingdom", "G7", "Japan", "Australia", "Canada"],
+    "measures": [
+      "SWIFT exclusion for select Russian banks",
+      "Central bank asset freeze",
+      "G7 price cap on Russian seaborne crude oil ($60/barrel)",
+      "EU seaborne crude oil import ban",
+      "EU refined products import ban",
+      "Export controls on technology and dual-use goods",
+      "Individual and entity sanctions on oligarchs and officials"
+    ],
+    "price_cap_usd_per_barrel": 60,
+    "effective_date": "2022-12-05",
+    "status": "active"
+  },
+
+  "energy_market": {
+    "brent": {
+      "price_before_usd": 97.0,
+      "price_before_date": "2022-02-23",
+      "price_peak_usd": 127.98,
+      "price_peak_date": "2022-03-08",
+      "price_after_usd": null,
+      "percent_change_to_peak": 31.9
+    },
+    "wti": {
+      "price_before_usd": 92.0,
+      "price_before_date": "2022-02-23",
+      "price_peak_usd": 123.7,
+      "price_peak_date": "2022-03-08",
+      "price_after_usd": null,
+      "percent_change_to_peak": 34.5
+    },
+    "natural_gas": {
+      "impact": "European gas prices (TTF) spiked severalfold in 2022 amid reduced Russian pipeline flows",
+      "price_before": null,
+      "price_peak": null,
+      "price_after": null
+    },
+    "coal_price_impact": "Elevated 2022 due to European switching amid gas shortages",
+    "lng_price_impact": "Sharp increase in spot LNG prices and European LNG import demand through 2022",
+    "volatility": "high",
+    "market_sentiment": "bearish_for_supply_bullish_for_price"
+  },
+
+  "shipping": {
+    "affected_routes": ["Black Sea grain and cargo routes", "Baltic Sea energy shipping"],
+    "affected_ports": ["Odesa", "Mariupol", "Novorossiysk"],
+    "affected_canals": [],
+    "insurance_increase_percent": null,
+    "shipping_delays": "significant disruption to Black Sea shipping; grain corridor established mid-2022, suspended by Russia in 2023",
+    "container_cost_increase_percent": null,
+    "marine_risk_level": "high",
+    "alternative_routes": ["Danube River export corridor", "EU 'Solidarity Lanes' rail/road routes"]
+  },
+
+  "ports": {
+    "disrupted": ["Odesa", "Chornomorsk", "Mariupol"],
+    "status": "partially operational under grain corridor arrangements; intermittently disrupted by attacks"
+  },
+
+  "commodities": {
+    "crude_oil": "major disruption to Russian export routing and pricing",
+    "natural_gas": "major disruption to European pipeline supply",
+    "wheat": "major disruption; Russia and Ukraine together account for a large share of global wheat and grain exports",
+    "fertilizer": "disruption to Russian/Belarusian potash and nitrogen fertilizer exports"
+  },
+
+  "opec_response": {
+    "production_adjustment": "OPEC+ maintained existing output policy in early 2022 despite calls to raise production; later rounds of cuts occurred in 2022-2023 for separate market balancing reasons",
+    "statement_summary": "OPEC+ largely avoided direct commentary on the conflict, focusing on market fundamentals"
+  },
+
+  "india_impact": {
+    "oil_imports_shift": "India significantly increased imports of discounted Russian crude following the invasion and price cap",
+    "import_bill_impact": "elevated in 2022 due to higher global benchmark prices",
+    "fuel_inflation": "contributed to domestic inflationary pressure in 2022",
+    "retail_fuel_prices": null,
+    "shipping_cost_impact": null,
+    "trade_deficit_impact": "widened in FY2022-23 partly due to higher energy import costs",
+    "current_account_deficit_impact": "widened in 2022",
+    "discounted_crude_purchases": true,
+    "government_response": "Continued purchases of discounted Russian crude while navigating Western sanctions and price cap compliance"
+  },
+
+  "global_impact": {
+    "global_inflation": "contributed materially to global energy and food inflation in 2022",
+    "stock_markets": "volatility and declines in major indices in February-March 2022",
+    "food_prices": "sharp increase in global wheat and grain prices in 2022",
+    "gold": "safe-haven demand increased in early 2022",
+    "us_dollar": "strengthened amid risk-off sentiment through 2022",
+    "supply_chain_disruption": "significant, particularly for grain, fertilizer, and European energy supply chains",
+    "manufacturing_impact": "elevated input costs for European industry, particularly energy-intensive sectors",
+    "airlines_impact": "airspace closures and rerouting around Russia increased fuel costs and flight times for many carriers",
+    "shipping_impact": "Black Sea shipping severely disrupted; global freight rerouting",
+    "energy_security_impact": "prompted major European push to diversify away from Russian pipeline gas"
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": ["United States", "Qatar", "Middle East LNG exporters", "West African crude producers"],
+    "alternative_ports": null,
+    "alternative_shipping_routes": ["Danube River corridor", "EU Solidarity Lanes"],
+    "estimated_delays": null,
+    "additional_procurement_costs": "significant increase in European energy procurement costs through 2022",
+    "risk_mitigation": "diversification of gas supply, increased LNG import capacity, strategic reserve releases",
+    "inventory_recommendations": "build strategic petroleum and gas storage ahead of winter demand seasons",
+    "emergency_procurement_actions": "coordinated IEA member strategic reserve releases in 2022"
+  },
+
+  "market_sentiment": {
+    "overall": "risk-off, high volatility",
+    "energy_sector": "bullish on price, bearish on supply security",
+    "equity_markets": "negative in immediate aftermath",
+    "safe_haven_demand": "elevated"
+  },
+
+  "ai_features": {
+    "war": 1,
+    "troop_buildup": 1,
+    "missile_attack": 1,
+    "cyber_attack": 1,
+    "shipping_disruption": 1,
+    "sanctions": 1,
+    "pipeline_damage": 1,
+    "oil_price_before": 97.0,
+    "oil_price_peak": 127.98,
+    "oil_price_change_percent": 31.9,
+    "shipping_delay": 1,
+    "risk_score": 9.5,
+    "market_volatility": 9,
+    "sentiment_score": -0.8,
+    "india_dependency": 1,
+    "supplier_risk": 9
+  },
+
+  "outcome": {
+    "current_status": "ongoing as of mid-2026",
+    "resolution": null,
+    "long_term_effects": [
+      "Accelerated European energy diversification away from Russian pipeline gas",
+      "Reorientation of Russian crude exports toward Asia, particularly India and China",
+      "Sustained Western sanctions regime on Russian energy and financial sectors",
+      "Structural shift in global LNG trade flows"
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-002-CRIMEA-2014",
+    "GEO-003-RUS-GEO-2008",
+    "GEO-026-RUS-EU-ENERGY"
+  ],
+
+  "references": [
+    {"source": "EIA", "title": "Crude oil prices rise above $100 per barrel after Russia's further invasion into Ukraine", "url": "https://www.eia.gov/todayinenergy/detail.php?id=55020"},
+    {"source": "EIA", "title": "EIA expects crude oil prices higher than $100 per barrel in coming months", "url": "https://www.eia.gov/todayinEnergy/detail.php?id=51658"},
+    {"source": "House of Commons Library", "title": "Oil prices", "url": "https://commonslibrary.parliament.uk/research-briefings/sn02106/"},
+    {"source": "US Treasury", "title": "Russia-related sanctions and the price cap policy", "url": "https://home.treasury.gov/policy-issues/financial-sanctions/sanctions-programs-and-country-information/russian-harmful-foreign-activities-sanctions"}
+  ],
+
+  "llm_summary": "Russia launched a full-scale invasion of Ukraine on 24 February 2022 following months of troop build-up along the border and the recognition of separatist territories in Donetsk and Luhansk. The invasion triggered an immediate spike in global energy prices, with Brent crude rising from roughly $97/barrel just before the invasion to an intraday peak near $128/barrel on 8 March 2022, as markets priced in the risk of disrupted Russian oil and gas supply. Western nations responded with an expanding set of sanctions targeting Russian banks (including SWIFT restrictions), the central bank, energy exports, and individuals, culminating in a G7 price cap of $60/barrel on Russian seaborne crude in December 2022 and EU bans on seaborne crude and refined product imports. Ukraine's Black Sea ports, especially Odesa, faced severe shipping disruption, partially mitigated by the July 2022 Black Sea Grain Initiative, which Russia suspended in July 2023. Damage to the Nord Stream pipelines in September 2022 further disrupted European gas supply. India significantly increased purchases of discounted Russian crude following the price cap, helping offset some of its higher overall energy import bill amid elevated global benchmark prices, while facing a wider trade and current account deficit. Globally, the conflict contributed to elevated inflation, food price spikes (given Russia and Ukraine's combined share of global wheat exports), and accelerated European efforts to diversify energy supply away from Russian pipeline gas toward LNG and alternative suppliers. Procurement lessons include the value of supplier diversification, strategic reserve coordination, and flexible logistics routing (e.g., the EU's Solidarity Lanes) in mitigating extended conflict-driven supply disruption. The conflict remains ongoing as of mid-2026.",
+
+  "embedding_text": "Russia invaded Ukraine on 24 February 2022 after a troop build-up on the border; Brent crude rose from about $97 to a peak near $128 per barrel by 8 March 2022. Western sanctions included SWIFT bank restrictions, central bank asset freezes, and a G7 $60/barrel price cap on Russian seaborne crude oil effective December 2022. Ukrainian Black Sea ports, especially Odesa, faced shipping disruption; the Black Sea Grain Initiative (July 2022) partially restored grain exports until Russia's withdrawal in July 2023. Nord Stream pipeline damage in September 2022 disrupted European gas flows. India increased purchases of discounted Russian crude, easing its import bill while its trade deficit widened. Global effects included higher energy and food inflation, equity market volatility, and accelerated European energy diversification. Procurement lessons: diversify suppliers and routes, coordinate strategic reserve releases, and maintain flexible logistics corridors during prolonged geopolitical conflict."
+}

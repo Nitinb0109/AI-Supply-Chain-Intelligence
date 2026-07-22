@@ -1,0 +1,255 @@
+{
+  "incident_id": "GEO-012-COVID19-SUPPLY-CHAIN-2020",
+  "incident_name": "COVID-19 Global Supply Chain Crisis",
+  "category": "global_health_crisis",
+  "subcategory": "pandemic_supply_chain_disruption",
+
+  "description": "The COVID-19 pandemic triggered one of the largest global supply chain disruptions in modern history. Lockdowns, factory shutdowns, labor shortages, transportation restrictions, and sudden demand shifts disrupted manufacturing, shipping, healthcare procurement, semiconductor production, and energy markets between 2020 and 2022.",
+
+  "status": "resolved_with_long_term_effects",
+  "severity": 10,
+
+  "countries": [
+    "China",
+    "United States",
+    "India",
+    "Germany",
+    "Japan",
+    "South Korea",
+    "Italy"
+  ],
+
+  "primary_region": "Global",
+
+  "start_date": "2020-01-30",
+  "end_date": "2022-12-31",
+
+  "timeline": [
+    {
+      "date": "2020-01-30",
+      "event": "WHO declares COVID-19 a Public Health Emergency of International Concern.",
+      "category": "health"
+    },
+    {
+      "date": "2020-03-11",
+      "event": "WHO declares COVID-19 a pandemic.",
+      "category": "health"
+    },
+    {
+      "date": "2020-03",
+      "event": "Global lockdowns begin, shutting factories and restricting movement.",
+      "category": "lockdown"
+    },
+    {
+      "date": "2020-06",
+      "event": "Container shortages and port congestion emerge worldwide.",
+      "category": "shipping"
+    },
+    {
+      "date": "2021",
+      "event": "Global semiconductor shortage affects automotive and electronics industries.",
+      "category": "manufacturing"
+    },
+    {
+      "date": "2022",
+      "event": "Most economies reopen, but supply chain normalization remains incomplete.",
+      "category": "recovery"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "pandemic": true,
+    "global_lockdowns": true,
+    "factory_shutdowns": true,
+    "border_restrictions": true,
+    "export_controls": true,
+    "labor_shortages": true
+  },
+
+  "military_signals": {
+    "active_combat": false,
+    "ground_invasion": false,
+    "air_strikes": false,
+    "missile_attacks": false,
+    "drone_attacks": false,
+    "cyber_attacks": false,
+    "naval_activity": false
+  },
+
+  "diplomatic_signals": {
+    "international_health_coordination": true,
+    "travel_restrictions": true,
+    "vaccine_cooperation": true,
+    "export_restrictions": true,
+    "global_policy_coordination": true
+  },
+
+  "economic_signals": {
+    "sanctions_severity": "none",
+    "asset_freezes": false,
+    "trade_restrictions": "medical_supplies_and_travel",
+    "currency_impact": "Extreme market volatility followed by unprecedented fiscal and monetary stimulus."
+  },
+
+  "sanctions": {
+    "imposing_bodies": [],
+    "measures": [],
+    "status": "none"
+  },
+
+  "energy_market": {
+    "brent": {
+      "price_before_usd": 68.0,
+      "price_low_usd": 19.3,
+      "percent_change_to_low": -71.6
+    },
+
+    "wti": {
+      "price_before_usd": 61.0,
+      "price_low_usd": -37.6,
+      "percent_change_to_low": -161.6
+    },
+
+    "natural_gas": {
+      "impact": "Industrial demand declined initially before recovering."
+    },
+
+    "market_sentiment": "extremely_bearish_then_recovery"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Global Container Shipping",
+      "Pacific Trade",
+      "Asia-Europe Route",
+      "Trans-Atlantic Trade"
+    ],
+
+    "affected_ports": [
+      "Shanghai",
+      "Los Angeles",
+      "Long Beach",
+      "Rotterdam",
+      "Singapore"
+    ],
+
+    "shipping_delays": "Record congestion and container shortages worldwide.",
+
+    "marine_risk_level": "medium"
+  },
+
+  "ports": {
+    "disrupted": [
+      "Shanghai",
+      "Los Angeles",
+      "Long Beach",
+      "Ningbo",
+      "Singapore"
+    ],
+
+    "status": "Congestion persisted through 2021 and gradually eased during 2022."
+  },
+
+  "commodities": {
+    "crude_oil": "Demand collapsed due to travel restrictions.",
+    "semiconductors": "Global shortage affected automotive and electronics industries.",
+    "medical_supplies": "Critical shortages of PPE, ventilators, and medicines.",
+    "food_products": "Supply disruptions caused temporary shortages in several regions.",
+    "container_capacity": "Severe imbalance and equipment shortages."
+  },
+    "india_impact": {
+    "oil_imports_shift": "India benefited from lower crude prices during the initial demand collapse but later faced rising import costs during the recovery.",
+    "fuel_inflation": "Initially low due to weak demand, followed by significant inflation during the global economic recovery.",
+    "trade_deficit_impact": "Exports and imports declined sharply in 2020 before recovering in 2021–2022.",
+    "government_response": "India implemented nationwide lockdowns, promoted domestic manufacturing through the Production Linked Incentive (PLI) scheme, accelerated digital supply chain initiatives, increased pharmaceutical production, and encouraged supply chain diversification under the 'Atmanirbhar Bharat' initiative."
+  },
+
+  "global_impact": {
+    "global_inflation": "Low during the initial lockdown phase, followed by multi-decade highs in 2021–2022 due to supply shortages and demand recovery.",
+    "stock_markets": "Global markets experienced historic declines in early 2020 followed by strong recoveries supported by fiscal and monetary stimulus.",
+    "food_prices": "Food prices increased due to transportation bottlenecks, labor shortages, and fertilizer supply disruptions.",
+    "supply_chain_disruption": "Manufacturing, automotive, healthcare, electronics, retail, and logistics sectors experienced severe global disruption.",
+    "shipping_impact": "Container freight rates reached record highs while vessel congestion persisted across major ports.",
+    "energy_security_impact": "Energy demand collapsed during lockdowns but rebounded sharply, contributing to later supply constraints."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "Vietnam",
+      "India",
+      "Mexico",
+      "Malaysia",
+      "Eastern Europe"
+    ],
+    "alternative_shipping_routes": [
+      "Regional logistics networks",
+      "Air freight for critical medical and electronic components"
+    ],
+    "risk_mitigation": "Organizations diversified suppliers, adopted dual sourcing, increased inventory buffers, implemented digital supply chain monitoring, expanded regional manufacturing, and strengthened business continuity planning."
+  },
+
+  "ai_features": {
+    "pandemic": 1,
+    "factory_shutdown": 1,
+    "lockdown": 1,
+    "labor_shortage": 1,
+    "container_shortage": 1,
+    "port_congestion": 1,
+    "semiconductor_shortage": 1,
+    "medical_supply_shortage": 1,
+    "shipping_disruption": 1,
+    "oil_price_before": 68.0,
+    "oil_price_low": 19.3,
+    "oil_price_change_percent": -71.6,
+    "risk_score": 10.0,
+    "market_volatility": 10,
+    "sentiment_score": -0.95,
+    "india_dependency": 1,
+    "supplier_risk": 10
+  },
+
+  "outcome": {
+    "current_status": "Global supply chains have largely recovered, but companies continue restructuring procurement and manufacturing strategies to improve resilience.",
+    "long_term_effects": [
+      "Acceleration of supply chain digitalization.",
+      "Increased nearshoring and friend-shoring strategies.",
+      "Expansion of multi-supplier procurement models.",
+      "Greater investment in inventory resilience and business continuity.",
+      "Permanent changes in healthcare procurement and pharmaceutical manufacturing.",
+      "Rapid adoption of AI-driven supply chain risk management."
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-010-SUEZ-CANAL-BLOCKAGE-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-001-RUS-UKR-2022"
+  ],
+
+  "references": [
+    {
+      "source": "World Health Organization",
+      "title": "COVID-19 Pandemic Timeline"
+    },
+    {
+      "source": "World Bank",
+      "title": "Global Economic Prospects"
+    },
+    {
+      "source": "International Monetary Fund",
+      "title": "World Economic Outlook"
+    },
+    {
+      "source": "UNCTAD",
+      "title": "Review of Maritime Transport"
+    },
+    {
+      "source": "OECD",
+      "title": "Global Supply Chain Resilience Report"
+    }
+  ],
+
+  "llm_summary": "The COVID-19 pandemic caused the most extensive global supply chain disruption in recent history. Lockdowns, factory shutdowns, labor shortages, and transportation restrictions disrupted manufacturing, healthcare, logistics, and global trade. Container shortages and port congestion delayed shipments worldwide, while semiconductor shortages affected industries from automotive to consumer electronics. Oil demand collapsed during the initial phase, resulting in unprecedented price declines, before recovering sharply as economies reopened. The crisis fundamentally reshaped procurement strategies, emphasizing supplier diversification, digital supply chain visibility, inventory resilience, and regional manufacturing capabilities.",
+
+  "embedding_text": "The COVID-19 global supply chain crisis demonstrated how a worldwide health emergency can simultaneously disrupt manufacturing, logistics, transportation, energy demand, and procurement. Lockdowns caused factory shutdowns, labor shortages, semiconductor shortages, container imbalances, and port congestion. Organizations responded by diversifying suppliers, adopting dual sourcing, investing in digital supply chain visibility, increasing inventory buffers, expanding regional manufacturing, and strengthening business continuity planning. The pandemic remains the defining example of systemic supply chain risk beyond geopolitical conflict."
+}

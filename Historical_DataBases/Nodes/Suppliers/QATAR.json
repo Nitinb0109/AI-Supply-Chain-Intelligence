@@ -1,0 +1,80 @@
+{
+  "country_id": "SUP-006",
+
+  "country_name": "Qatar",
+
+  "country_code": "QAT",
+
+  "region": "Middle East",
+
+  "supplier_type": "LNG & Natural Gas Exporter",
+
+  "description": "Qatar is India's largest long-term supplier of Liquefied Natural Gas (LNG). It plays a critical role in India's energy security by supplying LNG for power generation, fertilizer production, city gas distribution, and industrial use.",
+
+  "exported_commodities": [
+    "Liquefied Natural Gas (LNG)",
+    "Natural Gas",
+    "LPG",
+    "Condensate",
+    "Petrochemicals"
+  ],
+
+  "india_dependency": {
+    "importance": "Critical",
+    "estimated_share": "45-50% of India's long-term LNG imports"
+  },
+
+  "major_ports": [
+    "Ras Laffan Port",
+    "Mesaieed Port"
+  ],
+
+  "shipping_routes": [
+    "Persian Gulf",
+    "Strait of Hormuz",
+    "Arabian Sea"
+  ],
+
+  "major_terminals_served": [
+    "Dahej LNG Terminal",
+    "Hazira LNG Terminal",
+    "Kochi LNG Terminal",
+    "Dhamra LNG Terminal"
+  ],
+
+  "major_risks": [
+    "Strait of Hormuz Closure",
+    "Regional Military Conflict",
+    "LNG Shipping Disruptions",
+    "Export Infrastructure Attacks"
+  ],
+
+  "alternative_suppliers": [
+    "Australia",
+    "United States",
+    "Russia",
+    "Oman"
+  ],
+
+  "risk_score": 8.9,
+
+  "ai_features": {
+    "oil_supplier": 0,
+    "lng_supplier": 1,
+    "natural_gas_supplier": 1,
+    "opec_member": 1,
+    "hormuz_dependency": 1,
+    "long_term_contracts": 1,
+    "geopolitical_risk": 8
+  },
+
+  "historical_incidents": [
+    "GEO-014-RUSSIA-EU-GAS-CRISIS-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "llm_summary": "Qatar is India's most important LNG supplier. Most LNG shipments pass through the Strait of Hormuz before reaching Indian LNG terminals. Any disruption in the Gulf region can significantly affect India's gas supply, fertilizer production, electricity generation, and industrial fuel availability.",
+
+  "embedding_text": "Qatar LNG supplier India Ras Laffan LNG natural gas Strait of Hormuz Dahej Hazira Kochi Dhamra energy security LNG procurement geopolitical risk."
+}

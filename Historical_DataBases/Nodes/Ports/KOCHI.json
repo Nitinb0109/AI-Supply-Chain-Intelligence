@@ -1,0 +1,113 @@
+{
+  "port_id": "PORT-005",
+
+  "port_name": "Kochi Port",
+
+  "state": "Kerala",
+
+  "country": "India",
+
+  "port_type": "Major Sea Port",
+
+  "description": "Kochi Port is one of India's major ports on the southwest coast. It serves as a vital gateway for crude oil, LNG, petroleum products, fertilizers, and container cargo. The port supports the BPCL Kochi Refinery and nearby LNG infrastructure, making it a strategic asset for India's energy security.",
+
+  "coordinates": {
+    "latitude": 9.966,
+    "longitude": 76.271
+  },
+
+  "operator": "Cochin Port Authority",
+
+  "major_imports": [
+    "Crude Oil",
+    "LNG",
+    "LPG",
+    "Chemicals",
+    "Fertilizers"
+  ],
+
+  "major_exports": [
+    "Petroleum Products",
+    "Chemicals",
+    "Spices",
+    "Container Cargo"
+  ],
+
+  "connected_shipping_routes": [
+    "Arabian Sea",
+    "Strait of Hormuz",
+    "Bab el-Mandeb Strait",
+    "Suez Canal",
+    "Cape of Good Hope"
+  ],
+
+  "connected_suppliers": [
+    "Saudi Arabia",
+    "Iraq",
+    "United Arab Emirates",
+    "Kuwait",
+    "Qatar",
+    "Russia",
+    "United States"
+  ],
+
+  "connected_refineries": [
+    "Kochi Refinery"
+  ],
+
+  "annual_capacity": {
+    "cargo": "35+ Million Tonnes",
+    "oil_handling": "High"
+  },
+
+  "storage_facilities": [
+    "Crude Oil Storage Tanks",
+    "LNG Terminal",
+    "Petroleum Product Storage",
+    "Liquid Cargo Terminal",
+    "Pipeline Network"
+  ],
+
+  "major_risks": [
+    "Monsoon Weather",
+    "Cyclones",
+    "Port Congestion",
+    "Oil Spill",
+    "Cyber Attacks",
+    "Shipping Delays"
+  ],
+
+  "alternative_ports": [
+    "Mangalore",
+    "Mumbai",
+    "Tuticorin"
+  ],
+
+  "importance_to_india": {
+    "level": "Critical",
+    "reason": "Kochi Port is a major energy gateway for southern India, supporting crude oil imports, LNG infrastructure, and the Kochi Refinery."
+  },
+
+  "historical_incidents": [
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 7.3,
+
+  "ai_features": {
+    "energy_import_hub": 1,
+    "crude_import": 1,
+    "lng_import": 1,
+    "west_coast_port": 1,
+    "major_port": 1,
+    "refinery_connected": 1,
+    "geopolitical_exposure": 7
+  },
+
+  "llm_summary": "Kochi Port is one of India's most important energy ports, supporting crude oil imports, LNG infrastructure, and the BPCL Kochi Refinery. Its location on the Arabian Sea makes it highly dependent on secure maritime routes from the Middle East. Any disruption in the Strait of Hormuz, Bab el-Mandeb, or Suez Canal can significantly impact fuel supplies to southern India.",
+
+  "embedding_text": "Kochi Port Kerala India Arabian Sea crude oil LNG Kochi Refinery BPCL energy imports Strait of Hormuz Suez Canal Red Sea logistics supply chain resilience."
+}

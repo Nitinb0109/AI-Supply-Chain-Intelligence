@@ -1,0 +1,131 @@
+[
+  {
+    "edge_id": "EDGE-PR-001",
+    "source": "PORT-001",
+    "target": "REF-001",
+    "relationship": "SUPPLIES_CRUDE_TO",
+    "commodity_ids": ["COM-001", "COM-004"],
+    "transport_mode": "Pipeline",
+    "distance_km": 15,
+    "priority": "Critical",
+    "risk_weight": 10,
+    "description": "Mundra Port supplies imported crude oil to Jamnagar Refinery."
+  },
+
+  {
+    "edge_id": "EDGE-PR-002",
+    "source": "PORT-002",
+    "target": "REF-001",
+    "relationship": "SUPPLIES_CRUDE_TO",
+    "commodity_ids": ["COM-001"],
+    "transport_mode": "Pipeline",
+    "distance_km": 10,
+    "priority": "High",
+    "risk_weight": 9,
+    "description": "Sikka Port supplies crude oil to Jamnagar Refinery."
+  },
+
+  {
+    "edge_id": "EDGE-PR-003",
+    "source": "PORT-002",
+    "target": "REF-002",
+    "relationship": "SUPPLIES_CRUDE_TO",
+    "commodity_ids": ["COM-001"],
+    "transport_mode": "Pipeline",
+    "distance_km": 5,
+    "priority": "Critical",
+    "risk_weight": 10,
+    "description": "Sikka Port supplies crude oil to Vadinar Refinery."
+  },
+
+  {
+    "edge_id": "EDGE-PR-004",
+    "source": "PORT-003",
+    "target": "REF-003",
+    "relationship": "SUPPLIES_CRUDE_TO",
+    "commodity_ids": ["COM-001"],
+    "transport_mode": "Pipeline",
+    "distance_km": 3,
+    "priority": "Critical",
+    "risk_weight": 10,
+    "description": "Paradip Port directly supplies Paradip Refinery."
+  },
+
+  {
+    "edge_id": "EDGE-PR-005",
+    "source": "PORT-004",
+    "target": "REF-005",
+    "relationship": "SUPPLIES_CRUDE_TO",
+    "commodity_ids": ["COM-001", "COM-004"],
+    "transport_mode": "Pipeline",
+    "distance_km": 8,
+    "priority": "Critical",
+    "risk_weight": 9,
+    "description": "Mumbai Port supplies crude oil to HPCL Mumbai Refinery."
+  },
+
+  {
+    "edge_id": "EDGE-PR-006",
+    "source": "PORT-004",
+    "target": "REF-006",
+    "relationship": "SUPPLIES_CRUDE_TO",
+    "commodity_ids": ["COM-001"],
+    "transport_mode": "Pipeline",
+    "distance_km": 10,
+    "priority": "Critical",
+    "risk_weight": 9,
+    "description": "Mumbai Port supplies crude oil to BPCL Mumbai Refinery."
+  },
+
+  {
+    "edge_id": "EDGE-PR-007",
+    "source": "PORT-005",
+    "target": "REF-004",
+    "relationship": "SUPPLIES_CRUDE_TO",
+    "commodity_ids": ["COM-001", "COM-005"],
+    "transport_mode": "Pipeline",
+    "distance_km": 7,
+    "priority": "Critical",
+    "risk_weight": 9,
+    "description": "Kochi Port supplies crude oil and LNG to Kochi Refinery."
+  },
+
+  {
+    "edge_id": "EDGE-PR-008",
+    "source": "PORT-006",
+    "target": "REF-007",
+    "relationship": "SUPPLIES_CRUDE_TO",
+    "commodity_ids": ["COM-001"],
+    "transport_mode": "Pipeline",
+    "distance_km": 6,
+    "priority": "Critical",
+    "risk_weight": 8,
+    "description": "Mangalore Port supplies crude oil to MRPL Refinery."
+  },
+
+  {
+    "edge_id": "EDGE-PR-009",
+    "source": "PORT-007",
+    "target": "REF-011",
+    "relationship": "SUPPLIES_CRUDE_TO",
+    "commodity_ids": ["COM-001"],
+    "transport_mode": "Pipeline",
+    "distance_km": 20,
+    "priority": "High",
+    "risk_weight": 8,
+    "description": "Chennai Port supplies crude oil to Chennai Petroleum Refinery."
+  },
+
+  {
+    "edge_id": "EDGE-PR-010",
+    "source": "PORT-008",
+    "target": "REF-008",
+    "relationship": "SUPPLIES_CRUDE_TO",
+    "commodity_ids": ["COM-001"],
+    "transport_mode": "Pipeline",
+    "distance_km": 8,
+    "priority": "Critical",
+    "risk_weight": 9,
+    "description": "Visakhapatnam Port supplies crude oil to Visakh Refinery."
+  }
+]

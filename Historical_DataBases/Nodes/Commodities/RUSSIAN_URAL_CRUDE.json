@@ -1,0 +1,191 @@
+{
+  "commodity_id": "COM-004",
+
+  "commodity_name": "Russian Urals Crude",
+
+  "commodity_type": "Medium Sour Crude Oil",
+
+  "description": "Russian Urals crude is a medium sour crude oil exported primarily from Russia. Following Western sanctions after the Russia-Ukraine conflict, India significantly increased imports of Urals crude due to attractive discounts. It has become one of the most important crude grades processed by Indian refineries.",
+
+  "category": "Crude Oil",
+
+  "api_gravity": 31.5,
+
+  "sulfur_content_percent": 1.7,
+
+  "crude_quality": "Medium Sour",
+
+  "producing_region": "Western Russia",
+
+  "producing_countries": [
+    "Russia"
+  ],
+
+  "major_global_suppliers": [
+    "SUP-003"
+  ],
+
+  "major_importing_ports": [
+    "PORT-001",
+    "PORT-002",
+    "PORT-004",
+    "PORT-005",
+    "PORT-006",
+    "PORT-008"
+  ],
+
+  "processed_at_refineries": [
+    "REF-001",
+    "REF-002",
+    "REF-004",
+    "REF-005",
+    "REF-006",
+    "REF-007",
+    "REF-008",
+    "REF-009",
+    "REF-010",
+    "REF-011"
+  ],
+
+  "compatible_refineries": {
+    "ideal": [
+      "REF-001",
+      "REF-002",
+      "REF-007",
+      "REF-008"
+    ],
+    "acceptable": [
+      "REF-004",
+      "REF-005",
+      "REF-006",
+      "REF-009",
+      "REF-010",
+      "REF-011"
+    ]
+  },
+
+  "shipping_routes": [
+    "ROUTE-003",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "derived_products": [
+    "COM-006",
+    "COM-007",
+    "COM-008",
+    "COM-009",
+    "COM-010"
+  ],
+
+  "substitutes": [
+    {
+      "commodity_id": "COM-002",
+      "substitution_score": 0.72,
+      "notes": "Brent can substitute but refinery optimization and economics differ."
+    },
+    {
+      "commodity_id": "COM-003",
+      "substitution_score": 0.68,
+      "notes": "WTI is lighter and sweeter; operational adjustments may be required."
+    }
+  ],
+
+  "major_consuming_sectors": [
+    "Transportation",
+    "Petrochemical Industry",
+    "Manufacturing",
+    "Power Generation"
+  ],
+
+  "strategic_importance": {
+    "level": "Critical",
+    "reason": "A major source of discounted crude oil for India, improving energy affordability and diversification."
+  },
+
+  "price_characteristics": {
+    "benchmark_reference": "Brent",
+    "typical_discount": "5-20 USD per barrel",
+    "currency": "USD per Barrel"
+  },
+
+  "sanctions_risk": {
+    "level": "High",
+    "affected_by": [
+      "Western Sanctions",
+      "G7 Price Cap",
+      "Financial Restrictions",
+      "Shipping Restrictions"
+    ]
+  },
+
+  "payment_mechanisms": [
+    "USD",
+    "Alternative Currency Settlements",
+    "Bilateral Banking Arrangements"
+  ],
+
+  "insurance_constraints": [
+    "Limited Western Marine Insurance",
+    "Alternative Insurance Providers",
+    "Higher Shipping Costs"
+  ],
+
+  "shadow_fleet_risk": {
+    "level": "High",
+    "description": "Some shipments rely on older tankers and alternative logistics networks, increasing operational uncertainty."
+  },
+
+  "major_risks": [
+    "International Sanctions",
+    "Geopolitical Conflict",
+    "Shipping Restrictions",
+    "Financial Sanctions",
+    "Price Cap Changes",
+    "Export Policy Changes"
+  ],
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-006-EU-SANCTIONS",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 9.2,
+
+  "ai_features": {
+    "discounted_crude": 1,
+    "medium_sour": 1,
+    "sanctions_sensitive": 1,
+    "high_geopolitical_risk": 1,
+    "india_major_import": 1,
+    "geopolitical_exposure": 10
+  },
+
+  "market_indicators": {
+    "tracked_indices": [
+      "Urals FOB Price",
+      "Brent-Urals Spread",
+      "Russian Export Volume"
+    ],
+    "currency": "USD per Barrel"
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "Russian Urals Crude",
+      "Russia Oil Exports",
+      "Urals Oil",
+      "G7 Price Cap",
+      "Russian Oil Sanctions",
+      "India Russian Oil Imports",
+      "Shadow Fleet"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "Russian Urals crude has become one of India's most important imported crude grades since 2022 because of its competitive pricing. Although it improves India's energy affordability and supply diversification, procurement is exposed to sanctions, shipping restrictions, insurance constraints and geopolitical developments.",
+
+  "embedding_text": "Russian Urals crude Russia India imports discounted oil sanctions G7 price cap shadow fleet medium sour refinery Brent spread geopolitical risk energy security supply chain resilience."
+}

@@ -1,0 +1,132 @@
+{
+  "country_id": "SUP-008",
+
+  "country_name": "India",
+
+  "country_code": "IND",
+
+  "region": "South Asia",
+
+  "supplier_type": "Import-Dependent Energy Consumer",
+
+  "description": "India is the world's third-largest consumer of crude oil and imports nearly 85% of its crude oil requirements. The country relies on a diversified supplier network and strategic maritime routes to ensure energy security. This file acts as the central knowledge node for the AI-driven energy supply chain resilience system.",
+
+  "energy_profile": {
+    "crude_oil_import_dependency": "85%",
+    "natural_gas_import_dependency": "50%",
+    "major_energy_sources": [
+      "Crude Oil",
+      "Natural Gas",
+      "Coal",
+      "Renewable Energy",
+      "Nuclear Energy"
+    ]
+  },
+
+  "major_suppliers": [
+    "Russia",
+    "Iraq",
+    "Saudi Arabia",
+    "United Arab Emirates",
+    "Kuwait",
+    "Qatar",
+    "United States"
+  ],
+
+  "major_import_ports": [
+    "Sikka",
+    "Mundra",
+    "Paradip",
+    "Mumbai",
+    "Kochi",
+    "Chennai",
+    "Visakhapatnam",
+    "Mangalore"
+  ],
+
+  "major_refineries": [
+    "Jamnagar Refinery",
+    "Vadinar Refinery",
+    "Paradip Refinery",
+    "Panipat Refinery",
+    "Kochi Refinery",
+    "Mathura Refinery",
+    "Mumbai Refinery",
+    "Chennai Petroleum Refinery",
+    "Mangalore Refinery"
+  ],
+
+  "lng_terminals": [
+    "Dahej LNG Terminal",
+    "Hazira LNG Terminal",
+    "Kochi LNG Terminal",
+    "Dhamra LNG Terminal",
+    "Mundra LNG Terminal"
+  ],
+
+  "critical_shipping_routes": [
+    "Strait of Hormuz",
+    "Bab el-Mandeb",
+    "Suez Canal",
+    "Strait of Malacca",
+    "Arabian Sea"
+  ],
+
+  "strategic_petroleum_reserves": [
+    "Visakhapatnam",
+    "Mangaluru",
+    "Padur",
+    "Chandikhol (Planned)",
+    "Padur Phase-II (Planned)"
+  ],
+
+  "major_risks": [
+    "Geopolitical Conflicts",
+    "Maritime Route Disruptions",
+    "Oil Price Volatility",
+    "Sanctions",
+    "Natural Disasters",
+    "Port Congestion",
+    "Cyber Attacks on Energy Infrastructure"
+  ],
+
+  "alternative_strategies": [
+    "Supplier Diversification",
+    "Strategic Petroleum Reserve Utilization",
+    "Increase Renewable Energy",
+    "Long-term LNG Contracts",
+    "Increase Domestic Exploration",
+    "Demand Management"
+  ],
+
+  "risk_score": 7.5,
+
+  "ai_features": {
+    "import_dependent": 1,
+    "major_energy_consumer": 1,
+    "strategic_petroleum_reserve": 1,
+    "supplier_diversification": 1,
+    "renewable_transition": 1,
+    "multi_port_imports": 1,
+    "multi_refinery_network": 1,
+    "geopolitical_exposure": 8
+  },
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-007-GULF-WAR-1990",
+    "GEO-008-ARAB-OIL-EMBARGO-1973",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-013-US-CHINA-TRADE-WAR-2018",
+    "GEO-014-RUSSIA-EU-GAS-CRISIS-2021",
+    "GEO-015-ISRAEL-IRAN-WAR-2026",
+    "GEO-016-US-VENEZUELA-ENERGY-2025"
+  ],
+
+  "llm_summary": "India is heavily dependent on imported crude oil and LNG, making energy security a strategic priority. The country imports energy from multiple suppliers to reduce dependence on any single region. AI should continuously monitor geopolitical events, shipping disruptions, supplier risks, and commodity prices to recommend procurement strategies, identify alternative suppliers, and improve supply chain resilience.",
+
+  "embedding_text": "India energy security crude oil imports LNG strategic petroleum reserve suppliers Russia Iraq Saudi Arabia UAE Kuwait Qatar USA ports refineries Strait of Hormuz Suez Canal Red Sea procurement risk supply chain resilience."
+}

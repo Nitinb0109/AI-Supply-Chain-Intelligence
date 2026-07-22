@@ -1,0 +1,238 @@
+{
+  "incident_id": "GEO-005-SYRIA-2011",
+  "incident_name": "Syrian Civil War",
+  "category": "civil_conflict",
+  "subcategory": "civil_war",
+
+  "description": "The Syrian Civil War began in 2011 following anti-government protests and evolved into a prolonged multi-sided conflict involving the Syrian government, rebel groups, ISIS, Kurdish forces, and foreign powers including Russia, the United States, Turkey, and Iran. The conflict disrupted regional energy infrastructure, trade routes, and humanitarian supply chains.",
+
+  "status": "ongoing",
+  "severity": 9,
+
+  "countries": [
+    "Syria",
+    "Russia",
+    "Turkey",
+    "Iran",
+    "United States"
+  ],
+
+  "primary_region": "Middle East",
+
+  "start_date": "2011-03-15",
+  "end_date": null,
+
+  "timeline": [
+    {
+      "date": "2011-03-15",
+      "event": "Anti-government protests begin in Syria.",
+      "category": "protest"
+    },
+    {
+      "date": "2011-07",
+      "event": "Formation of the Free Syrian Army.",
+      "category": "military"
+    },
+    {
+      "date": "2014-06",
+      "event": "ISIS declares a caliphate across Syria and Iraq.",
+      "category": "terrorism"
+    },
+    {
+      "date": "2015-09",
+      "event": "Russia launches military intervention in support of the Syrian government.",
+      "category": "military"
+    },
+    {
+      "date": "2017",
+      "event": "ISIS loses major territory in Syria.",
+      "category": "counterterrorism"
+    },
+    {
+      "date": "2020",
+      "event": "Major ceasefire agreement in Idlib brokered by Russia and Turkey.",
+      "category": "ceasefire"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "civil_war": true,
+    "foreign_intervention": true,
+    "proxy_conflict": true,
+    "terrorism": true,
+    "border_tension": true,
+    "territorial_dispute": false
+  },
+
+  "military_signals": {
+    "active_combat": true,
+    "air_strikes": true,
+    "missile_attacks": true,
+    "drone_attacks": true,
+    "ground_operations": true,
+    "chemical_weapons_allegations": true,
+    "cyber_attacks": false
+  },
+
+  "diplomatic_signals": {
+    "un_security_council_action": true,
+    "sanctions_imposed": true,
+    "peace_talks": true,
+    "ceasefire_attempts": true,
+    "international_condemnation": true
+  },
+
+  "economic_signals": {
+    "sanctions_severity": "high",
+    "asset_freezes": true,
+    "trade_restrictions": "extensive",
+    "currency_impact": "Syrian pound collapsed due to prolonged conflict."
+  },
+
+  "sanctions": {
+    "imposing_bodies": [
+      "United States",
+      "European Union",
+      "United Kingdom"
+    ],
+    "measures": [
+      "Asset freezes",
+      "Oil sector sanctions",
+      "Trade restrictions",
+      "Financial sanctions"
+    ],
+    "status": "active"
+  },
+
+  "energy_market": {
+    "brent": {
+      "price_before_usd": 111.0,
+      "price_peak_usd": 118.0,
+      "percent_change_to_peak": 6.3
+    },
+
+    "wti": {
+      "price_before_usd": 98.0,
+      "price_peak_usd": 105.0,
+      "percent_change_to_peak": 7.1
+    },
+
+    "natural_gas": {
+      "impact": "Regional pipeline projects and energy infrastructure faced prolonged disruption."
+    },
+
+    "market_sentiment": "bullish"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Eastern Mediterranean"
+    ],
+
+    "affected_ports": [
+      "Latakia",
+      "Tartus"
+    ],
+
+    "shipping_delays": "Moderate disruptions",
+
+    "marine_risk_level": "medium"
+  },
+
+  "ports": {
+    "disrupted": [
+      "Latakia"
+    ],
+
+    "status": "Military activity affected commercial operations."
+  },
+
+  "commodities": {
+    "crude_oil": "Syrian oil production declined sharply.",
+    "natural_gas": "Domestic infrastructure damaged.",
+    "phosphate": "Mining exports disrupted."
+  },
+    "india_impact": {
+    "oil_imports_shift": "No major direct impact on crude imports.",
+    "fuel_inflation": "Limited indirect impact through regional oil price volatility.",
+    "trade_deficit_impact": "Minimal",
+    "government_response": "India evacuated citizens under Operation Rahat and maintained diplomatic engagement with regional stakeholders."
+  },
+
+  "global_impact": {
+    "global_inflation": "Limited",
+    "stock_markets": "Short-term volatility during major escalations",
+    "food_prices": "Regional agricultural production declined",
+    "supply_chain_disruption": "Disruption of Middle East trade corridors",
+    "shipping_impact": "Higher maritime security concerns in the Eastern Mediterranean",
+    "energy_security_impact": "Regional pipeline projects delayed and oil production significantly reduced."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "Saudi Arabia",
+      "Iraq",
+      "United Arab Emirates"
+    ],
+    "alternative_shipping_routes": [
+      "Suez Canal",
+      "Red Sea"
+    ],
+    "risk_mitigation": "Importers diversified Middle Eastern suppliers and strengthened strategic petroleum reserves."
+  },
+
+  "ai_features": {
+    "civil_war": 1,
+    "proxy_conflict": 1,
+    "terrorism": 1,
+    "foreign_intervention": 1,
+    "air_strikes": 1,
+    "drone_attack": 1,
+    "shipping_disruption": 1,
+    "sanctions": 1,
+    "oil_price_before": 111.0,
+    "oil_price_peak": 118.0,
+    "oil_price_change_percent": 6.3,
+    "risk_score": 9.1,
+    "market_volatility": 8,
+    "sentiment_score": -0.7,
+    "india_dependency": 0,
+    "supplier_risk": 8
+  },
+
+  "outcome": {
+    "current_status": "Conflict continues at lower intensity with multiple foreign military presences.",
+    "long_term_effects": [
+      "Massive humanitarian crisis and refugee migration.",
+      "Long-term destruction of energy infrastructure.",
+      "Expansion of Russian influence in the Eastern Mediterranean.",
+      "Persistent sanctions against the Syrian government.",
+      "Greater geopolitical competition among regional and global powers."
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-004-DONBAS-2014",
+    "GEO-006-IRAQ-WAR-2003"
+  ],
+
+  "references": [
+    {
+      "source": "United Nations",
+      "title": "Syrian Humanitarian Situation Reports"
+    },
+    {
+      "source": "U.S. Energy Information Administration",
+      "title": "Syria Country Analysis Brief"
+    },
+    {
+      "source": "World Bank",
+      "title": "The Toll of War: Economic and Social Consequences of the Syrian Conflict"
+    }
+  ],
+
+  "llm_summary": "The Syrian Civil War began in 2011 as anti-government protests evolved into a prolonged multi-party conflict involving the Syrian government, opposition groups, ISIS, Kurdish forces, and foreign powers including Russia, Iran, Turkey, and the United States. The war devastated Syria's economy and energy infrastructure, reduced oil production, displaced millions of people, and created one of the world's largest refugee crises. International sanctions and repeated military operations increased geopolitical tensions across the Middle East. Although the direct impact on global oil prices was moderate, the conflict significantly influenced regional security, maritime logistics in the Eastern Mediterranean, and long-term energy investment decisions.",
+
+  "embedding_text": "The Syrian Civil War started in 2011 following anti-government protests and evolved into a prolonged conflict involving multiple domestic and international actors. Russia intervened militarily in 2015 while the United States, Turkey, Iran, and various armed groups also became involved. The conflict severely damaged Syria's oil and gas infrastructure, disrupted regional trade and shipping, triggered extensive international sanctions, and caused a major humanitarian crisis. Procurement lessons include supplier diversification, geopolitical risk monitoring, strategic petroleum reserves, and contingency planning for prolonged regional instability."
+}

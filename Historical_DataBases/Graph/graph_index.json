@@ -1,0 +1,43 @@
+{
+  "graph_name": "India Energy Supply Chain Knowledge Graph",
+
+  "version": "1.0.0",
+
+  "description": "Knowledge Graph for AI-Driven Energy Supply Chain Resilience in Import-Dependent Economies.",
+
+  "node_types": [
+    "Supplier",
+    "ShippingRoute",
+    "Port",
+    "Refinery",
+    "Commodity",
+    "Incident"
+  ],
+
+  "edge_types": [
+    "SUPPLIES_VIA",
+    "SUPPLIES_TO",
+    "IMPORTS_TO",
+    "PRODUCES",
+    "AFFECTS",
+    "DEPENDS_ON"
+  ],
+
+  "nodes": {
+    "suppliers": "../Nodes/Suppliers/",
+    "shipping_routes": "../Nodes/ShippingRoutes/",
+    "ports": "../Nodes/Ports/",
+    "refineries": "../Nodes/Refineries/",
+    "commodities": "../Nodes/Commodities/",
+    "incidents": "../Nodes/Incidents/"
+  },
+
+  "edges": {
+    "supplier_to_route": "Edges/supplier_to_route.json",
+    "supplier_to_port": "Edges/supplier_to_port.json",
+    "port_to_refinery": "Edges/port_to_refinery.json",
+    "refinery_to_commodity": "Edges/refinery_to_commodity.json",
+    "commodity_dependency": "Edges/commodity_dependency.json",
+    "incident_to_entity": "Edges/incident_to_entity.json"
+  }
+}

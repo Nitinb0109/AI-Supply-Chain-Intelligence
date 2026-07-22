@@ -1,0 +1,142 @@
+{
+  "refinery_id": "REF-008",
+
+  "refinery_name": "Visakh Refinery",
+
+  "company": "Hindustan Petroleum Corporation Limited (HPCL)",
+
+  "location": "Visakhapatnam",
+
+  "state": "Andhra Pradesh",
+
+  "country": "India",
+
+  "coordinates": {
+    "latitude": 17.694,
+    "longitude": 83.293
+  },
+
+  "description": "Visakh Refinery is HPCL's flagship refinery on India's east coast. It processes imported crude oil through Visakhapatnam Port and supplies petroleum products to eastern, central and southern India. Its proximity to India's Strategic Petroleum Reserve makes it a critical asset for national energy security.",
+
+  "commissioned_year": 1957,
+
+  "refinery_type": "Integrated Coastal Refinery",
+
+  "capacity": {
+    "barrels_per_day": 300000,
+    "million_metric_tonnes_per_annum": 15.0
+  },
+
+  "connected_ports": [
+    "PORT-008"
+  ],
+
+  "connected_suppliers": [
+    "SUP-001",
+    "SUP-002",
+    "SUP-003",
+    "SUP-004",
+    "SUP-005",
+    "SUP-007"
+  ],
+
+  "connected_shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-004",
+    "ROUTE-006"
+  ],
+
+  "products": [
+    "Petrol",
+    "Diesel",
+    "Aviation Turbine Fuel",
+    "LPG",
+    "Naphtha",
+    "Bitumen",
+    "Fuel Oil",
+    "Sulphur",
+    "Petroleum Coke"
+  ],
+
+  "storage_capacity": {
+    "crude_storage": "High",
+    "product_storage": "High"
+  },
+
+  "pipeline_connections": [
+    "Visakh-Vijayawada-Secunderabad Pipeline",
+    "East Coast Product Pipeline Network",
+    "HPCL Distribution Network"
+  ],
+
+  "dependency_score": {
+    "middle_east_crude": 65,
+    "russian_crude": 25,
+    "domestic_crude": 10
+  },
+
+  "major_risks": [
+    "Cyclones",
+    "Bay of Bengal Storms",
+    "Port Disruption",
+    "Crude Supply Disruption",
+    "Oil Spill",
+    "Cyber Attack",
+    "Fire and Explosion"
+  ],
+
+  "alternative_refineries": [
+    "REF-003",
+    "REF-011",
+    "REF-007"
+  ],
+
+  "importance_to_india": {
+    "level": "Critical",
+    "reason": "Strategically located near Visakhapatnam Port and the Strategic Petroleum Reserve, supplying fuels across eastern and southern India."
+  },
+
+  "historical_incidents": [
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 8.1,
+
+  "ai_features": {
+    "coastal_refinery": 1,
+    "hpcl_refinery": 1,
+    "east_coast": 1,
+    "strategic_petroleum_reserve": 1,
+    "public_sector": 1,
+    "multi_supplier": 1,
+    "cyclone_risk": 1,
+    "geopolitical_exposure": 8
+  },
+
+  "operational_status": {
+    "current": "Operational",
+    "maintenance_schedule": null,
+    "last_updated": "2026-07-18"
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "Visakh Refinery",
+      "HPCL Visakh Refinery",
+      "HPCL Visakh",
+      "Visakhapatnam Port",
+      "Strategic Petroleum Reserve Visakhapatnam",
+      "Bay of Bengal shipping"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "Visakh Refinery is HPCL's major east coast refinery and a critical component of India's energy infrastructure. It processes imported crude arriving through Visakhapatnam Port and supports fuel supply across eastern and southern India. Its proximity to the Strategic Petroleum Reserve further enhances its role in national energy resilience. Cyclones, shipping disruptions and geopolitical conflicts affecting crude imports can significantly impact refinery operations.",
+
+  "embedding_text": "Visakh Refinery HPCL Visakhapatnam Andhra Pradesh India coastal refinery Visakhapatnam Port Strategic Petroleum Reserve crude oil petrol diesel LPG ATF Bay of Bengal Strait of Hormuz energy security supply chain resilience."
+}

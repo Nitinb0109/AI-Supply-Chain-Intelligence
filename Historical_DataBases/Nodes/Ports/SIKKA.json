@@ -1,0 +1,110 @@
+{
+  "port_id": "PORT-002",
+
+  "port_name": "Sikka Port",
+
+  "state": "Gujarat",
+
+  "country": "India",
+
+  "port_type": "Oil & Energy Port",
+
+  "description": "Sikka Port is one of India's most important energy ports, serving as the primary crude oil import terminal for the Jamnagar Refinery Complex. Located on the Gulf of Kutch, it handles large crude oil tankers and petroleum product exports, making it a key node in India's energy supply chain.",
+
+  "coordinates": {
+    "latitude": 22.430,
+    "longitude": 69.830
+  },
+
+  "operator": "Reliance Industries Limited",
+
+  "major_imports": [
+    "Crude Oil",
+    "LPG",
+    "Petrochemical Feedstock"
+  ],
+
+  "major_exports": [
+    "Petrol",
+    "Diesel",
+    "Aviation Turbine Fuel",
+    "Petroleum Products",
+    "Petrochemicals"
+  ],
+
+  "connected_shipping_routes": [
+    "Arabian Sea",
+    "Strait of Hormuz",
+    "Bab el-Mandeb Strait",
+    "Suez Canal",
+    "Cape of Good Hope"
+  ],
+
+  "connected_suppliers": [
+    "Saudi Arabia",
+    "Iraq",
+    "Russia",
+    "United Arab Emirates",
+    "Kuwait",
+    "United States"
+  ],
+
+  "connected_refineries": [
+    "Jamnagar Refinery"
+  ],
+
+  "annual_capacity": {
+    "cargo": "150+ Million Tonnes",
+    "oil_handling": "Very High"
+  },
+
+  "storage_facilities": [
+    "Crude Oil Storage Tanks",
+    "Petroleum Product Tanks",
+    "Marine Oil Terminal",
+    "Pipeline Network"
+  ],
+
+  "major_risks": [
+    "Strait of Hormuz Disruption",
+    "Cyclones",
+    "Marine Oil Spill",
+    "Port Congestion",
+    "Cyber Attacks",
+    "Shipping Delays"
+  ],
+
+  "alternative_ports": [
+    "Mundra",
+    "Kandla",
+    "Mumbai"
+  ],
+
+  "importance_to_india": {
+    "level": "Critical",
+    "reason": "Primary import terminal for the Jamnagar Refinery, supporting a significant share of India's crude oil processing and petroleum product exports."
+  },
+
+  "historical_incidents": [
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 8.1,
+
+  "ai_features": {
+    "energy_import_hub": 1,
+    "crude_import": 1,
+    "petroleum_export": 1,
+    "deep_water_port": 1,
+    "private_port": 1,
+    "western_india": 1,
+    "geopolitical_exposure": 8
+  },
+
+  "llm_summary": "Sikka Port is a strategic energy gateway for India and the primary crude oil import terminal for the Jamnagar Refinery. Its dependence on the Arabian Sea and the Strait of Hormuz makes it highly sensitive to geopolitical disruptions, requiring continuous monitoring and contingency planning.",
+
+  "embedding_text": "Sikka Port Gujarat India Jamnagar Refinery crude oil import terminal Arabian Sea Strait of Hormuz Reliance petroleum exports energy security supply chain resilience."
+}

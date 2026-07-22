@@ -1,0 +1,113 @@
+{
+  "port_id": "PORT-004",
+
+  "port_name": "Mumbai Port",
+
+  "state": "Maharashtra",
+
+  "country": "India",
+
+  "port_type": "Major Sea Port",
+
+  "description": "Mumbai Port is one of India's oldest major ports and a strategic gateway for crude oil, petroleum products, chemicals, and general cargo. Located on the west coast along the Arabian Sea, it supports several refineries and plays a significant role in India's energy supply chain.",
+
+  "coordinates": {
+    "latitude": 18.949,
+    "longitude": 72.840
+  },
+
+  "operator": "Mumbai Port Authority",
+
+  "major_imports": [
+    "Crude Oil",
+    "LPG",
+    "Chemicals",
+    "Fertilizers",
+    "Liquid Bulk Cargo"
+  ],
+
+  "major_exports": [
+    "Petroleum Products",
+    "Chemicals",
+    "Engineering Goods",
+    "General Cargo"
+  ],
+
+  "connected_shipping_routes": [
+    "Arabian Sea",
+    "Strait of Hormuz",
+    "Bab el-Mandeb Strait",
+    "Suez Canal",
+    "Cape of Good Hope"
+  ],
+
+  "connected_suppliers": [
+    "Saudi Arabia",
+    "Iraq",
+    "Russia",
+    "United Arab Emirates",
+    "Kuwait",
+    "Qatar",
+    "United States"
+  ],
+
+  "connected_refineries": [
+    "Mumbai Refinery",
+    "BPCL Mumbai Refinery"
+  ],
+
+  "annual_capacity": {
+    "cargo": "65+ Million Tonnes",
+    "oil_handling": "High"
+  },
+
+  "storage_facilities": [
+    "Crude Oil Storage Tanks",
+    "Petroleum Product Storage",
+    "Liquid Bulk Terminals",
+    "Pipeline Network"
+  ],
+
+  "major_risks": [
+    "Cyclones",
+    "Port Congestion",
+    "Oil Spill",
+    "Cyber Attacks",
+    "Marine Accidents",
+    "Heavy Rainfall"
+  ],
+
+  "alternative_ports": [
+    "Mundra",
+    "Sikka",
+    "JNPA",
+    "Kochi"
+  ],
+
+  "importance_to_india": {
+    "level": "Very High",
+    "reason": "A major west coast energy port supporting refineries, petroleum imports, and domestic fuel distribution."
+  },
+
+  "historical_incidents": [
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020"
+  ],
+
+  "risk_score": 7.2,
+
+  "ai_features": {
+    "energy_import_hub": 1,
+    "crude_import": 1,
+    "petroleum_distribution": 1,
+    "west_coast_port": 1,
+    "major_port": 1,
+    "urban_port": 1,
+    "geopolitical_exposure": 7
+  },
+
+  "llm_summary": "Mumbai Port is one of India's key maritime gateways for crude oil and petroleum products. Its strategic location on the Arabian Sea makes it an important node in India's energy supply chain. Disruptions in Middle Eastern shipping routes or congestion at the port can affect refinery operations and fuel distribution across western India.",
+
+  "embedding_text": "Mumbai Port Maharashtra India crude oil petroleum imports Arabian Sea Mumbai Refinery BPCL west coast energy logistics Strait of Hormuz Suez Canal supply chain resilience."
+}

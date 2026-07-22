@@ -1,0 +1,100 @@
+{
+  "route_id": "ROUTE-003",
+
+  "route_name": "Suez Canal",
+
+  "route_type": "Artificial Maritime Canal",
+
+  "region": "Egypt",
+
+  "description": "The Suez Canal is a strategic artificial waterway connecting the Mediterranean Sea with the Red Sea. It provides the shortest maritime route between Europe and Asia, making it essential for global trade and energy transportation. For India, it enables faster imports of crude oil, LNG, petroleum products, and other cargo from Europe, the Mediterranean, and the Atlantic region.",
+
+  "connected_countries": [
+    "Egypt"
+  ],
+
+  "connected_waterways": [
+    "Mediterranean Sea",
+    "Red Sea",
+    "Bab el-Mandeb Strait"
+  ],
+
+  "connected_ports": [
+    "Port Said",
+    "Suez Port"
+  ],
+
+  "connected_suppliers": [
+    "United States",
+    "Russia",
+    "Saudi Arabia",
+    "Iraq",
+    "United Arab Emirates",
+    "Kuwait",
+    "Qatar"
+  ],
+
+  "destination_ports_india": [
+    "Mundra",
+    "Mumbai",
+    "Sikka",
+    "Paradip",
+    "Kochi",
+    "Chennai"
+  ],
+
+  "major_commodities": [
+    "Crude Oil",
+    "LNG",
+    "Petroleum Products",
+    "Container Cargo",
+    "Chemicals"
+  ],
+
+  "importance_to_india": {
+    "level": "Very High",
+    "reason": "The canal significantly reduces travel time and transportation costs for shipments between Europe, North America, and India."
+  },
+
+  "alternative_routes": [
+    "Cape of Good Hope"
+  ],
+
+  "major_risks": [
+    "Canal Blockage",
+    "Grounded Vessels",
+    "Regional Conflict",
+    "Terrorist Threats",
+    "Shipping Congestion",
+    "Political Instability"
+  ],
+
+  "historical_incidents": [
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023"
+  ],
+
+  "impact_on_india": {
+    "oil_supply": "High",
+    "lng_supply": "Medium",
+    "shipping_cost": "Very High",
+    "procurement_risk": "High",
+    "delivery_time": "Very High"
+  },
+
+  "risk_score": 8.8,
+
+  "ai_features": {
+    "artificial_waterway": 1,
+    "global_trade_route": 1,
+    "oil_route": 1,
+    "lng_route": 1,
+    "india_dependency": 1,
+    "alternative_available": 1,
+    "geopolitical_risk": 8
+  },
+
+  "llm_summary": "The Suez Canal is one of the world's most important maritime trade routes. Any blockage, conflict, or disruption forces ships to sail around the Cape of Good Hope, increasing voyage time by approximately 10–15 days, raising freight and insurance costs, and delaying energy supplies to India.",
+
+  "embedding_text": "Suez Canal Egypt Mediterranean Red Sea India shipping route crude oil LNG global trade Ever Given Red Sea crisis Cape of Good Hope maritime chokepoint energy security procurement."
+}

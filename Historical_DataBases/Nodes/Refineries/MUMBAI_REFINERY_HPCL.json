@@ -1,0 +1,141 @@
+{
+  "refinery_id": "REF-005",
+
+  "refinery_name": "HPCL Mumbai Refinery",
+
+  "company": "Hindustan Petroleum Corporation Limited (HPCL)",
+
+  "location": "Mumbai",
+
+  "state": "Maharashtra",
+
+  "country": "India",
+
+  "coordinates": {
+    "latitude": 19.042,
+    "longitude": 72.890
+  },
+
+  "description": "HPCL Mumbai Refinery is one of India's oldest public-sector refineries and a major supplier of transportation fuels to western and central India. Located near Mumbai Port, it processes imported crude oil and produces a wide range of petroleum products.",
+
+  "commissioned_year": 1954,
+
+  "refinery_type": "Coastal Public Sector Refinery",
+
+  "capacity": {
+    "barrels_per_day": 190000,
+    "million_metric_tonnes_per_annum": 9.5
+  },
+
+  "connected_ports": [
+    "PORT-004"
+  ],
+
+  "connected_suppliers": [
+    "SUP-001",
+    "SUP-002",
+    "SUP-003",
+    "SUP-004",
+    "SUP-005",
+    "SUP-007"
+  ],
+
+  "connected_shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "products": [
+    "Petrol",
+    "Diesel",
+    "Aviation Turbine Fuel",
+    "LPG",
+    "Naphtha",
+    "Bitumen",
+    "Fuel Oil",
+    "Sulphur"
+  ],
+
+  "storage_capacity": {
+    "crude_storage": "Medium",
+    "product_storage": "High"
+  },
+
+  "pipeline_connections": [
+    "Mumbai Product Pipeline Network",
+    "Western India Fuel Distribution Network",
+    "Mumbai Aviation Fuel Pipeline"
+  ],
+
+  "dependency_score": {
+    "middle_east_crude": 72,
+    "russian_crude": 18,
+    "domestic_crude": 10
+  },
+
+  "major_risks": [
+    "Strait of Hormuz Disruption",
+    "Red Sea Crisis",
+    "Port Congestion",
+    "Marine Oil Spill",
+    "Cyber Attack",
+    "Fire and Explosion",
+    "Monsoon Flooding"
+  ],
+
+  "alternative_refineries": [
+    "REF-006",
+    "REF-001",
+    "REF-002"
+  ],
+
+  "importance_to_india": {
+    "level": "Very High",
+    "reason": "A key refinery supplying petroleum products to the Mumbai Metropolitan Region and western India."
+  },
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 7.8,
+
+  "ai_features": {
+    "coastal_refinery": 1,
+    "hpcl_refinery": 1,
+    "western_india": 1,
+    "public_sector": 1,
+    "aviation_fuel_supplier": 1,
+    "metro_supply": 1,
+    "geopolitical_exposure": 8
+  },
+
+  "operational_status": {
+    "current": "Operational",
+    "maintenance_schedule": null,
+    "last_updated": "2026-07-18"
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "HPCL Mumbai Refinery",
+      "Mumbai Refinery HPCL",
+      "Hindustan Petroleum Mumbai",
+      "Mumbai Port crude imports",
+      "HPCL refinery shutdown"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "HPCL Mumbai Refinery is a major public-sector refinery serving western India. It relies on imported crude oil received through Mumbai Port and maritime trade routes connecting the Middle East. Its proximity to India's largest commercial city makes it a strategically important refinery for transportation fuels and aviation fuel.",
+
+  "embedding_text": "HPCL Mumbai Refinery Maharashtra India Mumbai Port public sector refinery crude oil petrol diesel aviation turbine fuel LPG western India Strait of Hormuz Red Sea energy security supply chain resilience."
+}

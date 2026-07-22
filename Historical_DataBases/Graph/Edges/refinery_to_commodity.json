@@ -1,0 +1,158 @@
+[
+  {
+    "edge_id": "EDGE-RC-001",
+    "source": "REF-001",
+    "target": "COM-006",
+    "relationship": "PRODUCES",
+    "production_type": "Primary",
+    "production_priority": "High",
+    "annual_capacity_percent": 8,
+    "criticality": "Critical",
+    "description": "Jamnagar Refinery produces LPG."
+  },
+  {
+    "edge_id": "EDGE-RC-002",
+    "source": "REF-001",
+    "target": "COM-007",
+    "relationship": "PRODUCES",
+    "production_type": "Primary",
+    "production_priority": "Critical",
+    "annual_capacity_percent": 18,
+    "criticality": "Critical",
+    "description": "Jamnagar Refinery produces Petrol."
+  },
+  {
+    "edge_id": "EDGE-RC-003",
+    "source": "REF-001",
+    "target": "COM-008",
+    "relationship": "PRODUCES",
+    "production_type": "Primary",
+    "production_priority": "Critical",
+    "annual_capacity_percent": 34,
+    "criticality": "Critical",
+    "description": "Jamnagar Refinery produces Diesel."
+  },
+  {
+    "edge_id": "EDGE-RC-004",
+    "source": "REF-001",
+    "target": "COM-009",
+    "relationship": "PRODUCES",
+    "production_type": "Primary",
+    "production_priority": "High",
+    "annual_capacity_percent": 12,
+    "criticality": "High",
+    "description": "Jamnagar Refinery produces Aviation Turbine Fuel."
+  },
+  {
+    "edge_id": "EDGE-RC-005",
+    "source": "REF-001",
+    "target": "COM-010",
+    "relationship": "PRODUCES",
+    "production_type": "Secondary",
+    "production_priority": "Medium",
+    "annual_capacity_percent": 9,
+    "criticality": "Medium",
+    "description": "Jamnagar Refinery produces Naphtha."
+  },
+
+  {
+    "edge_id": "EDGE-RC-006",
+    "source": "REF-002",
+    "target": "COM-007",
+    "relationship": "PRODUCES",
+    "production_type": "Primary",
+    "production_priority": "Critical",
+    "annual_capacity_percent": 17,
+    "criticality": "Critical",
+    "description": "Vadinar Refinery produces Petrol."
+  },
+  {
+    "edge_id": "EDGE-RC-007",
+    "source": "REF-002",
+    "target": "COM-008",
+    "relationship": "PRODUCES",
+    "production_type": "Primary",
+    "production_priority": "Critical",
+    "annual_capacity_percent": 36,
+    "criticality": "Critical",
+    "description": "Vadinar Refinery produces Diesel."
+  },
+  {
+    "edge_id": "EDGE-RC-008",
+    "source": "REF-002",
+    "target": "COM-009",
+    "relationship": "PRODUCES",
+    "production_type": "Primary",
+    "production_priority": "High",
+    "annual_capacity_percent": 10,
+    "criticality": "High",
+    "description": "Vadinar Refinery produces Aviation Turbine Fuel."
+  },
+  {
+    "edge_id": "EDGE-RC-009",
+    "source": "REF-002",
+    "target": "COM-010",
+    "relationship": "PRODUCES",
+    "production_type": "Secondary",
+    "production_priority": "Medium",
+    "annual_capacity_percent": 8,
+    "criticality": "Medium",
+    "description": "Vadinar Refinery produces Naphtha."
+  },
+
+  {
+    "edge_id": "EDGE-RC-010",
+    "source": "REF-003",
+    "target": "COM-006",
+    "relationship": "PRODUCES",
+    "production_type": "Primary",
+    "production_priority": "Medium",
+    "annual_capacity_percent": 6,
+    "criticality": "Medium",
+    "description": "Paradip Refinery produces LPG."
+  },
+  {
+    "edge_id": "EDGE-RC-011",
+    "source": "REF-003",
+    "target": "COM-007",
+    "relationship": "PRODUCES",
+    "production_type": "Primary",
+    "production_priority": "Critical",
+    "annual_capacity_percent": 16,
+    "criticality": "Critical",
+    "description": "Paradip Refinery produces Petrol."
+  },
+  {
+    "edge_id": "EDGE-RC-012",
+    "source": "REF-003",
+    "target": "COM-008",
+    "relationship": "PRODUCES",
+    "production_type": "Primary",
+    "production_priority": "Critical",
+    "annual_capacity_percent": 38,
+    "criticality": "Critical",
+    "description": "Paradip Refinery produces Diesel."
+  },
+  {
+    "edge_id": "EDGE-RC-013",
+    "source": "REF-003",
+    "target": "COM-009",
+    "relationship": "PRODUCES",
+    "production_type": "Primary",
+    "production_priority": "High",
+    "annual_capacity_percent": 11,
+    "criticality": "High",
+    "description": "Paradip Refinery produces Aviation Turbine Fuel."
+  },
+  {
+    "edge_id": "EDGE-RC-014",
+    "source": "REF-003",
+    "target": "COM-010",
+    "relationship": "PRODUCES",
+    "production_type": "Secondary",
+    "production_priority": "Medium",
+    "annual_capacity_percent": 8,
+    "criticality": "Medium",
+    "description": "Paradip Refinery produces Naphtha."
+  }
+]

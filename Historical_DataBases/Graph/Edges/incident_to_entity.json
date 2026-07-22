@@ -1,0 +1,145 @@
+[
+  {
+    "edge_id": "EDGE-IE-001",
+    "incident_id": "GEO-001",
+    "entity_id": "ROUTE-001",
+    "entity_type": "ShippingRoute",
+    "relationship": "DISRUPTS",
+    "impact_level": "Critical",
+    "confidence": 0.99,
+    "impact_type": "Shipping",
+    "description": "Closure of the Strait of Hormuz disrupts tanker traffic."
+  },
+
+  {
+    "edge_id": "EDGE-IE-002",
+    "incident_id": "GEO-001",
+    "entity_id": "SUP-001",
+    "entity_type": "Supplier",
+    "relationship": "AFFECTS",
+    "impact_level": "Critical",
+    "confidence": 0.98,
+    "impact_type": "Exports",
+    "description": "Saudi Arabian crude exports are affected."
+  },
+
+  {
+    "edge_id": "EDGE-IE-003",
+    "incident_id": "GEO-001",
+    "entity_id": "SUP-002",
+    "entity_type": "Supplier",
+    "relationship": "AFFECTS",
+    "impact_level": "Critical",
+    "confidence": 0.98,
+    "impact_type": "Exports",
+    "description": "Iraqi crude exports are affected."
+  },
+
+  {
+    "edge_id": "EDGE-IE-004",
+    "incident_id": "GEO-001",
+    "entity_id": "SUP-004",
+    "entity_type": "Supplier",
+    "relationship": "AFFECTS",
+    "impact_level": "Critical",
+    "confidence": 0.97,
+    "impact_type": "Exports",
+    "description": "UAE exports are disrupted."
+  },
+
+  {
+    "edge_id": "EDGE-IE-005",
+    "incident_id": "GEO-001",
+    "entity_id": "SUP-006",
+    "entity_type": "Supplier",
+    "relationship": "AFFECTS",
+    "impact_level": "Critical",
+    "confidence": 0.99,
+    "impact_type": "LNG Supply",
+    "description": "Qatar LNG exports are affected."
+  },
+
+  {
+    "edge_id": "EDGE-IE-006",
+    "incident_id": "GEO-002",
+    "entity_id": "SUP-003",
+    "entity_type": "Supplier",
+    "relationship": "SANCTIONS",
+    "impact_level": "High",
+    "confidence": 0.97,
+    "impact_type": "Trade",
+    "description": "Russia faces sanctions affecting crude exports."
+  },
+
+  {
+    "edge_id": "EDGE-IE-007",
+    "incident_id": "GEO-002",
+    "entity_id": "COM-004",
+    "entity_type": "Commodity",
+    "relationship": "AFFECTS",
+    "impact_level": "High",
+    "confidence": 0.96,
+    "impact_type": "Supply",
+    "description": "Russian Urals crude availability is reduced."
+  },
+
+  {
+    "edge_id": "EDGE-IE-008",
+    "incident_id": "GEO-003",
+    "entity_id": "ROUTE-002",
+    "entity_type": "ShippingRoute",
+    "relationship": "DISRUPTS",
+    "impact_level": "High",
+    "confidence": 0.95,
+    "impact_type": "Shipping",
+    "description": "Red Sea attacks disrupt shipping through Bab el-Mandeb."
+  },
+
+  {
+    "edge_id": "EDGE-IE-009",
+    "incident_id": "GEO-003",
+    "entity_id": "ROUTE-003",
+    "entity_type": "ShippingRoute",
+    "relationship": "CAUSES_DELAY",
+    "impact_level": "High",
+    "confidence": 0.94,
+    "impact_type": "Transit",
+    "description": "Traffic through the Suez Canal is delayed."
+  },
+
+  {
+    "edge_id": "EDGE-IE-010",
+    "incident_id": "GEO-004",
+    "entity_id": "PORT-003",
+    "entity_type": "Port",
+    "relationship": "DISRUPTS",
+    "impact_level": "Medium",
+    "confidence": 0.93,
+    "impact_type": "Port Operations",
+    "description": "Cyclone temporarily affects Paradip Port operations."
+  },
+
+  {
+    "edge_id": "EDGE-IE-011",
+    "incident_id": "GEO-004",
+    "entity_id": "REF-003",
+    "entity_type": "Refinery",
+    "relationship": "AFFECTS",
+    "impact_level": "Medium",
+    "confidence": 0.91,
+    "impact_type": "Production",
+    "description": "Paradip Refinery throughput is reduced due to the cyclone."
+  },
+
+  {
+    "edge_id": "EDGE-IE-012",
+    "incident_id": "GEO-005",
+    "entity_id": "COM-005",
+    "entity_type": "Commodity",
+    "relationship": "INCREASES_DEMAND",
+    "impact_level": "Medium",
+    "confidence": 0.89,
+    "impact_type": "Market",
+    "description": "Global demand for LNG increases during the energy crisis."
+  }
+]

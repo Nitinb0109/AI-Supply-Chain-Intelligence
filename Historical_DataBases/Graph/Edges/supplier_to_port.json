@@ -1,0 +1,112 @@
+[
+  {
+    "edge_id": "EDGE-SP-001",
+    "source": "SUP-001",
+    "target": "PORT-001",
+    "relationship": "SUPPLIES_TO",
+    "commodity_ids": ["COM-001", "COM-006"],
+    "transport_mode": "Marine",
+    "priority": "Critical",
+    "risk_weight": 10,
+    "description": "Saudi Arabia supplies crude oil and LPG to Mundra Port."
+  },
+  {
+    "edge_id": "EDGE-SP-002",
+    "source": "SUP-001",
+    "target": "PORT-002",
+    "relationship": "SUPPLIES_TO",
+    "commodity_ids": ["COM-001"],
+    "transport_mode": "Marine",
+    "priority": "Critical",
+    "risk_weight": 9,
+    "description": "Saudi Arabia supplies crude oil to Sikka Port."
+  },
+  {
+    "edge_id": "EDGE-SP-003",
+    "source": "SUP-002",
+    "target": "PORT-003",
+    "relationship": "SUPPLIES_TO",
+    "commodity_ids": ["COM-001"],
+    "transport_mode": "Marine",
+    "priority": "High",
+    "risk_weight": 8,
+    "description": "Iraq exports crude oil to Paradip Port."
+  },
+  {
+    "edge_id": "EDGE-SP-004",
+    "source": "SUP-003",
+    "target": "PORT-001",
+    "relationship": "SUPPLIES_TO",
+    "commodity_ids": ["COM-004"],
+    "transport_mode": "Marine",
+    "priority": "Critical",
+    "risk_weight": 9,
+    "description": "Russia exports Urals crude to Mundra Port."
+  },
+  {
+    "edge_id": "EDGE-SP-005",
+    "source": "SUP-003",
+    "target": "PORT-004",
+    "relationship": "SUPPLIES_TO",
+    "commodity_ids": ["COM-004"],
+    "transport_mode": "Marine",
+    "priority": "High",
+    "risk_weight": 8,
+    "description": "Russia exports Urals crude to Mumbai Port."
+  },
+  {
+    "edge_id": "EDGE-SP-006",
+    "source": "SUP-004",
+    "target": "PORT-002",
+    "relationship": "SUPPLIES_TO",
+    "commodity_ids": ["COM-001", "COM-006"],
+    "transport_mode": "Marine",
+    "priority": "Critical",
+    "risk_weight": 9,
+    "description": "UAE supplies crude oil and LPG to Sikka Port."
+  },
+  {
+    "edge_id": "EDGE-SP-007",
+    "source": "SUP-005",
+    "target": "PORT-005",
+    "relationship": "SUPPLIES_TO",
+    "commodity_ids": ["COM-001", "COM-006"],
+    "transport_mode": "Marine",
+    "priority": "High",
+    "risk_weight": 8,
+    "description": "Kuwait supplies crude oil and LPG to Kochi Port."
+  },
+  {
+    "edge_id": "EDGE-SP-008",
+    "source": "SUP-006",
+    "target": "PORT-005",
+    "relationship": "SUPPLIES_TO",
+    "commodity_ids": ["COM-005"],
+    "transport_mode": "LNG Carrier",
+    "priority": "Critical",
+    "risk_weight": 9,
+    "description": "Qatar exports LNG to Kochi LNG facilities."
+  },
+  {
+    "edge_id": "EDGE-SP-009",
+    "source": "SUP-007",
+    "target": "PORT-001",
+    "relationship": "SUPPLIES_TO",
+    "commodity_ids": ["COM-003", "COM-005"],
+    "transport_mode": "Marine",
+    "priority": "Medium",
+    "risk_weight": 6,
+    "description": "The United States exports WTI crude and LNG to Mundra Port."
+  },
+  {
+    "edge_id": "EDGE-SP-010",
+    "source": "SUP-008",
+    "target": "PORT-006",
+    "relationship": "SUPPLIES_TO",
+    "commodity_ids": ["COM-001"],
+    "transport_mode": "Coastal Shipping",
+    "priority": "Low",
+    "risk_weight": 2,
+    "description": "Domestic offshore crude is transported to Mangalore Port."
+  }
+]

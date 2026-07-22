@@ -1,0 +1,142 @@
+{
+  "refinery_id": "REF-006",
+
+  "refinery_name": "BPCL Mumbai Refinery",
+
+  "company": "Bharat Petroleum Corporation Limited (BPCL)",
+
+  "location": "Mahul, Mumbai",
+
+  "state": "Maharashtra",
+
+  "country": "India",
+
+  "coordinates": {
+    "latitude": 19.042,
+    "longitude": 72.915
+  },
+
+  "description": "BPCL Mumbai Refinery is one of India's oldest and most important public-sector refineries. Located at Mahul in Mumbai, it processes imported crude oil and supplies petroleum products to Maharashtra and western India through an extensive pipeline and distribution network.",
+
+  "commissioned_year": 1955,
+
+  "refinery_type": "Coastal Public Sector Refinery",
+
+  "capacity": {
+    "barrels_per_day": 240000,
+    "million_metric_tonnes_per_annum": 12.0
+  },
+
+  "connected_ports": [
+    "PORT-004"
+  ],
+
+  "connected_suppliers": [
+    "SUP-001",
+    "SUP-002",
+    "SUP-003",
+    "SUP-004",
+    "SUP-005",
+    "SUP-007"
+  ],
+
+  "connected_shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "products": [
+    "Petrol",
+    "Diesel",
+    "Aviation Turbine Fuel",
+    "LPG",
+    "Naphtha",
+    "Bitumen",
+    "Fuel Oil",
+    "Sulphur"
+  ],
+
+  "storage_capacity": {
+    "crude_storage": "High",
+    "product_storage": "High"
+  },
+
+  "pipeline_connections": [
+    "Mumbai Product Pipeline Network",
+    "Western India Distribution Network",
+    "Mumbai Aviation Fuel Pipeline"
+  ],
+
+  "dependency_score": {
+    "middle_east_crude": 74,
+    "russian_crude": 16,
+    "domestic_crude": 10
+  },
+
+  "major_risks": [
+    "Strait of Hormuz Disruption",
+    "Red Sea Crisis",
+    "Port Congestion",
+    "Marine Oil Spill",
+    "Cyber Attack",
+    "Fire and Explosion",
+    "Monsoon Flooding"
+  ],
+
+  "alternative_refineries": [
+    "REF-005",
+    "REF-001",
+    "REF-002"
+  ],
+
+  "importance_to_india": {
+    "level": "Very High",
+    "reason": "Strategic refinery supplying fuels to Mumbai Metropolitan Region, western India, airports, industries and defense establishments."
+  },
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 7.9,
+
+  "ai_features": {
+    "coastal_refinery": 1,
+    "bpcl_refinery": 1,
+    "public_sector": 1,
+    "western_india": 1,
+    "metro_supply": 1,
+    "aviation_fuel_supplier": 1,
+    "geopolitical_exposure": 8
+  },
+
+  "operational_status": {
+    "current": "Operational",
+    "maintenance_schedule": null,
+    "last_updated": "2026-07-18"
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "BPCL Mumbai Refinery",
+      "Bharat Petroleum Mumbai",
+      "Mahul Refinery",
+      "Mumbai refinery shutdown",
+      "Mumbai Port crude imports",
+      "BPCL refinery maintenance"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "BPCL Mumbai Refinery is a strategically important public-sector refinery located at Mahul, Mumbai. It processes imported crude oil received through Mumbai Port and supplies petrol, diesel, aviation fuel, LPG and other petroleum products across western India. Due to its dependence on Middle Eastern crude and major maritime routes, geopolitical disruptions or port congestion can significantly affect refinery operations.",
+
+  "embedding_text": "BPCL Mumbai Refinery Mahul Maharashtra India public sector refinery Mumbai Port crude oil petrol diesel aviation turbine fuel LPG western India Strait of Hormuz Red Sea energy security supply chain resilience."
+}

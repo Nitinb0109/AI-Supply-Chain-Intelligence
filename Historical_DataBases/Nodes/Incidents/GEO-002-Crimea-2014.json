@@ -1,0 +1,232 @@
+{
+  "incident_id": "GEO-002-CRIMEA-2014",
+  "incident_name": "Crimea Annexation",
+  "category": "territorial_conflict",
+  "subcategory": "annexation",
+  "description": "Russia annexed Crimea from Ukraine in March 2014 following political unrest in Ukraine and a disputed referendum. The event triggered Western sanctions against Russia and significantly increased geopolitical tensions in Eastern Europe, affecting energy security and long-term global supply chains.",
+  "status": "resolved_but_ongoing_geopolitical_impact",
+  "severity": 8,
+
+  "countries": [
+    "Russia",
+    "Ukraine"
+  ],
+
+  "primary_region": "Crimea, Eastern Europe",
+
+  "start_date": "2014-02-20",
+  "end_date": "2014-03-18",
+
+  "timeline": [
+    {
+      "date": "2014-02-20",
+      "event": "Russian military presence increases across Crimea",
+      "category": "military_buildup"
+    },
+    {
+      "date": "2014-02-27",
+      "event": "Armed personnel seize Crimean parliament and strategic infrastructure",
+      "category": "military"
+    },
+    {
+      "date": "2014-03-06",
+      "event": "Crimean parliament votes to join Russia",
+      "category": "political"
+    },
+    {
+      "date": "2014-03-16",
+      "event": "Crimea referendum held",
+      "category": "referendum"
+    },
+    {
+      "date": "2014-03-18",
+      "event": "Russia formally annexes Crimea",
+      "category": "annexation"
+    },
+    {
+      "date": "2014-03-20",
+      "event": "United States and European Union impose first sanctions",
+      "category": "sanctions"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "troop_buildup": true,
+    "border_tension": true,
+    "annexation_attempt": true,
+    "proxy_conflict": false,
+    "territorial_dispute": true,
+    "nuclear_rhetoric": false
+  },
+
+  "military_signals": {
+    "active_combat": false,
+    "special_forces_deployment": true,
+    "missile_attacks": false,
+    "drone_attacks": false,
+    "naval_activity": true,
+    "cyber_attacks": true
+  },
+
+  "diplomatic_signals": {
+    "un_security_council_action": true,
+    "sanctions_imposed": true,
+    "peace_talks": false,
+    "international_condemnation": true,
+    "recognition_dispute": true
+  },
+
+  "economic_signals": {
+    "sanctions_severity": "moderate",
+    "asset_freezes": true,
+    "travel_bans": true,
+    "trade_restrictions": "limited",
+    "currency_impact": "Russian ruble weakened temporarily"
+  },
+
+  "sanctions": {
+    "imposing_bodies": [
+      "United States",
+      "European Union",
+      "Canada",
+      "Australia"
+    ],
+    "measures": [
+      "Asset freezes",
+      "Travel bans",
+      "Restrictions on Russian banks",
+      "Restrictions on Crimea investments",
+      "Technology export controls"
+    ],
+    "status": "active"
+  },
+
+  "energy_market": {
+    "brent": {
+      "price_before_usd": 108.0,
+      "price_peak_usd": 115.0,
+      "percent_change_to_peak": 6.5
+    },
+
+    "wti": {
+      "price_before_usd": 101.0,
+      "price_peak_usd": 107.0,
+      "percent_change_to_peak": 5.9
+    },
+
+    "natural_gas": {
+      "impact": "European concerns over Russian gas supply increased."
+    },
+
+    "market_sentiment": "moderately_bullish"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Black Sea Shipping Routes"
+    ],
+
+    "affected_ports": [
+      "Sevastopol",
+      "Kerch"
+    ],
+
+    "shipping_delays": "Minor disruptions",
+
+    "marine_risk_level": "medium"
+  },
+
+  "ports": {
+    "disrupted": [
+      "Sevastopol"
+    ],
+
+    "status": "Russian control established"
+  },
+
+  "commodities": {
+    "crude_oil": "Moderate concern over exports",
+    "natural_gas": "Transit security concerns",
+    "grain": "Limited disruption"
+  },
+    "india_impact": {
+    "oil_imports_shift": "Minimal direct impact in 2014; dependency on Russian crude increased gradually in later years.",
+    "fuel_inflation": "Limited",
+    "trade_deficit_impact": "Negligible",
+    "government_response": "Maintained strategic diplomatic neutrality while strengthening ties with both Russia and Western nations."
+  },
+
+  "global_impact": {
+    "global_inflation": "Limited",
+    "stock_markets": "Short-term volatility",
+    "food_prices": "Minimal impact",
+    "supply_chain_disruption": "Low",
+    "shipping_impact": "Localized disruption in the Black Sea",
+    "energy_security_impact": "European countries accelerated plans to diversify natural gas imports."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "Norway",
+      "Qatar",
+      "United States"
+    ],
+    "alternative_shipping_routes": [
+      "Baltic Sea",
+      "Mediterranean LNG"
+    ],
+    "risk_mitigation": "Supplier diversification and increased LNG investments."
+  },
+
+  "ai_features": {
+    "war": 0,
+    "annexation": 1,
+    "troop_buildup": 1,
+    "cyber_attack": 1,
+    "shipping_disruption": 1,
+    "sanctions": 1,
+    "oil_price_before": 108.0,
+    "oil_price_peak": 115.0,
+    "oil_price_change_percent": 6.5,
+    "risk_score": 8.3,
+    "market_volatility": 6,
+    "sentiment_score": -0.4,
+    "india_dependency": 0,
+    "supplier_risk": 7
+  },
+
+  "outcome": {
+    "current_status": "Crimea remains under Russian control and is internationally disputed.",
+    "long_term_effects": [
+      "Beginning of long-term Western sanctions on Russia",
+      "Rise in NATO military presence in Eastern Europe",
+      "Increased European focus on energy diversification",
+      "Foundation for the larger Russia-Ukraine conflict in 2022"
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-003-RUS-GEO-2008",
+    "GEO-010-DONBAS-2014"
+  ],
+
+  "references": [
+    {
+      "source": "EIA",
+      "title": "Russia and Ukraine energy analysis"
+    },
+    {
+      "source": "European Council",
+      "title": "EU sanctions against Russia"
+    },
+    {
+      "source": "Council on Foreign Relations",
+      "title": "The Ukrainian Crisis"
+    }
+  ],
+
+  "llm_summary": "Russia annexed Crimea in March 2014 following political instability in Ukraine and a disputed referendum. The annexation prompted coordinated sanctions from the United States, European Union, and allied countries, marking the beginning of a prolonged period of geopolitical confrontation with Russia. Although immediate disruptions to global energy markets were modest, European nations became increasingly concerned about dependence on Russian natural gas and began investing in supply diversification. The Black Sea became strategically more important, while sanctions and diplomatic tensions continued to shape international relations. The annexation is widely regarded as the precursor to the full-scale Russia-Ukraine war that began in 2022.",
+
+  "embedding_text": "Crimea was annexed by Russia in March 2014 after Russian forces secured strategic locations and a disputed referendum was held. Western nations imposed sanctions including asset freezes, travel bans, and investment restrictions. Brent crude prices rose modestly due to geopolitical uncertainty, while Europe accelerated efforts to diversify natural gas imports. Shipping disruptions were limited to the Black Sea region. India maintained a balanced diplomatic position. The event established a long-term sanctions regime against Russia and significantly increased geopolitical risk in Eastern Europe, ultimately laying the groundwork for the broader Russia-Ukraine conflict that escalated in 2022."
+}

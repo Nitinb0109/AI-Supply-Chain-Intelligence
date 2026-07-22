@@ -1,0 +1,100 @@
+[
+  {
+    "edge_id": "EDGE-SR-001",
+    "source": "SUP-001",
+    "target": "ROUTE-001",
+    "relationship": "SUPPLIES_VIA",
+    "commodity": ["COM-001", "COM-006", "COM-005"],
+    "priority": "Critical",
+    "risk_weight": 10,
+    "description": "Saudi Arabia exports crude oil, LPG and LNG through the Strait of Hormuz."
+  },
+
+  {
+    "edge_id": "EDGE-SR-002",
+    "source": "SUP-002",
+    "target": "ROUTE-001",
+    "relationship": "SUPPLIES_VIA",
+    "commodity": ["COM-001"],
+    "priority": "Critical",
+    "risk_weight": 10,
+    "description": "Iraq exports crude oil via the Strait of Hormuz."
+  },
+
+  {
+    "edge_id": "EDGE-SR-003",
+    "source": "SUP-003",
+    "target": "ROUTE-003",
+    "relationship": "SUPPLIES_VIA",
+    "commodity": ["COM-004"],
+    "priority": "High",
+    "risk_weight": 8,
+    "description": "Russian crude reaches India primarily through the Suez Canal."
+  },
+
+  {
+    "edge_id": "EDGE-SR-004",
+    "source": "SUP-003",
+    "target": "ROUTE-005",
+    "relationship": "SUPPLIES_VIA",
+    "commodity": ["COM-004"],
+    "priority": "Medium",
+    "risk_weight": 6,
+    "description": "Alternative Russian crude shipments use the Cape of Good Hope."
+  },
+
+  {
+    "edge_id": "EDGE-SR-005",
+    "source": "SUP-004",
+    "target": "ROUTE-001",
+    "relationship": "SUPPLIES_VIA",
+    "commodity": ["COM-001", "COM-006"],
+    "priority": "Critical",
+    "risk_weight": 9,
+    "description": "UAE exports crude oil and LPG through the Strait of Hormuz."
+  },
+
+  {
+    "edge_id": "EDGE-SR-006",
+    "source": "SUP-005",
+    "target": "ROUTE-001",
+    "relationship": "SUPPLIES_VIA",
+    "commodity": ["COM-001", "COM-006"],
+    "priority": "Critical",
+    "risk_weight": 9,
+    "description": "Kuwait exports crude oil and LPG through the Strait of Hormuz."
+  },
+
+  {
+    "edge_id": "EDGE-SR-007",
+    "source": "SUP-006",
+    "target": "ROUTE-001",
+    "relationship": "SUPPLIES_VIA",
+    "commodity": ["COM-005"],
+    "priority": "Critical",
+    "risk_weight": 9,
+    "description": "Qatar exports LNG through the Strait of Hormuz."
+  },
+
+  {
+    "edge_id": "EDGE-SR-008",
+    "source": "SUP-007",
+    "target": "ROUTE-005",
+    "relationship": "SUPPLIES_VIA",
+    "commodity": ["COM-003", "COM-005"],
+    "priority": "Medium",
+    "risk_weight": 5,
+    "description": "US crude oil and LNG exports typically travel via the Cape of Good Hope."
+  },
+
+  {
+    "edge_id": "EDGE-SR-009",
+    "source": "SUP-008",
+    "target": "ROUTE-006",
+    "relationship": "SUPPLIES_VIA",
+    "commodity": ["COM-001"],
+    "priority": "Low",
+    "risk_weight": 2,
+    "description": "Domestic offshore crude is transported through the Arabian Sea."
+  }
+]

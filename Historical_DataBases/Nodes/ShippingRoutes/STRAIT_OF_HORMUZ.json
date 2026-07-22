@@ -1,0 +1,104 @@
+{
+  "route_id": "ROUTE-001",
+
+  "route_name": "Strait of Hormuz",
+
+  "route_type": "Maritime Chokepoint",
+
+  "region": "Middle East",
+
+  "description": "The Strait of Hormuz is one of the world's most critical maritime chokepoints, connecting the Persian Gulf to the Gulf of Oman and the Arabian Sea. A significant portion of global crude oil and LNG exports pass through this route, making it strategically vital for India's energy imports.",
+
+  "connected_countries": [
+    "Iran",
+    "Oman",
+    "Saudi Arabia",
+    "Iraq",
+    "Kuwait",
+    "United Arab Emirates",
+    "Qatar"
+  ],
+
+  "connected_ports": [
+    "Ras Laffan",
+    "Basrah Oil Terminal",
+    "Mina Al Ahmadi",
+    "Fujairah",
+    "Das Island"
+  ],
+
+  "connected_suppliers": [
+    "Saudi Arabia",
+    "Iraq",
+    "United Arab Emirates",
+    "Kuwait",
+    "Qatar"
+  ],
+
+  "destination_ports_india": [
+    "Sikka",
+    "Mundra",
+    "Paradip",
+    "Mumbai",
+    "Kochi",
+    "Mangalore"
+  ],
+
+  "major_commodities": [
+    "Crude Oil",
+    "LNG",
+    "LPG",
+    "Petroleum Products"
+  ],
+
+  "importance_to_india": {
+    "level": "Critical",
+    "reason": "Most of India's crude oil and LNG imports from the Middle East transit through the Strait of Hormuz."
+  },
+
+  "alternative_routes": [
+    "Saudi East-West Pipeline",
+    "Abu Dhabi Crude Oil Pipeline",
+    "Cape of Good Hope"
+  ],
+
+  "major_risks": [
+    "Military Conflict",
+    "Naval Blockade",
+    "Mine Warfare",
+    "Drone Attacks",
+    "Missile Attacks",
+    "Piracy",
+    "Shipping Delays"
+  ],
+
+  "historical_incidents": [
+    "GEO-007-GULF-WAR-1990",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-015-ISRAEL-IRAN-WAR-2026",
+    "GEO-016-US-VENEZUELA-ENERGY-2025"
+  ],
+
+  "impact_on_india": {
+    "oil_supply": "Very High",
+    "lng_supply": "Very High",
+    "shipping_cost": "High",
+    "procurement_risk": "Very High"
+  },
+
+  "risk_score": 9.8,
+
+  "ai_features": {
+    "chokepoint": 1,
+    "oil_route": 1,
+    "lng_route": 1,
+    "middle_east": 1,
+    "india_dependency": 1,
+    "alternative_available": 1,
+    "geopolitical_risk": 10
+  },
+
+  "llm_summary": "The Strait of Hormuz is the single most important maritime route for India's energy security. Any disruption caused by conflict, military escalation, or blockades can severely impact crude oil and LNG imports, increase freight costs, delay deliveries, and force procurement from alternative suppliers.",
+
+  "embedding_text": "Strait of Hormuz maritime chokepoint India crude oil LNG Middle East Saudi Arabia Iraq UAE Kuwait Qatar shipping disruption geopolitical risk energy security procurement."
+}

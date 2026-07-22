@@ -1,0 +1,85 @@
+{
+  "country_id": "SUP-004",
+
+  "country_name": "United Arab Emirates",
+
+  "country_code": "UAE",
+
+  "region": "Middle East",
+
+  "supplier_type": "Crude Oil & Petroleum Exporter",
+
+  "description": "The United Arab Emirates is a strategic energy partner for India, supplying crude oil, LPG, and petroleum products. The UAE is also home to Fujairah, one of the world's largest oil storage and bunkering hubs, providing strategic flexibility for regional energy logistics.",
+
+  "exported_commodities": [
+    "Crude Oil",
+    "LPG",
+    "Diesel",
+    "Jet Fuel",
+    "Petroleum Products"
+  ],
+
+  "india_dependency": {
+    "importance": "High",
+    "estimated_share": "10-12%"
+  },
+
+  "major_ports": [
+    "Fujairah",
+    "Jebel Ali",
+    "Das Island",
+    "Mina Zayed"
+  ],
+
+  "shipping_routes": [
+    "Strait of Hormuz",
+    "Gulf of Oman",
+    "Arabian Sea"
+  ],
+
+  "major_refineries_served": [
+    "Jamnagar",
+    "Paradip",
+    "Kochi",
+    "Mangalore",
+    "Mumbai"
+  ],
+
+  "major_risks": [
+    "Strait of Hormuz Disruption",
+    "Regional Military Conflict",
+    "Oil Infrastructure Attacks",
+    "Maritime Security Threats"
+  ],
+
+  "alternative_suppliers": [
+    "Saudi Arabia",
+    "Iraq",
+    "Kuwait",
+    "Russia"
+  ],
+
+  "risk_score": 7.2,
+
+  "ai_features": {
+    "oil_supplier": 1,
+    "lng_supplier": 0,
+    "opec_member": 1,
+    "major_storage_hub": 1,
+    "major_bunkering_hub": 1,
+    "hormuz_dependency": 1,
+    "sanction_risk": 0,
+    "geopolitical_risk": 6
+  },
+
+  "historical_incidents": [
+    "GEO-008-ARAB-OIL-EMBARGO-1973",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "llm_summary": "The UAE is one of India's most reliable crude oil suppliers and a critical logistics hub for global energy trade. Fujairah provides strategic storage and export capabilities outside the Persian Gulf, although regional conflicts and disruptions around the Strait of Hormuz can still impact supply chains.",
+
+  "embedding_text": "United Arab Emirates UAE crude oil supplier India Fujairah Jebel Ali Das Island OPEC Hormuz Gulf of Oman Arabian Sea energy logistics procurement risk oil exports."
+}

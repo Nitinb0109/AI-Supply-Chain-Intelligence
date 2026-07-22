@@ -1,0 +1,242 @@
+{
+  "incident_id": "GEO-008-ARAB-OIL-EMBARGO-1973",
+  "incident_name": "Arab Oil Embargo",
+  "category": "energy_crisis",
+  "subcategory": "oil_embargo",
+
+  "description": "The 1973 Arab Oil Embargo began after the Yom Kippur War when Arab members of OAPEC imposed an oil embargo against countries supporting Israel, particularly the United States and the Netherlands. The embargo and coordinated production cuts triggered the first global oil shock, causing unprecedented increases in crude oil prices, inflation, recession, and long-term changes in global energy security policies.",
+
+  "status": "resolved",
+  "severity": 10,
+
+  "countries": [
+    "Saudi Arabia",
+    "Kuwait",
+    "United Arab Emirates",
+    "Qatar",
+    "Egypt",
+    "Syria",
+    "United States",
+    "Netherlands",
+    "Japan"
+  ],
+
+  "primary_region": "Middle East",
+
+  "start_date": "1973-10-17",
+  "end_date": "1974-03-18",
+
+  "timeline": [
+    {
+      "date": "1973-10-06",
+      "event": "Yom Kippur War begins.",
+      "category": "war"
+    },
+    {
+      "date": "1973-10-17",
+      "event": "OAPEC announces oil production cuts and embargo.",
+      "category": "oil_embargo"
+    },
+    {
+      "date": "1973-11",
+      "event": "Embargo expanded against additional countries supporting Israel.",
+      "category": "sanctions"
+    },
+    {
+      "date": "1974-02",
+      "event": "International negotiations begin to stabilize oil markets.",
+      "category": "diplomacy"
+    },
+    {
+      "date": "1974-03-18",
+      "event": "Arab Oil Embargo officially ends.",
+      "category": "resolution"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "war_triggered": true,
+    "oil_embargo": true,
+    "production_cut": true,
+    "economic_coercion": true,
+    "regional_conflict": true,
+    "strategic_resource_weaponization": true
+  },
+
+  "military_signals": {
+    "active_combat": false,
+    "ground_invasion": false,
+    "air_strikes": false,
+    "missile_attacks": false,
+    "naval_activity": false,
+    "oil_infrastructure_attack": false,
+    "cyber_attacks": false
+  },
+
+  "diplomatic_signals": {
+    "collective_action": true,
+    "trade_restrictions": true,
+    "oil_export_controls": true,
+    "international_negotiations": true,
+    "oapec_coordination": true
+  },
+
+  "economic_signals": {
+    "sanctions_severity": "extreme",
+    "asset_freezes": false,
+    "trade_restrictions": "oil_exports",
+    "currency_impact": "Major inflation and recession across oil-importing economies."
+  },
+
+  "sanctions": {
+    "imposing_bodies": [
+      "Organization of Arab Petroleum Exporting Countries (OAPEC)"
+    ],
+    "measures": [
+      "Oil export embargo",
+      "Production cuts",
+      "Export restrictions"
+    ],
+    "status": "lifted"
+  },
+
+  "energy_market": {
+    "brent": {
+      "price_before_usd": 3.0,
+      "price_peak_usd": 11.6,
+      "percent_change_to_peak": 286.7
+    },
+
+    "wti": {
+      "price_before_usd": 3.2,
+      "price_peak_usd": 11.7,
+      "percent_change_to_peak": 265.6
+    },
+
+    "natural_gas": {
+      "impact": "Countries accelerated development of alternative fuels and natural gas infrastructure."
+    },
+
+    "market_sentiment": "extremely_bullish"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Persian Gulf",
+      "Red Sea",
+      "Suez Canal"
+    ],
+
+    "affected_ports": [
+      "Ras Tanura",
+      "Mina Al Ahmadi",
+      "Ras Laffan"
+    ],
+
+    "shipping_delays": "Moderate due to reduced export volumes.",
+
+    "marine_risk_level": "medium"
+  },
+
+  "ports": {
+    "disrupted": [
+      "Major Gulf oil export terminals"
+    ],
+
+    "status": "Exports intentionally reduced rather than physically disrupted."
+  },
+
+  "commodities": {
+    "crude_oil": "Global supply reduced through coordinated production cuts.",
+    "petroleum_products": "Severe shortages in several importing countries.",
+    "petrochemicals": "Production costs increased worldwide."
+  },
+    "india_impact": {
+    "oil_imports_shift": "India experienced a sharp rise in crude import costs and increased dependence on long-term contracts with Middle Eastern suppliers.",
+    "fuel_inflation": "Domestic fuel prices and transportation costs increased significantly.",
+    "trade_deficit_impact": "Higher petroleum imports widened the trade deficit and placed pressure on foreign exchange reserves.",
+    "government_response": "India promoted domestic oil exploration, energy conservation measures, and diversification of import sources."
+  },
+
+  "global_impact": {
+    "global_inflation": "Severe inflation across developed and developing economies.",
+    "stock_markets": "Global equity markets declined amid recession fears.",
+    "food_prices": "Higher transportation and fertilizer costs increased food prices.",
+    "supply_chain_disruption": "Manufacturing and logistics costs increased globally due to expensive energy.",
+    "shipping_impact": "Reduced crude export volumes and higher freight costs affected maritime trade.",
+    "energy_security_impact": "Countries recognized the strategic importance of energy security and supply diversification."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "Mexico",
+      "North Sea Producers",
+      "Indonesia",
+      "Nigeria",
+      "Venezuela"
+    ],
+    "alternative_shipping_routes": [
+      "North Sea export routes",
+      "Atlantic crude trade routes"
+    ],
+    "risk_mitigation": "Countries diversified suppliers, improved fuel efficiency, expanded strategic petroleum reserves, invested in nuclear power, natural gas, and renewable energy, and implemented long-term energy security policies."
+  },
+
+  "ai_features": {
+    "oil_embargo": 1,
+    "production_cut": 1,
+    "economic_coercion": 1,
+    "war_triggered": 1,
+    "shipping_disruption": 1,
+    "sanctions": 1,
+    "oil_infrastructure_attack": 0,
+    "oil_price_before": 3.0,
+    "oil_price_peak": 11.6,
+    "oil_price_change_percent": 286.7,
+    "risk_score": 10.0,
+    "market_volatility": 10,
+    "sentiment_score": -0.98,
+    "india_dependency": 1,
+    "supplier_risk": 10
+  },
+
+  "outcome": {
+    "current_status": "Embargo lifted in March 1974 following diplomatic negotiations.",
+    "long_term_effects": [
+      "Creation and expansion of Strategic Petroleum Reserves (SPR) worldwide.",
+      "Formation of the International Energy Agency (IEA).",
+      "Acceleration of offshore oil exploration and North Sea production.",
+      "Rapid investment in nuclear energy and energy efficiency.",
+      "Permanent changes to procurement strategies and energy diversification policies."
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-007-GULF-WAR-1990",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-001-RUS-UKR-2022"
+  ],
+
+  "references": [
+    {
+      "source": "International Energy Agency",
+      "title": "History of the 1973 Oil Crisis"
+    },
+    {
+      "source": "U.S. Energy Information Administration",
+      "title": "The First Oil Shock (1973-74)"
+    },
+    {
+      "source": "OPEC",
+      "title": "Historical Oil Market Developments"
+    },
+    {
+      "source": "World Bank",
+      "title": "Global Economic Effects of the Oil Crisis"
+    }
+  ],
+
+  "llm_summary": "The 1973 Arab Oil Embargo was the first major global energy crisis in which oil exports were deliberately restricted as a geopolitical tool. Triggered by the Yom Kippur War, OAPEC reduced production and imposed an embargo on countries supporting Israel. Global crude oil prices nearly quadrupled, causing severe inflation, recession, and widespread supply shortages. Governments responded by creating strategic petroleum reserves, diversifying energy imports, improving energy efficiency, and investing in alternative energy sources. The embargo fundamentally changed global energy security policies and remains one of the most influential events in the history of oil markets.",
+
+  "embedding_text": "The 1973 Arab Oil Embargo demonstrated that coordinated production cuts and export restrictions by major oil producers can rapidly destabilize global energy markets without direct military attacks. Oil prices increased by nearly 300%, inflation accelerated worldwide, and importing countries diversified suppliers, established strategic petroleum reserves, invested in alternative energy, and redesigned procurement strategies to improve resilience against future geopolitical supply shocks."
+}

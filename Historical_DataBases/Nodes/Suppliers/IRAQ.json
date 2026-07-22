@@ -1,0 +1,80 @@
+{
+  "country_id": "SUP-002",
+
+  "country_name": "Iraq",
+
+  "country_code": "IRQ",
+
+  "region": "Middle East",
+
+  "supplier_type": "Crude Oil Exporter",
+
+  "description": "Iraq is one of India's largest crude oil suppliers, exporting Basrah crude to several Indian refineries. Its strategic location in the Persian Gulf makes exports highly dependent on regional maritime security.",
+
+  "exported_commodities": [
+    "Crude Oil",
+    "Heavy Crude",
+    "Petroleum Products"
+  ],
+
+  "india_dependency": {
+    "importance": "Very High",
+    "estimated_share": "18-22%"
+  },
+
+  "major_ports": [
+    "Basrah Oil Terminal",
+    "Khor Al-Amaya Oil Terminal"
+  ],
+
+  "shipping_routes": [
+    "Persian Gulf",
+    "Strait of Hormuz",
+    "Arabian Sea"
+  ],
+
+  "major_refineries_served": [
+    "Paradip",
+    "Panipat",
+    "Kochi",
+    "Mangalore",
+    "Jamnagar"
+  ],
+
+  "major_risks": [
+    "Regional Conflict",
+    "Strait of Hormuz Closure",
+    "Political Instability",
+    "Militia Attacks",
+    "Port Disruptions"
+  ],
+
+  "alternative_suppliers": [
+    "Saudi Arabia",
+    "UAE",
+    "Kuwait",
+    "Russia"
+  ],
+
+  "risk_score": 8.8,
+
+  "ai_features": {
+    "oil_supplier": 1,
+    "lng_supplier": 0,
+    "opec_member": 1,
+    "hormuz_dependency": 1,
+    "sanction_risk": 0,
+    "political_instability": 1,
+    "geopolitical_risk": 8
+  },
+
+  "historical_incidents": [
+    "GEO-006-IRAQ-WAR-2003",
+    "GEO-007-GULF-WAR-1990",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "llm_summary": "Iraq is among India's most important crude oil suppliers. Most Iraqi crude exports pass through the Strait of Hormuz, making geopolitical tensions, regional conflicts, and maritime disruptions significant risks for India's energy security and procurement planning.",
+
+  "embedding_text": "Iraq crude oil supplier India Basrah crude Persian Gulf Strait of Hormuz OPEC Middle East geopolitical risk procurement energy security oil exports."
+}

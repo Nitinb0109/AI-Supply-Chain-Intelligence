@@ -1,0 +1,88 @@
+{
+  "country_id": "SUP-007",
+
+  "country_name": "United States",
+
+  "country_code": "USA",
+
+  "region": "North America",
+
+  "supplier_type": "Crude Oil, LNG & Petroleum Exporter",
+
+  "description": "The United States is an important energy supplier to India, exporting crude oil, Liquefied Natural Gas (LNG), and petroleum products. Although geographically distant, the USA serves as a strategic alternative supplier, helping India diversify its energy imports and reduce dependence on the Middle East.",
+
+  "exported_commodities": [
+    "Crude Oil",
+    "Liquefied Natural Gas (LNG)",
+    "Natural Gas",
+    "LPG",
+    "Petroleum Products"
+  ],
+
+  "india_dependency": {
+    "importance": "Medium",
+    "estimated_share": "5-8%"
+  },
+
+  "major_ports": [
+    "Corpus Christi",
+    "Houston",
+    "Port of Beaumont",
+    "Sabine Pass LNG Terminal",
+    "Freeport LNG Terminal"
+  ],
+
+  "shipping_routes": [
+    "Gulf of Mexico",
+    "Atlantic Ocean",
+    "Suez Canal",
+    "Cape of Good Hope",
+    "Arabian Sea"
+  ],
+
+  "major_terminals_served": [
+    "Dahej LNG Terminal",
+    "Hazira LNG Terminal",
+    "Mundra",
+    "Paradip",
+    "Jamnagar"
+  ],
+
+  "major_risks": [
+    "Hurricanes Affecting Gulf Coast",
+    "Port Congestion",
+    "Long Shipping Distance",
+    "Global Freight Cost Increase",
+    "Trade Policy Changes"
+  ],
+
+  "alternative_suppliers": [
+    "Qatar",
+    "Saudi Arabia",
+    "UAE",
+    "Russia"
+  ],
+
+  "risk_score": 4.8,
+
+  "ai_features": {
+    "oil_supplier": 1,
+    "lng_supplier": 1,
+    "natural_gas_supplier": 1,
+    "opec_member": 0,
+    "long_distance_shipping": 1,
+    "sanction_risk": 0,
+    "diversification_partner": 1,
+    "geopolitical_risk": 4
+  },
+
+  "historical_incidents": [
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-013-US-CHINA-TRADE-WAR-2018"
+  ],
+
+  "llm_summary": "The United States provides India with an important alternative source of crude oil and LNG, improving supply diversification. While transportation costs and shipping time are higher than for Middle Eastern suppliers, U.S. exports reduce India's dependence on a single region and strengthen long-term energy resilience.",
+
+  "embedding_text": "United States USA crude oil LNG supplier India Corpus Christi Houston Sabine Pass Gulf of Mexico energy diversification long distance shipping procurement energy security."
+}

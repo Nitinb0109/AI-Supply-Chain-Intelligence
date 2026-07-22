@@ -1,0 +1,150 @@
+{
+  "refinery_id": "REF-010",
+
+  "refinery_name": "Mathura Refinery",
+
+  "company": "Indian Oil Corporation Limited (IOCL)",
+
+  "location": "Mathura",
+
+  "state": "Uttar Pradesh",
+
+  "country": "India",
+
+  "coordinates": {
+    "latitude": 27.492,
+    "longitude": 77.673
+  },
+
+  "description": "Mathura Refinery is one of Indian Oil Corporation's major inland refineries. It receives crude oil primarily through cross-country pipeline networks from western coastal ports and supplies petroleum products to northern and central India. The refinery plays a vital role in meeting fuel demand in the National Capital Region (NCR).",
+
+  "commissioned_year": 1982,
+
+  "refinery_type": "Integrated Inland Refinery",
+
+  "capacity": {
+    "barrels_per_day": 161000,
+    "million_metric_tonnes_per_annum": 8.0
+  },
+
+  "connected_ports": [
+    "PORT-001",
+    "PORT-002",
+    "PORT-004"
+  ],
+
+  "connected_suppliers": [
+    "SUP-001",
+    "SUP-002",
+    "SUP-003",
+    "SUP-004",
+    "SUP-005",
+    "SUP-007",
+    "SUP-008"
+  ],
+
+  "connected_shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "products": [
+    "Petrol",
+    "Diesel",
+    "Aviation Turbine Fuel",
+    "LPG",
+    "Naphtha",
+    "Bitumen",
+    "Fuel Oil",
+    "Sulphur"
+  ],
+
+  "storage_capacity": {
+    "crude_storage": "High",
+    "product_storage": "High"
+  },
+
+  "pipeline_connections": [
+    "Salaya-Mathura Crude Pipeline",
+    "Mathura-Delhi Pipeline",
+    "Mathura-Jalandhar Pipeline",
+    "Northern India Product Distribution Network"
+  ],
+
+  "crude_transport_mode": {
+    "pipeline": 90,
+    "rail": 5,
+    "road": 5
+  },
+
+  "dependency_score": {
+    "middle_east_crude": 62,
+    "russian_crude": 23,
+    "domestic_crude": 15
+  },
+
+  "major_risks": [
+    "Pipeline Failure",
+    "Crude Supply Disruption",
+    "Cyber Attack",
+    "Fire and Explosion",
+    "Power Failure",
+    "Rail Logistics Disruption"
+  ],
+
+  "alternative_refineries": [
+    "REF-009",
+    "REF-005",
+    "REF-006"
+  ],
+
+  "importance_to_india": {
+    "level": "Critical",
+    "reason": "Strategic inland refinery supplying fuels to Delhi NCR, Uttar Pradesh, Rajasthan and northern India through an extensive pipeline network."
+  },
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 7.4,
+
+  "ai_features": {
+    "inland_refinery": 1,
+    "iocl_refinery": 1,
+    "pipeline_dependent": 1,
+    "north_india": 1,
+    "public_sector": 1,
+    "ncr_supplier": 1,
+    "geopolitical_exposure": 6
+  },
+
+  "operational_status": {
+    "current": "Operational",
+    "maintenance_schedule": null,
+    "last_updated": "2026-07-18"
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "Mathura Refinery",
+      "IOCL Mathura",
+      "Indian Oil Mathura",
+      "Mathura crude pipeline",
+      "Mathura refinery maintenance",
+      "Salaya Mathura Pipeline"
+    ],
+    "priority": "High"
+  },
+
+  "llm_summary": "Mathura Refinery is a major inland refinery operated by Indian Oil Corporation and is essential for supplying transportation fuels to Delhi NCR and northern India. It depends primarily on long-distance crude oil pipelines from India's western ports. Any disruption to upstream ports, crude supply or pipeline infrastructure can significantly impact fuel availability across northern India.",
+
+  "embedding_text": "Mathura Refinery IOCL Uttar Pradesh India inland refinery crude oil pipeline Salaya Mathura Pipeline petrol diesel LPG aviation fuel Delhi NCR northern India energy security supply chain resilience."
+}

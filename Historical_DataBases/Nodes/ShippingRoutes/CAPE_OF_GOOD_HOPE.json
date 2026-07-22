@@ -1,0 +1,98 @@
+{
+  "route_id": "ROUTE-005",
+
+  "route_name": "Cape of Good Hope",
+
+  "route_type": "Alternative Maritime Route",
+
+  "region": "South Africa",
+
+  "description": "The Cape of Good Hope is the principal alternative maritime route connecting the Atlantic Ocean and the Indian Ocean. It is primarily used when the Suez Canal or Bab el-Mandeb Strait becomes unavailable due to blockages, conflicts, or security threats.",
+
+  "connected_countries": [
+    "South Africa"
+  ],
+
+  "connected_ports": [
+    "Port of Cape Town",
+    "Port of Durban",
+    "Port Elizabeth"
+  ],
+
+  "connected_suppliers": [
+    "United States",
+    "Brazil",
+    "Nigeria",
+    "Angola",
+    "Saudi Arabia",
+    "Iraq",
+    "Russia"
+  ],
+
+  "destination_ports_india": [
+    "Mundra",
+    "Mumbai",
+    "Kochi",
+    "Paradip",
+    "Chennai"
+  ],
+
+  "major_commodities": [
+    "Crude Oil",
+    "LNG",
+    "Petroleum Products",
+    "Coal",
+    "Container Cargo"
+  ],
+
+  "importance_to_india": {
+    "level": "High",
+    "reason": "Although longer than the Suez Canal route, the Cape of Good Hope provides a reliable alternative for maintaining India's energy imports during disruptions in the Red Sea region."
+  },
+
+  "alternative_routes": [
+    "Suez Canal"
+  ],
+
+  "major_risks": [
+    "Longer Transit Time",
+    "Higher Fuel Consumption",
+    "Increased Freight Costs",
+    "Severe Ocean Weather",
+    "Port Congestion"
+  ],
+
+  "historical_incidents": [
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023"
+  ],
+
+  "impact_on_india": {
+    "oil_supply": "Low",
+    "lng_supply": "Low",
+    "shipping_cost": "Very High",
+    "procurement_risk": "Medium",
+    "delivery_time": "Very High"
+  },
+
+  "estimated_detour": {
+    "additional_distance_km": 9000,
+    "additional_travel_time_days": "10-15"
+  },
+
+  "risk_score": 5.8,
+
+  "ai_features": {
+    "alternative_route": 1,
+    "oil_route": 1,
+    "lng_route": 1,
+    "global_trade_route": 1,
+    "india_dependency": 1,
+    "longer_transit": 1,
+    "geopolitical_risk": 3
+  },
+
+  "llm_summary": "The Cape of Good Hope is India's primary fallback maritime route when shipments cannot pass through the Suez Canal or Bab el-Mandeb Strait. While it significantly increases voyage duration and transportation costs, it enables uninterrupted energy imports during geopolitical crises.",
+
+  "embedding_text": "Cape of Good Hope South Africa alternative shipping route India Suez Canal Red Sea Bab el-Mandeb crude oil LNG maritime logistics procurement freight costs energy security."
+}

@@ -1,0 +1,138 @@
+{
+  "commodity_id": "COM-005",
+
+  "commodity_name": "Liquefied Natural Gas (LNG)",
+
+  "commodity_type": "Natural Gas",
+
+  "description": "Liquefied Natural Gas (LNG) is natural gas cooled to approximately -162°C for efficient storage and transportation. India imports LNG to meet growing demand from power generation, fertilizer production, city gas distribution, and industrial consumers.",
+
+  "category": "Natural Gas",
+
+  "storage_type": "Cryogenic",
+
+  "temperature_celsius": -162,
+
+  "transport_method": [
+    "LNG Carrier",
+    "Pipeline (After Regasification)"
+  ],
+
+  "regasification_required": true,
+
+  "major_global_suppliers": [
+    "SUP-006",
+    "SUP-004",
+    "SUP-007",
+    "SUP-003"
+  ],
+
+  "import_terminals": [
+    "Dahej LNG Terminal",
+    "Hazira LNG Terminal",
+    "Kochi LNG Terminal",
+    "Dhamra LNG Terminal",
+    "Ennore LNG Terminal"
+  ],
+
+  "major_importing_ports": [
+    "PORT-005",
+    "PORT-001",
+    "PORT-007"
+  ],
+
+  "shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "connected_refineries": [
+    "REF-004",
+    "REF-007"
+  ],
+
+  "major_consuming_sectors": [
+    "Power Generation",
+    "Fertilizer Industry",
+    "City Gas Distribution",
+    "Industrial Manufacturing",
+    "Steel Industry",
+    "Petrochemical Industry"
+  ],
+
+  "derived_products": [
+    "Compressed Natural Gas (CNG)",
+    "Piped Natural Gas (PNG)"
+  ],
+
+  "substitutes": [
+    {
+      "commodity_id": "COM-001",
+      "substitution_score": 0.30,
+      "notes": "Limited substitution through fuel switching in some power plants and industrial applications."
+    }
+  ],
+
+  "strategic_importance": {
+    "level": "Critical",
+    "reason": "LNG supports India's transition toward cleaner energy while reducing dependence on coal and liquid fuels."
+  },
+
+  "market_indicators": {
+    "tracked_indices": [
+      "JKM (Japan Korea Marker)",
+      "Henry Hub",
+      "TTF Europe"
+    ],
+    "currency": "USD per MMBtu"
+  },
+
+  "major_risks": [
+    "Regasification Terminal Outage",
+    "LNG Carrier Delays",
+    "Shipping Route Disruptions",
+    "Extreme Weather",
+    "Geopolitical Conflict",
+    "Price Volatility",
+    "Cyber Attack"
+  ],
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-007-RUSSIA-EU-GAS-CRISIS",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020"
+  ],
+
+  "risk_score": 8.4,
+
+  "ai_features": {
+    "cryogenic_storage": 1,
+    "requires_regasification": 1,
+    "clean_energy": 1,
+    "pipeline_distribution": 1,
+    "import_dependent": 1,
+    "geopolitical_exposure": 8
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "LNG",
+      "Liquefied Natural Gas",
+      "JKM LNG",
+      "Qatar LNG",
+      "India LNG Imports",
+      "LNG Carrier",
+      "Regasification Terminal",
+      "Natural Gas Prices"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "Liquefied Natural Gas (LNG) is a strategic energy commodity that supports India's power generation, fertilizer production, and industrial sectors. Unlike crude oil, LNG requires specialized cryogenic transportation and regasification infrastructure. Disruptions to LNG shipping, terminals, or global gas markets can significantly impact India's energy security.",
+
+  "embedding_text": "LNG liquefied natural gas India imports Qatar LNG regasification terminal Dahej Kochi Hazira cryogenic storage JKM Henry Hub energy security supply chain resilience."
+}

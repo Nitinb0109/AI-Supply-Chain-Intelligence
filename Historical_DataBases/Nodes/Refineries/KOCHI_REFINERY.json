@@ -1,0 +1,139 @@
+{
+  "refinery_id": "REF-004",
+
+  "refinery_name": "Kochi Refinery",
+
+  "company": "Bharat Petroleum Corporation Limited (BPCL)",
+
+  "location": "Ambalamugal, Kochi",
+
+  "state": "Kerala",
+
+  "country": "India",
+
+  "coordinates": {
+    "latitude": 9.966,
+    "longitude": 76.283
+  },
+
+  "description": "Kochi Refinery is BPCL's largest refinery and one of India's most advanced integrated refining and petrochemical complexes. It processes imported crude oil and supplies petroleum products to southern India while also producing petrochemical feedstocks.",
+
+  "commissioned_year": 1966,
+
+  "refinery_type": "Integrated Coastal Refinery",
+
+  "capacity": {
+    "barrels_per_day": 310000,
+    "million_metric_tonnes_per_annum": 15.5
+  },
+
+  "connected_ports": [
+    "PORT-005"
+  ],
+
+  "connected_suppliers": [
+    "SUP-001",
+    "SUP-002",
+    "SUP-003",
+    "SUP-004",
+    "SUP-005",
+    "SUP-006",
+    "SUP-007"
+  ],
+
+  "connected_shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "products": [
+    "Petrol",
+    "Diesel",
+    "Aviation Turbine Fuel",
+    "LPG",
+    "Naphtha",
+    "Bitumen",
+    "Sulphur",
+    "Propylene",
+    "Petrochemical Feedstock"
+  ],
+
+  "storage_capacity": {
+    "crude_storage": "High",
+    "product_storage": "High"
+  },
+
+  "pipeline_connections": [
+    "Kochi-Karur-Mangalore LPG Pipeline",
+    "Kochi-Salem Product Pipeline",
+    "Kochi Aviation Fuel Pipeline",
+    "Southern India Product Distribution Network"
+  ],
+
+  "dependency_score": {
+    "middle_east_crude": 70,
+    "russian_crude": 20,
+    "domestic_crude": 10
+  },
+
+  "major_risks": [
+    "Strait of Hormuz Disruption",
+    "Red Sea Crisis",
+    "Port Disruption",
+    "Oil Spill",
+    "Cyber Attack",
+    "Fire and Explosion",
+    "Flooding"
+  ],
+
+  "alternative_refineries": [
+    "REF-007",
+    "REF-011",
+    "REF-002"
+  ],
+
+  "importance_to_india": {
+    "level": "Critical",
+    "reason": "Primary refinery supplying fuels to Kerala and much of southern India while supporting petrochemical production."
+  },
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020",
+    "GEO-015-ISRAEL-IRAN-WAR-2026"
+  ],
+
+  "risk_score": 8.0,
+
+  "ai_features": {
+    "coastal_refinery": 1,
+    "bpcl_refinery": 1,
+    "petrochemical_complex": 1,
+    "southern_india": 1,
+    "multi_supplier": 1,
+    "high_capacity": 1,
+    "geopolitical_exposure": 8
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "Kochi Refinery",
+      "BPCL Kochi",
+      "Bharat Petroleum Kochi",
+      "Cochin Refinery",
+      "Kochi Port",
+      "Kerala refinery"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "Kochi Refinery is BPCL's largest refinery and a critical energy asset for southern India. It receives imported crude through Kochi Port and relies heavily on maritime trade routes connecting the Middle East. The refinery supplies transport fuels, LPG, aviation fuel, and petrochemical feedstocks, making it highly significant for India's energy resilience.",
+
+  "embedding_text": "Kochi Refinery BPCL Kerala India coastal refinery Kochi Port imported crude oil petrol diesel LPG ATF petrochemical complex Strait of Hormuz Red Sea energy security supply chain resilience."
+}

@@ -1,0 +1,260 @@
+{
+  "incident_id": "GEO-014-RUSSIA-EU-GAS-CRISIS-2021",
+  "incident_name": "Russia–Europe Natural Gas Crisis",
+  "category": "energy_supply_disruption",
+  "subcategory": "natural_gas_pipeline_crisis",
+
+  "description": "Between 2021 and 2022, natural gas supplies from Russia to Europe declined sharply due to geopolitical tensions, reduced pipeline flows, sanctions following Russia's invasion of Ukraine, and the suspension of Nord Stream pipelines. The crisis caused record natural gas and electricity prices across Europe, accelerated LNG imports, and fundamentally reshaped global gas markets and energy procurement strategies.",
+
+  "status": "resolved_with_long_term_market_changes",
+  "severity": 10,
+
+  "countries": [
+    "Russia",
+    "Germany",
+    "France",
+    "Italy",
+    "Poland",
+    "Netherlands",
+    "Norway",
+    "United States"
+  ],
+
+  "primary_region": "Europe",
+
+  "start_date": "2021-09-01",
+  "end_date": "2023-12-31",
+
+  "timeline": [
+    {
+      "date": "2021-09",
+      "event": "European natural gas prices begin rising amid tightening supplies.",
+      "category": "market"
+    },
+    {
+      "date": "2022-02-22",
+      "event": "Germany suspends Nord Stream 2 certification.",
+      "category": "pipeline"
+    },
+    {
+      "date": "2022-02-24",
+      "event": "Russia invades Ukraine, triggering extensive sanctions.",
+      "category": "war"
+    },
+    {
+      "date": "2022-06",
+      "event": "Gazprom significantly reduces Nord Stream 1 gas flows.",
+      "category": "pipeline_disruption"
+    },
+    {
+      "date": "2022-09-26",
+      "event": "Nord Stream 1 and Nord Stream 2 pipelines suffer underwater explosions.",
+      "category": "infrastructure_damage"
+    },
+    {
+      "date": "2022-2023",
+      "event": "Europe rapidly expands LNG imports and gas storage.",
+      "category": "energy_transition"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "pipeline_disruption": true,
+    "energy_weaponization": true,
+    "sanctions": true,
+    "energy_diversification": true,
+    "lng_substitution": true,
+    "cross_border_dependency": true
+  },
+
+  "military_signals": {
+    "active_combat": false,
+    "pipeline_sabotage": true,
+    "cyber_attacks": true,
+    "ground_invasion": false,
+    "air_strikes": false,
+    "naval_activity": false,
+    "drone_attacks": false
+  },
+
+  "diplomatic_signals": {
+    "economic_sanctions": true,
+    "energy_cooperation": true,
+    "joint_procurement": true,
+    "emergency_energy_measures": true,
+    "international_coordination": true
+  },
+
+  "economic_signals": {
+    "sanctions_severity": "extreme",
+    "asset_freezes": true,
+    "trade_restrictions": "energy_and_finance",
+    "currency_impact": "High volatility in the euro and energy markets."
+  },
+
+  "sanctions": {
+    "imposing_bodies": [
+      "European Union",
+      "United States",
+      "United Kingdom",
+      "G7"
+    ],
+    "measures": [
+      "Financial sanctions",
+      "Energy restrictions",
+      "Technology export controls",
+      "Asset freezes"
+    ],
+    "status": "partially_active"
+  },
+
+  "energy_market": {
+    "natural_gas": {
+      "benchmark": "TTF European Gas",
+      "price_before_eur_mwh": 20,
+      "price_peak_eur_mwh": 340,
+      "percent_change_to_peak": 1600
+    },
+
+    "brent": {
+      "price_before_usd": 70,
+      "price_peak_usd": 139,
+      "percent_change_to_peak": 98.6
+    },
+
+    "electricity": {
+      "impact": "Wholesale electricity prices reached record highs across Europe."
+    },
+
+    "market_sentiment": "extremely_bullish"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Baltic Sea LNG Routes",
+      "North Sea",
+      "Atlantic LNG Trade"
+    ],
+
+    "affected_ports": [
+      "Rotterdam",
+      "Wilhelmshaven",
+      "Zeebrugge",
+      "Świnoujście"
+    ],
+
+    "shipping_delays": "Moderate due to increased LNG imports.",
+
+    "marine_risk_level": "medium"
+  },
+
+  "ports": {
+    "disrupted": [],
+
+    "status": "European LNG terminals operated near full capacity while new floating LNG terminals were commissioned."
+  },
+
+  "commodities": {
+    "natural_gas": "Russian pipeline exports to Europe declined sharply.",
+    "lng": "Global LNG demand surged as Europe replaced pipeline imports.",
+    "electricity": "Power prices reached record levels due to gas shortages.",
+    "fertilizers": "Production declined because of extremely high natural gas prices.",
+    "steel": "Energy-intensive manufacturing experienced production cuts."
+  },
+    "india_impact": {
+    "oil_imports_shift": "India increased discounted crude oil imports from Russia while facing higher LNG import costs due to European competition.",
+    "fuel_inflation": "Elevated global energy prices increased domestic fuel and electricity costs.",
+    "trade_deficit_impact": "Higher LNG, fertilizer, and energy import costs widened the trade deficit.",
+    "government_response": "India diversified LNG procurement, expanded strategic energy planning, increased long-term supply contracts, and accelerated renewable energy investments."
+  },
+
+  "global_impact": {
+    "global_inflation": "Energy-driven inflation reached multi-decade highs across Europe and many other economies.",
+    "stock_markets": "Utilities, energy producers, and LNG exporters benefited while energy-intensive industries experienced losses.",
+    "food_prices": "Natural gas shortages increased fertilizer prices, contributing to higher global food prices.",
+    "supply_chain_disruption": "Chemical, fertilizer, steel, aluminum, and manufacturing sectors reduced production because of high energy costs.",
+    "shipping_impact": "Global LNG shipping demand surged, increasing charter rates and congestion at LNG terminals.",
+    "energy_security_impact": "Countries accelerated diversification away from Russian pipeline gas through LNG imports, renewables, and new infrastructure."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "Norway",
+      "United States",
+      "Qatar",
+      "Algeria",
+      "Australia"
+    ],
+    "alternative_shipping_routes": [
+      "Atlantic LNG trade routes",
+      "Middle East LNG export routes"
+    ],
+    "risk_mitigation": "Governments increased gas storage levels, signed long-term LNG contracts, developed floating storage and regasification units (FSRUs), diversified suppliers, and expanded renewable energy deployment."
+  },
+
+  "ai_features": {
+    "pipeline_disruption": 1,
+    "energy_weaponization": 1,
+    "natural_gas_supply_shock": 1,
+    "lng_substitution": 1,
+    "pipeline_sabotage": 1,
+    "joint_energy_procurement": 1,
+    "electricity_price_spike": 1,
+    "sanctions": 1,
+    "gas_price_before_eur_mwh": 20,
+    "gas_price_peak_eur_mwh": 340,
+    "gas_price_change_percent": 1600,
+    "brent_price_before": 70,
+    "brent_price_peak": 139,
+    "risk_score": 10.0,
+    "market_volatility": 10,
+    "sentiment_score": -0.92,
+    "india_dependency": 1,
+    "supplier_risk": 10
+  },
+
+  "outcome": {
+    "current_status": "Europe significantly reduced dependence on Russian pipeline gas through LNG imports, renewable energy expansion, and diversified energy procurement.",
+    "long_term_effects": [
+      "Permanent restructuring of European natural gas supply chains.",
+      "Rapid growth of global LNG trade.",
+      "Expansion of floating LNG import terminals.",
+      "Acceleration of renewable energy investments.",
+      "Greater emphasis on strategic energy resilience and storage.",
+      "Long-term changes in global gas pricing and procurement strategies."
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-008-ARAB-OIL-EMBARGO-1973",
+    "GEO-009-SAUDI-ARAMCO-2019"
+  ],
+
+  "references": [
+    {
+      "source": "International Energy Agency",
+      "title": "Gas Market Report 2022"
+    },
+    {
+      "source": "European Commission",
+      "title": "REPowerEU Plan"
+    },
+    {
+      "source": "International Monetary Fund",
+      "title": "Europe's Energy Crisis"
+    },
+    {
+      "source": "U.S. Energy Information Administration",
+      "title": "Europe Natural Gas Market Analysis"
+    },
+    {
+      "source": "Bruegel",
+      "title": "European Natural Gas Tracker"
+    }
+  ],
+
+  "llm_summary": "The Russia–Europe Natural Gas Crisis fundamentally transformed global energy markets by demonstrating the risks of dependence on a single pipeline supplier. Reduced Russian gas exports, sanctions, and damage to the Nord Stream pipelines caused unprecedented natural gas and electricity price spikes across Europe. Governments responded through emergency LNG procurement, gas storage expansion, demand reduction, and accelerated renewable energy deployment. The crisis reshaped global LNG trade flows, procurement strategies, and long-term energy security planning while influencing industrial production and inflation worldwide.",
+
+  "embedding_text": "The Russia–Europe Natural Gas Crisis (2021–2023) demonstrated how geopolitical tensions, pipeline disruptions, sanctions, and infrastructure damage can rapidly destabilize natural gas markets. European countries reduced dependence on Russian pipeline gas by expanding LNG imports from the United States, Qatar, Norway, and other suppliers while increasing storage capacity and renewable energy investment. The incident highlights the importance of supplier diversification, strategic energy reserves, long-term procurement contracts, and infrastructure resilience for maintaining energy security during geopolitical crises."
+}

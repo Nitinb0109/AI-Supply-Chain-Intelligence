@@ -1,0 +1,231 @@
+{
+  "incident_id": "GEO-006-IRAQ-WAR-2003",
+  "incident_name": "Iraq War",
+  "category": "military_conflict",
+  "subcategory": "foreign_invasion",
+
+  "description": "The Iraq War began in March 2003 when a United States-led coalition invaded Iraq to remove Saddam Hussein's government. The conflict caused major disruptions to Iraq's oil production, regional stability, and global energy markets while reshaping Middle Eastern geopolitics for decades.",
+
+  "status": "resolved_with_long_term_instability",
+  "severity": 9,
+
+  "countries": [
+    "Iraq",
+    "United States",
+    "United Kingdom",
+    "Australia",
+    "Poland"
+  ],
+
+  "primary_region": "Middle East",
+
+  "start_date": "2003-03-20",
+  "end_date": "2011-12-18",
+
+  "timeline": [
+    {
+      "date": "2003-03-20",
+      "event": "US-led coalition launches Operation Iraqi Freedom.",
+      "category": "military"
+    },
+    {
+      "date": "2003-04-09",
+      "event": "Baghdad falls to coalition forces.",
+      "category": "military"
+    },
+    {
+      "date": "2003-05-01",
+      "event": "Major combat operations officially declared over.",
+      "category": "political"
+    },
+    {
+      "date": "2004",
+      "event": "Insurgency intensifies across Iraq.",
+      "category": "insurgency"
+    },
+    {
+      "date": "2007",
+      "event": "United States launches troop surge.",
+      "category": "military"
+    },
+    {
+      "date": "2011-12-18",
+      "event": "Final US combat troops withdraw from Iraq.",
+      "category": "withdrawal"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "foreign_invasion": true,
+    "regime_change": true,
+    "terrorism": true,
+    "insurgency": true,
+    "regional_instability": true,
+    "border_tension": true
+  },
+
+  "military_signals": {
+    "active_combat": true,
+    "ground_invasion": true,
+    "air_strikes": true,
+    "missile_attacks": true,
+    "drone_attacks": false,
+    "naval_activity": true,
+    "cyber_attacks": false
+  },
+
+  "diplomatic_signals": {
+    "un_security_council_action": true,
+    "sanctions_imposed": false,
+    "peace_talks": false,
+    "international_condemnation": true,
+    "coalition_operations": true
+  },
+
+  "economic_signals": {
+    "sanctions_severity": "low",
+    "asset_freezes": false,
+    "trade_restrictions": "temporary",
+    "currency_impact": "Iraqi economy experienced severe disruption during the invasion."
+  },
+
+  "sanctions": {
+    "imposing_bodies": [],
+    "measures": [],
+    "status": "none"
+  },
+
+  "energy_market": {
+    "brent": {
+      "price_before_usd": 30.5,
+      "price_peak_usd": 38.3,
+      "percent_change_to_peak": 25.6
+    },
+
+    "wti": {
+      "price_before_usd": 36.0,
+      "price_peak_usd": 42.5,
+      "percent_change_to_peak": 18.1
+    },
+
+    "natural_gas": {
+      "impact": "Limited direct impact; primary effects centered on crude oil supply."
+    },
+
+    "market_sentiment": "highly_bullish"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Persian Gulf",
+      "Strait of Hormuz"
+    ],
+
+    "affected_ports": [
+      "Basra",
+      "Umm Qasr"
+    ],
+
+    "shipping_delays": "Moderate disruptions during invasion",
+
+    "marine_risk_level": "high"
+  },
+
+  "ports": {
+    "disrupted": [
+      "Basra",
+      "Umm Qasr"
+    ],
+
+    "status": "Operations gradually restored after coalition control."
+  },
+
+  "commodities": {
+    "crude_oil": "Iraqi production temporarily disrupted.",
+    "natural_gas": "Limited export significance.",
+    "refined_products": "Regional supply uncertainty increased."
+  },  "india_impact": {
+    "oil_imports_shift": "India diversified crude sourcing while monitoring Middle East supply risks.",
+    "fuel_inflation": "Higher international crude prices increased domestic fuel costs.",
+    "trade_deficit_impact": "Higher oil import bill widened the trade deficit.",
+    "government_response": "Strengthened energy security planning and diversified crude procurement."
+  },
+
+  "global_impact": {
+    "global_inflation": "Moderate increase driven by higher energy prices.",
+    "stock_markets": "Initial volatility followed by recovery after major combat operations.",
+    "food_prices": "Limited direct impact.",
+    "supply_chain_disruption": "Regional logistics disrupted during military operations.",
+    "shipping_impact": "Higher insurance premiums for vessels operating in the Persian Gulf.",
+    "energy_security_impact": "Concerns over Iraqi oil exports and Middle East supply stability."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "Saudi Arabia",
+      "United Arab Emirates",
+      "Kuwait",
+      "Russia"
+    ],
+    "alternative_shipping_routes": [
+      "Red Sea",
+      "Suez Canal"
+    ],
+    "risk_mitigation": "Countries increased strategic petroleum reserves and diversified crude suppliers."
+  },
+
+  "ai_features": {
+    "war": 1,
+    "foreign_invasion": 1,
+    "regime_change": 1,
+    "terrorism": 1,
+    "ground_invasion": 1,
+    "air_strikes": 1,
+    "shipping_disruption": 1,
+    "sanctions": 0,
+    "oil_price_before": 30.5,
+    "oil_price_peak": 38.3,
+    "oil_price_change_percent": 25.6,
+    "risk_score": 9.2,
+    "market_volatility": 9,
+    "sentiment_score": -0.8,
+    "india_dependency": 1,
+    "supplier_risk": 9
+  },
+
+  "outcome": {
+    "current_status": "Coalition forces withdrew in 2011, but Iraq continues to face periodic security challenges.",
+    "long_term_effects": [
+      "Collapse of Saddam Hussein's government.",
+      "Rise of insurgent groups including ISIS.",
+      "Long-term instability across the Middle East.",
+      "Major changes in Iraqi oil production and foreign investment.",
+      "Greater emphasis on global energy security."
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-005-SYRIA-2011",
+    "GEO-007-GULF-WAR-1990",
+    "GEO-001-RUS-UKR-2022"
+  ],
+
+  "references": [
+    {
+      "source": "U.S. Energy Information Administration",
+      "title": "Iraq Country Analysis Brief"
+    },
+    {
+      "source": "International Energy Agency",
+      "title": "Oil Market Report"
+    },
+    {
+      "source": "United Nations",
+      "title": "Iraq Conflict Reports"
+    }
+  ],
+
+  "llm_summary": "The Iraq War began in March 2003 when a United States-led coalition invaded Iraq to remove Saddam Hussein from power. Although major combat operations ended quickly, the country experienced years of insurgency and political instability. Iraq's oil production was temporarily disrupted, creating uncertainty in global energy markets and contributing to higher crude oil prices. Shipping activity in the Persian Gulf faced elevated security risks, while governments and energy companies diversified suppliers and strengthened strategic petroleum reserves. The conflict reshaped Middle Eastern geopolitics and highlighted the importance of securing oil supply chains during large-scale military interventions.",
+
+  "embedding_text": "The Iraq War (2003-2011) involved a US-led invasion that removed Saddam Hussein's government and triggered years of insurgency. Iraqi oil production and exports were disrupted during the conflict, causing higher oil prices and increased uncertainty in global energy markets. Shipping through the Persian Gulf operated under elevated security risks, while importing nations diversified suppliers and strengthened strategic petroleum reserves. The conflict demonstrated how regime change in a major oil-producing country can affect global energy security, procurement planning, and geopolitical stability."
+}

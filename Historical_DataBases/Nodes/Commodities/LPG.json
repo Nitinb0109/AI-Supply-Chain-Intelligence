@@ -1,0 +1,150 @@
+{
+  "commodity_id": "COM-006",
+
+  "commodity_name": "Liquefied Petroleum Gas (LPG)",
+
+  "commodity_type": "Refined Petroleum Product",
+
+  "description": "Liquefied Petroleum Gas (LPG) is a mixture of propane and butane produced primarily during crude oil refining and natural gas processing. It is widely used in India for domestic cooking, commercial applications, industrial heating, and as an alternative transportation fuel.",
+
+  "category": "Petroleum Product",
+
+  "primary_sources": [
+    "Crude Oil Refining",
+    "Natural Gas Processing"
+  ],
+
+  "main_components": [
+    "Propane",
+    "Butane"
+  ],
+
+  "storage_type": "Pressurized Cylinders and Bulk Storage",
+
+  "transport_method": [
+    "Pipeline",
+    "LPG Tanker",
+    "Rail",
+    "Road Tanker",
+    "Cylinder Distribution"
+  ],
+
+  "parent_commodity": "COM-001",
+
+  "produced_at_refineries": [
+    "REF-001",
+    "REF-002",
+    "REF-003",
+    "REF-004",
+    "REF-005",
+    "REF-006",
+    "REF-007",
+    "REF-008",
+    "REF-009",
+    "REF-010",
+    "REF-011"
+  ],
+
+  "major_importing_ports": [
+    "PORT-001",
+    "PORT-004",
+    "PORT-005",
+    "PORT-007"
+  ],
+
+  "major_global_suppliers": [
+    "SUP-001",
+    "SUP-004",
+    "SUP-005",
+    "SUP-006",
+    "SUP-007"
+  ],
+
+  "shipping_routes": [
+    "ROUTE-001",
+    "ROUTE-002",
+    "ROUTE-003",
+    "ROUTE-005",
+    "ROUTE-006"
+  ],
+
+  "major_consuming_sectors": [
+    "Domestic Households",
+    "Hotels and Restaurants",
+    "Industrial Heating",
+    "Commercial Establishments",
+    "Auto LPG"
+  ],
+
+  "distribution_network": [
+    "Indian Oil",
+    "Bharat Petroleum",
+    "Hindustan Petroleum"
+  ],
+
+  "substitutes": [
+    {
+      "commodity_id": "COM-005",
+      "substitution_score": 0.45,
+      "notes": "PNG/CNG can replace LPG in some applications where pipeline infrastructure exists."
+    }
+  ],
+
+  "strategic_importance": {
+    "level": "Critical",
+    "reason": "Primary cooking fuel for millions of Indian households and an essential component of India's clean cooking energy strategy."
+  },
+
+  "market_indicators": {
+    "tracked_indices": [
+      "Saudi Aramco Contract Price (CP)",
+      "International LPG Price"
+    ],
+    "currency": "USD per Metric Tonne"
+  },
+
+  "major_risks": [
+    "Crude Oil Supply Disruption",
+    "Refinery Shutdown",
+    "Import Terminal Outage",
+    "Cylinder Distribution Disruption",
+    "Shipping Delays",
+    "Price Volatility"
+  ],
+
+  "historical_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020"
+  ],
+
+  "risk_score": 8.3,
+
+  "ai_features": {
+    "household_energy": 1,
+    "refined_product": 1,
+    "high_demand": 1,
+    "clean_cooking_fuel": 1,
+    "import_supported": 1,
+    "geopolitical_exposure": 8
+  },
+
+  "live_monitoring": {
+    "news_keywords": [
+      "LPG",
+      "Domestic LPG",
+      "LPG Cylinder",
+      "Saudi CP",
+      "Indian LPG Imports",
+      "Cooking Gas",
+      "LPG Prices"
+    ],
+    "priority": "Critical"
+  },
+
+  "llm_summary": "Liquefied Petroleum Gas (LPG) is one of India's most essential petroleum products, serving millions of households and commercial consumers. It is produced domestically in refineries and supplemented through imports. Supply disruptions affecting crude oil, refineries, shipping routes, or LPG terminals can directly impact household energy availability and prices.",
+
+  "embedding_text": "LPG liquefied petroleum gas India cooking gas refinery propane butane cylinder Saudi CP household fuel petroleum product energy security supply chain resilience."
+}

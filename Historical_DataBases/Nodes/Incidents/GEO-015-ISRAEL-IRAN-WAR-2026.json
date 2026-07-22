@@ -1,0 +1,278 @@
+{
+  "incident_id": "GEO-015-ISRAEL-IRAN-WAR-2026",
+  "incident_name": "Israel–Iran War (2026)",
+
+  "category": "military_conflict",
+  "subcategory": "regional_war",
+
+  "incident_type": "live",
+
+  "description": "Large-scale direct military confrontation involving Israel, Iran, and later the United States. The conflict expanded beyond proxy warfare into missile attacks, drone strikes, naval operations, cyber operations, and repeated disruptions to commercial shipping in the Strait of Hormuz.",
+
+  "status": "ongoing",
+
+  "severity": 10,
+
+  "confidence": 0.97,
+
+  "last_updated": "2026-07-18",
+
+  "countries": [
+    "Israel",
+    "Iran",
+    "United States",
+    "Lebanon",
+    "Syria",
+    "Jordan",
+    "Iraq",
+    "Qatar",
+    "Kuwait",
+    "Bahrain"
+  ],
+
+  "primary_region": "Middle East",
+
+  "start_date": "2026-02-28",
+
+  "end_date": null,
+
+  "timeline": [
+    {
+      "date": "2026-02-28",
+      "event": "Large-scale military operations begin between Israel, the United States, and Iran.",
+      "category": "war_start"
+    },
+    {
+      "date": "2026-04-07",
+      "event": "Temporary ceasefire announced after weeks of fighting.",
+      "category": "ceasefire"
+    },
+    {
+      "date": "2026-06-07",
+      "event": "Iran launches new missile attacks on Israel, ending the ceasefire.",
+      "category": "missile_attack"
+    },
+    {
+      "date": "2026-06-17",
+      "event": "United States and Iran announce an interim agreement while negotiations continue.",
+      "category": "diplomacy"
+    },
+    {
+      "date": "2026-06-25",
+      "event": "Commercial shipping in the Strait of Hormuz comes under attack, disrupting maritime traffic.",
+      "category": "shipping"
+    },
+    {
+      "date": "2026-07",
+      "event": "United States resumes large-scale strikes on Iranian military infrastructure after renewed escalation.",
+      "category": "airstrike"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "regional_war": true,
+    "direct_state_conflict": true,
+    "missile_attacks": true,
+    "drone_attacks": true,
+    "air_strikes": true,
+    "proxy_groups": true,
+    "naval_operations": true,
+    "shipping_disruption": true,
+    "cyber_operations": true,
+    "sanctions": true,
+    "diplomatic_negotiations": true
+  },
+
+  "military_signals": {
+    "ballistic_missiles": true,
+    "cruise_missiles": true,
+    "drones": true,
+    "fighter_aircraft": true,
+    "naval_operations": true,
+    "air_defense_interceptions": true,
+    "critical_infrastructure_attacks": true
+  },
+
+  "diplomatic_signals": {
+    "ceasefire_attempts": true,
+    "mediators": [
+      "Qatar",
+      "Pakistan",
+      "Switzerland"
+    ],
+    "ongoing_negotiations": true,
+    "international_pressure": true
+  },
+
+  "economic_signals": {
+    "oil_price_volatility": "very_high",
+    "shipping_insurance": "surging",
+    "energy_market_risk": "critical",
+    "market_sentiment": "extremely_negative"
+  },
+
+  "energy_market": {
+    "oil_supply_risk": "critical",
+    "strait_of_hormuz": "partially_disrupted",
+    "lng_market": "tight",
+    "global_refining": "affected",
+    "strategic_reserves": "being_monitored"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Strait of Hormuz",
+      "Persian Gulf",
+      "Gulf of Oman"
+    ],
+
+    "affected_ports": [
+      "Bandar Abbas",
+      "Kharg Island"
+    ],
+
+    "marine_risk_level": "extreme",
+
+    "insurance_cost": "very_high"
+  },
+    "ports": {
+    "disrupted": [
+      "Bandar Abbas",
+      "Kharg Island"
+    ],
+    "status": "Commercial shipping and energy export terminals face elevated security risks due to military activity."
+  },
+
+  "commodities": {
+    "crude_oil": "High risk of supply disruption due to Strait of Hormuz tensions.",
+    "lng": "Global LNG markets remain sensitive to regional escalation.",
+    "petrochemicals": "Exports experience delays because of maritime security concerns.",
+    "fertilizers": "Regional production and exports face uncertainty.",
+    "shipping_services": "Insurance premiums and freight costs increase significantly."
+  },
+
+  "india_impact": {
+    "oil_imports_shift": "India closely monitors Middle East crude supplies and increases procurement flexibility.",
+    "fuel_inflation": "Higher international crude prices increase domestic inflation risks.",
+    "trade_deficit_impact": "Higher energy import bills put pressure on the current account deficit.",
+    "government_response": "Diversification of crude suppliers, monitoring strategic petroleum reserves, and contingency planning for shipping disruptions."
+  },
+
+  "global_impact": {
+    "global_inflation": "Energy price volatility increases inflationary pressures worldwide.",
+    "stock_markets": "Energy sector gains while aviation, logistics, and manufacturing experience higher costs.",
+    "food_prices": "Higher transportation and fertilizer costs create upward pressure on food prices.",
+    "supply_chain_disruption": "Maritime uncertainty affects delivery schedules across Asia, Europe, and Africa.",
+    "shipping_impact": "Commercial vessels reroute or delay transit through high-risk zones.",
+    "energy_security_impact": "Oil-importing countries strengthen emergency supply planning."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "Saudi Arabia",
+      "United Arab Emirates",
+      "United States",
+      "Brazil",
+      "Norway"
+    ],
+    "alternative_shipping_routes": [
+      "Red Sea (subject to security conditions)",
+      "Cape of Good Hope",
+      "Mediterranean supply corridors"
+    ],
+    "risk_mitigation": "Increase safety stock, diversify suppliers, monitor geopolitical intelligence, secure long-term contracts, and develop contingency logistics plans."
+  },
+
+  "live_status": {
+    "active": true,
+    "last_verified": "2026-07-18",
+    "monitoring_frequency": "daily",
+    "escalation_level": "high"
+  },
+
+  "forecast_features": {
+    "strait_of_hormuz_closure_probability": 0.35,
+    "oil_price_spike_probability": 0.80,
+    "regional_escalation_probability": 0.70,
+    "shipping_disruption_probability": 0.85,
+    "new_sanctions_probability": 0.65
+  },
+
+  "predicted_next_events": [
+    {
+      "event": "Additional sanctions",
+      "probability": 0.68
+    },
+    {
+      "event": "Further missile and drone exchanges",
+      "probability": 0.73
+    },
+    {
+      "event": "Temporary diplomatic negotiations",
+      "probability": 0.55
+    },
+    {
+      "event": "Further commercial shipping disruptions",
+      "probability": 0.74
+    }
+  ],
+
+  "ai_features": {
+    "regional_war": 1,
+    "missile_attacks": 1,
+    "drone_attacks": 1,
+    "shipping_disruption": 1,
+    "strait_of_hormuz": 1,
+    "oil_supply_risk": 1,
+    "naval_operations": 1,
+    "sanctions": 1,
+    "cyber_operations": 1,
+    "risk_score": 9.8,
+    "market_volatility": 10,
+    "supplier_risk": 10,
+    "sentiment_score": -0.93
+  },
+
+  "outcome": {
+    "current_status": "Conflict remains fluid with intermittent military operations and diplomatic engagement.",
+    "expected_long_term_effects": [
+      "Higher geopolitical risk premium in oil markets.",
+      "Greater diversification of global energy procurement.",
+      "Continued investment in strategic petroleum reserves.",
+      "Expansion of maritime security operations.",
+      "Increased adoption of AI-driven geopolitical risk monitoring."
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-007-GULF-WAR-1990",
+    "GEO-008-ARAB-OIL-EMBARGO-1973",
+    "GEO-009-SAUDI-ARAMCO-2019",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-014-RUSSIA-EU-GAS-CRISIS-2021"
+  ],
+
+  "references": [
+    {
+      "source": "Council on Foreign Relations",
+      "title": "Global Conflict Tracker"
+    },
+    {
+      "source": "International Energy Agency",
+      "title": "Oil Market Reports"
+    },
+    {
+      "source": "U.S. Energy Information Administration",
+      "title": "Global Petroleum and Liquids"
+    },
+    {
+      "source": "Lloyd's List",
+      "title": "Maritime Security Updates"
+    }
+  ],
+
+  "llm_summary": "The Israel–Iran War (2026) represents a high-impact geopolitical crisis affecting military security, global energy markets, maritime trade, and procurement decisions. Missile attacks, naval tensions, and risks to the Strait of Hormuz have increased uncertainty in oil and LNG markets. Organizations respond by diversifying suppliers, strengthening inventory strategies, and continuously monitoring geopolitical developments.",
+
+  "embedding_text": "Israel Iran war 2026, Middle East conflict, Strait of Hormuz disruption, oil market volatility, maritime security, missile attacks, drone warfare, sanctions, naval operations, procurement risk, energy security, supply chain disruption, geopolitical forecasting, supplier diversification."
+}

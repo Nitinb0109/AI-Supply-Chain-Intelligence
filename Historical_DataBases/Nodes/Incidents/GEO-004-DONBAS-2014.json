@@ -1,0 +1,245 @@
+{
+  "incident_id": "GEO-004-DONBAS-2014",
+  "incident_name": "Donbas Conflict",
+  "category": "military_conflict",
+  "subcategory": "proxy_war",
+
+  "description": "The Donbas Conflict began in April 2014 when Russian-backed separatists seized territory in the Donetsk and Luhansk regions of eastern Ukraine. The conflict continued for nearly eight years, resulting in thousands of casualties, repeated ceasefire violations, Western sanctions on Russia, and significant geopolitical instability before escalating into the full-scale invasion of Ukraine in February 2022.",
+
+  "status": "escalated_into_full_scale_war",
+  "severity": 8,
+
+  "countries": [
+    "Ukraine",
+    "Russia"
+  ],
+
+  "primary_region": "Donetsk and Luhansk, Eastern Ukraine",
+
+  "start_date": "2014-04-06",
+  "end_date": "2022-02-23",
+
+  "timeline": [
+    {
+      "date": "2014-04-06",
+      "event": "Pro-Russian separatists seize government buildings in Donetsk.",
+      "category": "insurgency"
+    },
+    {
+      "date": "2014-04-12",
+      "event": "Armed separatists capture Sloviansk.",
+      "category": "military"
+    },
+    {
+      "date": "2014-05-11",
+      "event": "Separatists organize referendums in Donetsk and Luhansk.",
+      "category": "political"
+    },
+    {
+      "date": "2014-07-17",
+      "event": "Malaysia Airlines Flight MH17 is shot down.",
+      "category": "aviation"
+    },
+    {
+      "date": "2014-09-05",
+      "event": "Minsk Protocol ceasefire signed.",
+      "category": "ceasefire"
+    },
+    {
+      "date": "2015-02-12",
+      "event": "Minsk II Agreement signed.",
+      "category": "diplomatic"
+    },
+    {
+      "date": "2021",
+      "event": "Large Russian troop buildup near Ukraine border.",
+      "category": "military_buildup"
+    },
+    {
+      "date": "2022-02-21",
+      "event": "Russia recognizes Donetsk and Luhansk People's Republics.",
+      "category": "diplomatic"
+    }
+  ],
+
+  "geopolitical_signals": {
+    "troop_buildup": true,
+    "border_tension": true,
+    "proxy_conflict": true,
+    "territorial_dispute": true,
+    "annexation_attempt": false,
+    "nuclear_rhetoric": false
+  },
+
+  "military_signals": {
+    "active_combat": true,
+    "ground_invasion": false,
+    "artillery_shelling": true,
+    "missile_attacks": true,
+    "drone_attacks": true,
+    "cyber_attacks": true,
+    "naval_activity": false
+  },
+
+  "diplomatic_signals": {
+    "un_security_council_action": true,
+    "sanctions_imposed": true,
+    "ceasefire_attempts": true,
+    "peace_talks": true,
+    "international_condemnation": true
+  },
+
+  "economic_signals": {
+    "sanctions_severity": "moderate",
+    "asset_freezes": true,
+    "trade_restrictions": "limited",
+    "currency_impact": "Ukrainian hryvnia weakened during periods of escalation."
+  },
+
+  "sanctions": {
+    "imposing_bodies": [
+      "United States",
+      "European Union",
+      "United Kingdom",
+      "Canada"
+    ],
+    "measures": [
+      "Asset freezes",
+      "Travel bans",
+      "Restrictions on Russian financial institutions",
+      "Technology export controls"
+    ],
+    "status": "active"
+  },
+
+  "energy_market": {
+    "brent": {
+      "price_before_usd": 107.0,
+      "price_peak_usd": 115.0,
+      "percent_change_to_peak": 7.5
+    },
+
+    "wti": {
+      "price_before_usd": 101.0,
+      "price_peak_usd": 108.0,
+      "percent_change_to_peak": 6.9
+    },
+
+    "natural_gas": {
+      "impact": "Repeated concerns over Russian gas transit through Ukraine."
+    },
+
+    "market_sentiment": "bullish"
+  },
+
+  "shipping": {
+    "affected_routes": [
+      "Black Sea Shipping"
+    ],
+
+    "affected_ports": [
+      "Mariupol"
+    ],
+
+    "shipping_delays": "Intermittent disruptions",
+
+    "marine_risk_level": "medium"
+  },
+
+  "ports": {
+    "disrupted": [
+      "Mariupol"
+    ],
+
+    "status": "Partially operational during most of the conflict."
+  },
+
+  "commodities": {
+    "crude_oil": "Indirect impact through geopolitical risk.",
+    "natural_gas": "Transit uncertainty.",
+    "steel": "Exports from eastern Ukraine disrupted."
+  },
+    "india_impact": {
+    "oil_imports_shift": "Limited direct impact before 2022.",
+    "fuel_inflation": "Minimal",
+    "trade_deficit_impact": "Negligible",
+    "government_response": "India maintained balanced diplomatic engagement while monitoring regional security developments."
+  },
+
+  "global_impact": {
+    "global_inflation": "Limited",
+    "stock_markets": "Periodic volatility during escalations",
+    "food_prices": "Minimal impact before 2022",
+    "supply_chain_disruption": "Localized disruptions in eastern Ukraine",
+    "shipping_impact": "Commercial shipping near the Sea of Azov experienced increased risk.",
+    "energy_security_impact": "Raised concerns regarding Russian gas transit through Ukraine."
+  },
+
+  "procurement_response": {
+    "alternative_suppliers": [
+      "Norway",
+      "Qatar",
+      "United States"
+    ],
+    "alternative_shipping_routes": [
+      "Baltic Sea",
+      "Southern LNG Routes"
+    ],
+    "risk_mitigation": "European countries gradually diversified natural gas imports and increased LNG infrastructure investments."
+  },
+
+  "ai_features": {
+    "war": 1,
+    "proxy_conflict": 1,
+    "troop_buildup": 1,
+    "missile_attack": 1,
+    "drone_attack": 1,
+    "cyber_attack": 1,
+    "shipping_disruption": 1,
+    "sanctions": 1,
+    "oil_price_before": 107.0,
+    "oil_price_peak": 115.0,
+    "oil_price_change_percent": 7.5,
+    "risk_score": 8.6,
+    "market_volatility": 7,
+    "sentiment_score": -0.5,
+    "india_dependency": 0,
+    "supplier_risk": 8
+  },
+
+  "outcome": {
+    "current_status": "Conflict escalated into the Russia-Ukraine full-scale invasion in February 2022.",
+    "long_term_effects": [
+      "Persistent instability in eastern Ukraine.",
+      "Expansion of Western sanctions against Russia.",
+      "Continuous military build-up along the Russia-Ukraine border.",
+      "Failure of the Minsk peace agreements.",
+      "Served as the immediate precursor to the 2022 invasion."
+    ]
+  },
+
+  "similar_incidents": [
+    "GEO-001-RUS-UKR-2022",
+    "GEO-002-CRIMEA-2014",
+    "GEO-003-RUS-GEO-2008"
+  ],
+
+  "references": [
+    {
+      "source": "United Nations",
+      "title": "Conflict in Eastern Ukraine"
+    },
+    {
+      "source": "OSCE",
+      "title": "Special Monitoring Mission to Ukraine"
+    },
+    {
+      "source": "Council on Foreign Relations",
+      "title": "Ukraine Conflict Timeline"
+    }
+  ],
+
+  "llm_summary": "The Donbas Conflict began in April 2014 after Russian-backed separatists took control of parts of the Donetsk and Luhansk regions following the annexation of Crimea. Fighting continued for nearly eight years despite the Minsk I and Minsk II ceasefire agreements. The conflict involved artillery exchanges, cyber operations, proxy warfare, and repeated diplomatic negotiations. Western countries imposed sanctions on Russia while Europe became increasingly concerned about energy security due to its dependence on Russian natural gas. The conflict destabilized eastern Ukraine, increased military tensions across Europe, and ultimately evolved into the full-scale Russian invasion launched in February 2022.",
+
+  "embedding_text": "The Donbas Conflict (2014-2022) was a prolonged proxy war between Ukrainian forces and Russian-backed separatists in eastern Ukraine. Major events included the seizure of Donetsk and Luhansk, the MH17 disaster, the Minsk peace agreements, and repeated ceasefire violations. The conflict resulted in Western sanctions, rising geopolitical risk, concerns over European energy security, localized disruptions to Black Sea logistics, and continuous Russian troop build-ups. The failure to resolve the conflict directly contributed to Russia's full-scale invasion of Ukraine in February 2022."
+}

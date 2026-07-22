@@ -1,0 +1,68 @@
+{
+  "country_id": "SUP-001",
+
+  "country_name": "Saudi Arabia",
+
+  "country_code": "SAU",
+
+  "region": "Middle East",
+
+  "supplier_type": "Crude Oil Exporter",
+
+  "description": "Saudi Arabia is one of India's largest crude oil suppliers and a major OPEC producer. It plays a critical role in ensuring India's long-term energy security.",
+
+  "exported_commodities": [
+    "Crude Oil",
+    "LPG",
+    "Petrochemicals"
+  ],
+
+  "india_dependency": {
+    "importance": "Very High",
+    "estimated_share": "15-20%"
+  },
+
+  "major_ports": [
+    "Ras Tanura",
+    "Yanbu"
+  ],
+
+  "shipping_routes": [
+    "Strait of Hormuz",
+    "Arabian Sea"
+  ],
+
+  "major_refineries_served": [
+    "Jamnagar",
+    "Paradip",
+    "Kochi",
+    "Mangalore"
+  ],
+
+  "major_risks": [
+    "Hormuz Closure",
+    "Regional Conflict",
+    "OPEC Production Cuts"
+  ],
+
+  "alternative_suppliers": [
+    "Iraq",
+    "UAE",
+    "Russia"
+  ],
+
+  "risk_score": 8.5,
+
+  "ai_features": {
+    "oil_supplier": 1,
+    "lng_supplier": 0,
+    "opec_member": 1,
+    "hormuz_dependency": 1,
+    "sanction_risk": 0,
+    "geopolitical_risk": 7
+  },
+
+  "llm_summary": "Saudi Arabia is a strategic supplier for India's crude oil imports. Most exports transit through the Strait of Hormuz, making regional conflicts a major procurement risk.",
+
+  "embedding_text": "Saudi Arabia crude oil supplier India imports OPEC Hormuz Ras Tanura procurement geopolitical risk energy security."
+}

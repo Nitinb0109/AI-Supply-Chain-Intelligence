@@ -1,0 +1,111 @@
+{
+  "port_id": "PORT-003",
+
+  "port_name": "Paradip Port",
+
+  "state": "Odisha",
+
+  "country": "India",
+
+  "port_type": "Major Deep Water Port",
+
+  "description": "Paradip Port is one of India's largest major ports located on the eastern coast. It serves as a critical gateway for crude oil, LNG, coal, fertilizers, and bulk cargo. The port supports the Paradip Refinery and plays a significant role in ensuring energy supplies to eastern and central India.",
+
+  "coordinates": {
+    "latitude": 20.263,
+    "longitude": 86.671
+  },
+
+  "operator": "Paradip Port Authority",
+
+  "major_imports": [
+    "Crude Oil",
+    "Coal",
+    "LPG",
+    "Fertilizer Raw Materials",
+    "Chemicals"
+  ],
+
+  "major_exports": [
+    "Petroleum Products",
+    "Iron Ore",
+    "Steel Products",
+    "Thermal Coal"
+  ],
+
+  "connected_shipping_routes": [
+    "Arabian Sea",
+    "Strait of Hormuz",
+    "Bab el-Mandeb Strait",
+    "Suez Canal",
+    "Strait of Malacca"
+  ],
+
+  "connected_suppliers": [
+    "Saudi Arabia",
+    "Iraq",
+    "Russia",
+    "United Arab Emirates",
+    "Kuwait",
+    "United States"
+  ],
+
+  "connected_refineries": [
+    "Paradip Refinery"
+  ],
+
+  "annual_capacity": {
+    "cargo": "150+ Million Tonnes",
+    "oil_handling": "High"
+  },
+
+  "storage_facilities": [
+    "Crude Oil Storage Tanks",
+    "Petroleum Storage",
+    "Coal Stockyards",
+    "Liquid Cargo Terminal",
+    "Pipeline Network"
+  ],
+
+  "major_risks": [
+    "Cyclones",
+    "Storm Surge",
+    "Port Congestion",
+    "Oil Spill",
+    "Shipping Delays",
+    "Cyber Attacks"
+  ],
+
+  "alternative_ports": [
+    "Visakhapatnam",
+    "Haldia",
+    "Dhamra"
+  ],
+
+  "importance_to_india": {
+    "level": "Critical",
+    "reason": "Primary energy gateway for eastern India and the main import port supporting the Paradip Refinery."
+  },
+
+  "historical_incidents": [
+    "GEO-010-SUEZ-CANAL-2021",
+    "GEO-011-RED-SEA-CRISIS-2023",
+    "GEO-012-COVID-SUPPLY-CHAIN-2020"
+  ],
+
+  "risk_score": 7.8,
+
+  "ai_features": {
+    "energy_import_hub": 1,
+    "crude_import": 1,
+    "bulk_cargo_port": 1,
+    "deep_water_port": 1,
+    "east_coast_port": 1,
+    "cyclone_risk": 1,
+    "geopolitical_exposure": 7
+  },
+
+  "llm_summary": "Paradip Port is one of India's most important east coast energy ports. It supports crude oil imports for the Paradip Refinery and handles significant bulk cargo. While geopolitical disruptions mainly affect upstream shipping routes, local risks such as cyclones and port congestion can also impact supply chain resilience.",
+
+  "embedding_text": "Paradip Port Odisha India crude oil east coast port Paradip Refinery Arabian Sea Strait of Hormuz Suez Canal bulk cargo energy imports logistics supply chain resilience."
+}
